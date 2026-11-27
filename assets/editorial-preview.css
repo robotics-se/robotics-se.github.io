@@ -1,0 +1,41 @@
+/* Local design studies only. Shared public pages retain the approved design. */
+body[data-page^="design-review/"]{--paper:#fbfaf7;--ink:#152b3e;background:var(--paper)}
+.design-review-note{padding:.65rem 0;background:#e8edea;color:#263f43;font-size:.8rem;border-bottom:1px solid #bdc9c6}
+body[data-page^="design-review/"] .page-head{background:none;border-bottom:1px solid #b8c5ca;padding-block:3rem}
+body[data-page^="design-review/"] .page-head h1{font-family:Georgia,serif;letter-spacing:-.04em;max-width:1000px}
+body[data-page^="design-review/"] .section{padding-block:4rem;background:none;border-top:1px solid #c7cfce}
+body[data-page^="design-review/"] .hero{background:none;border-bottom:1px solid #a9b8ba}
+body[data-page^="design-review/"] .hero-inner{grid-template-columns:1.5fr 1fr;gap:5rem;padding-block:4rem}
+body[data-page^="design-review/"] .hero h1{font:clamp(3.5rem,6.2vw,6rem)/.97 Georgia,serif;letter-spacing:-.045em}
+body[data-page^="design-review/"] .hero h1 span{color:#006a72}
+body[data-page^="design-review/"] .hero .lead{font-size:1.4rem;max-width:34rem}
+.issue-index{padding-left:2.5rem;border-left:1px solid #9eafb4;align-self:stretch;padding-top:1rem}.issue-index h2{font:2rem Georgia,serif}.issue-index ol{padding-left:1.5rem}.issue-index li{padding:1.3rem .5rem;border-bottom:1px solid #c4cecd;color:#006a72;font-family:Georgia,serif;font-size:1.25rem}.issue-index li p{font: .9rem/1.5 system-ui,sans-serif;color:#475569;margin:.4rem 0 0}
+body[data-page^="design-review/"] :is(.card,.topic-card,.group-card,.record){border-radius:0;box-shadow:none;background:none;border:0;border-top:1px solid #b9c5c8}
+body[data-page^="design-review/"] :is(.tag,.topic-tag){border-radius:0;background:none;border:0;padding:0;margin-right:1rem;font-size:.75rem}
+body[data-page^="design-review/"] .record-tags{gap:.5rem 0}
+body[data-page^="design-review/"] .record{padding:1.8rem 0}
+body[data-page^="design-review/"] .record h2{font:1.55rem/1.3 Georgia,serif;max-width:58rem;margin:.6rem 0}
+body[data-page^="design-review/"] .record .authors{font-size:.9rem}
+body[data-page^="design-review/"] .record p{max-width:65rem}
+body[data-page^="design-review/"] .record-links{font-size:.8rem}
+body[data-page^="design-review/"] .record .tag{font-weight:500;color:#475569;text-transform:none}
+body[data-page^="design-review/"] .callout{background:none;border-radius:0;border:0;border-left:2px solid #007f86;padding:1rem 1.5rem}
+body[data-page^="design-review/"] .grid{gap:2rem}
+body[data-page^="design-review/"] .topics-grid{grid-template-columns:1fr 1fr}
+body[data-page^="design-review/"] .topic-card{padding:1.4rem 0}
+body[data-page^="design-review/"] .topic-card h3{font:1.4rem Georgia,serif}
+body[data-page^="design-review/"] .prose{font:1.08rem/1.8 Georgia,serif;max-width:52rem}
+body[data-page^="design-review/"] .prose h2{font:1.9rem/1.2 Georgia,serif;margin-top:2.5rem}
+body[data-page^="design-review/"] .prose .record{font-family:system-ui,sans-serif}
+body[data-page^="design-review/"] .aside{background:none;border-radius:0}
+body[data-page^="design-review/"] .perspective-feature{border-radius:0;box-shadow:none;background:#14283f}
+body[data-page^="design-review/"] .button{border-radius:0}
+body[data-page^="design-review/"] .team-entry{padding-block:2.8rem}
+body[data-page^="design-review/"] .team-entry h2{font:2rem/1.2 Georgia,serif}
+@media(max-width:800px){body[data-page^="design-review/"] .hero-inner{grid-template-columns:1fr;gap:2rem;padding-block:2rem}.issue-index{border-left:0;border-top:1px solid #9eafb4;padding:1.5rem 0}.issue-index ol{display:grid;grid-template-columns:1fr 1fr;gap:0 1.5rem}body[data-page^="design-review/"] .topics-grid{grid-template-columns:1fr}body[data-page^="design-review/"] .page-head{padding-block:2rem}}
+@media(max-width:450px){.issue-index ol{display:block}}
+/* Second study: a publication front page composed around the actual literature. */
+.journal-home{padding-bottom:2rem}.journal-home section{padding:3rem 0;border-bottom:1px solid #aab9bd}.journal-home h1{font:clamp(3.4rem,6vw,6rem)/1.02 Georgia,serif;letter-spacing:-.04em;margin:1.2rem 0 2rem}.journal-home h1 em{font-weight:normal;color:#006a72}.journal-home h2{font:2.3rem/1.18 Georgia,serif;letter-spacing:-.025em;margin:.8rem 0 1.4rem}.journal-home h3{font:1.45rem/1.3 Georgia,serif}.journal-home a{text-decoration-thickness:1px;text-underline-offset:4px}.journal-label{font-size:.8rem;color:#526571;margin:0;letter-spacing:.03em}.journal-deck{font:1.5rem/1.45 Georgia,serif;max-width:42rem}.journal-opening{display:grid;grid-template-columns:1.55fr 1fr;gap:5rem}.journal-opening>div>p:not(.journal-label){max-width:39rem}.journal-reading{border-left:1px solid #bcc8cb;padding:1rem 0 0 2.7rem;align-self:center}.journal-reading h2{font-size:1.9rem}.journal-reading hr{border:0;border-top:1px solid #b9c7cb;margin:2rem 0}.journal-citation{font-size:.8rem;color:#526571;letter-spacing:.04em}.journal-chapters{display:grid;grid-template-columns:1fr 2fr;gap:4rem}.journal-chapters ol{display:grid;grid-template-columns:1fr 1fr;gap:0 2rem;list-style:decimal-leading-zero;padding-left:1.7rem;margin:0}.journal-chapters li{padding:.8rem 0 .8rem .4rem;border-bottom:1px solid #d6dcda;font:1.02rem/1.5 Georgia,serif}.journal-chapters li::marker{font: .72rem system-ui,sans-serif;color:#637780}.journal-essay{display:grid;grid-template-columns:1.2fr 1fr;gap:4rem}.journal-essay .journal-deck{margin-top:1.4rem}.journal-atlas{display:grid;grid-template-columns:2fr 1fr;gap:4rem}.journal-atlas aside{padding-left:2rem;border-left:1px solid #bcc8cb;align-self:center}.journal-resources,.journal-community{display:grid;grid-template-columns:1fr 2fr;gap:4rem}.journal-resources article{padding:0 0 1.3rem;margin-bottom:1.3rem;border-bottom:1px solid #d6dcda}.journal-resources article:last-of-type{margin-bottom:0}.journal-team h2{font-size:1.8rem}.journal-team p{max-width:55rem}body[data-page^="design-review/"] .contribute-band{display:none}
+@media(max-width:850px){.journal-opening,.journal-chapters,.journal-essay,.journal-atlas,.journal-resources,.journal-community{grid-template-columns:1fr;gap:1.8rem}.journal-reading{border-left:0;border-top:1px solid #bcc8cb;padding:2rem 0 0}.journal-atlas aside{padding-left:0;border-left:0}.journal-home section{padding:2rem 0}.journal-home h2{font-size:2rem}}
+@media(max-width:500px){.journal-chapters ol{grid-template-columns:1fr}.journal-home h1{font-size:3.1rem}}
+body[data-page="design-review/library/"] .callout{padding-block:.5rem;margin-bottom:2rem}body[data-page="design-review/library/"] .callout h2{font:1.3rem/1.3 Georgia,serif;margin:.2rem 0 .6rem}body[data-page="design-review/library/"] .callout p{font-size:.95rem;margin:.5rem 0}body[data-page="design-review/library/"] .callout a{font-size:.9rem}
