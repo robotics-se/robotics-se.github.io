@@ -1,0 +1,21 @@
+{
+  "totalPublications": 140,
+  "matchedExternalMetadata": 138,
+  "usableAffiliations": 137,
+  "reviewedAffiliations": 20,
+  "institutionsRepresented": 102,
+  "missingAffiliations": 3,
+  "partialAffiliationRecords": 28,
+  "unplacedPublicationIds": [
+    "pp307",
+    "pp310",
+    "pp312"
+  ],
+  "unresolvedAuthorNames": 25,
+  "inferredAffiliations": 8,
+  "importedAffiliations": 118,
+  "unmatchedPublicationIds": [
+    "pp310",
+    "pp312"
+  ]
+}
