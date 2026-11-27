@@ -1,9 +1,0 @@
-DirectoryIndex index.html
-ErrorDocument 404 /rse/404.html
-<IfModule mod_headers.c>
-Header set X-Content-Type-Options "nosniff"
-Header set Referrer-Policy "strict-origin-when-cross-origin"
-# Applies to every response below this directory, including directory URLs and assets.
-Header unset Cache-Control
-Header always set Cache-Control "no-cache, max-age=0, must-revalidate"
-</IfModule>
