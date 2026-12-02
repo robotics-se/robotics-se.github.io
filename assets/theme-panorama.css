@@ -1,0 +1,155 @@
+/* Panorama theme for robotics-se.github.io
+   Loaded after site.css and refinement.css on every page. It changes the visual layer only:
+   one typeface, white and ink, a pale fill, red for hover and focus; no tints, gradients,
+   card shadows, rounded panels or uppercase labels. The homepage panorama is the only image
+   that carries the identity. Generated pages keep their markup and behaviour. */
+
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:italic;font-weight:400;font-display:swap;src:url(fonts/ibm-plex-sans-latin-400-italic.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:500;font-display:swap;src:url(fonts/ibm-plex-sans-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-style:normal;font-weight:600;font-display:swap;src:url(fonts/ibm-plex-sans-latin-600-normal.woff2) format("woff2")}
+
+/* 1. Tokens: the site's own variables, remapped */
+:root{
+  --ink:#16181b;--navy:#16181b;--teal:#16181b;--slate:#5f656c;--paper:#ffffff;--line:#e3e5e8;--amber:#16181b;--mint:#f3f4f5;
+  --blue:#16181b;--violet:#16181b;--green:#16181b;--terracotta:#16181b;--gold:#16181b;--operation-ink:#16181b;
+  --ice:#ffffff;--ivory:#ffffff;--foundation-tint:#ffffff;--engineering-tint:#ffffff;--operation-tint:#ffffff;--intelligence-tint:#ffffff;
+  --display:"IBM Plex Sans",system-ui,sans-serif;
+  --fill:#f3f4f5;--red:#d0262d;--soft:#5f656c;--max:1200px}
+body{--accent:var(--ink);--tint:#ffffff;--link:var(--ink);font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17.5px;line-height:1.62;color:var(--ink)}
+
+/* 2. Type */
+h1,h2,h3,h4{font-family:inherit;font-weight:500;color:var(--ink);letter-spacing:-.025em}
+h1{font-size:clamp(38px,5vw,64px);line-height:1.05}
+h2{font-size:clamp(28px,3vw,40px);line-height:1.1}
+h3{font-size:21px;line-height:1.3;letter-spacing:-.01em}
+.section-head h2{font-size:clamp(28px,3vw,40px);letter-spacing:-.025em}
+.muted,small,.small{color:var(--soft)}
+a{color:var(--ink);text-decoration-color:#bfc3c8;text-decoration-thickness:1px;text-underline-offset:4px}
+a:hover{color:var(--red);text-decoration-color:currentColor}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:4px}
+
+/* 3. Labels: sentence case, no rules or dashes */
+.eyebrow,.group-heading,.group-card .location{text-transform:none!important;letter-spacing:0!important;font-size:15px!important;font-weight:400!important;color:var(--soft)!important;gap:0}
+.eyebrow:before,.group-heading:after{display:none!important}
+.category-number,.topic-num{display:none!important}
+.text-link{font-size:15px;font-weight:400;color:var(--ink);text-decoration:underline;text-decoration-color:#bfc3c8;text-underline-offset:4px}
+.filters label{font-size:14px!important;letter-spacing:0!important;font-weight:400!important;text-transform:none!important;color:var(--soft)}
+.filters input,.filters select{border-color:var(--line)!important;border-radius:0}
+
+/* 4. Header and navigation */
+.utility{display:none}
+.header{border-bottom:1px solid var(--line);background:#fff}
+.header-inner{min-height:76px}
+.brand{color:var(--ink);font-weight:600;letter-spacing:-.01em}
+.brand img{width:34px;height:34px}
+.nav a,.nav summary{font-size:15px;font-weight:400;color:var(--ink)}
+.nav a[aria-current=page]:after{display:none}
+.nav>a[aria-current=page]{color:var(--ink)!important;background:none!important;box-shadow:inset 0 -1.5px currentColor}
+.nav-panel{border:1px solid var(--line)!important;border-radius:0!important;box-shadow:none!important;background:#fff}
+.nav .nav-panel a:hover,.nav .nav-panel a:focus-visible{background:var(--fill)!important;color:var(--ink)!important}
+.nav .nav-panel a[aria-current=page]{background:var(--fill)!important;color:var(--ink)!important;border-left:2px solid var(--ink)!important}
+.search-link,.nav .search-link,.nav a.search-link{font-size:15px!important}
+.nav-group[data-section-active] summary,.nav>a[data-section-active=true]{color:var(--ink)!important;box-shadow:inset 0 -1.5px currentColor}
+.atlas-institutions summary,.community-jump span,.community-card summary{color:var(--ink)!important}
+.community-card:target{outline-color:var(--ink)}
+
+/* 5. Page heads and bands: flat white */
+.hero,.page-head,.section.tint,.section.resources-home,.editorial-home,.frontier,.contribute-band{background:#fff!important;background-image:none!important}
+.page-head{border-bottom:0;padding:64px 0 28px}
+.page-head:before{display:none}
+.section{padding:88px 0}
+.section.tint{border-block:0;border-top:1px solid var(--line)}
+.section+.section{border-top:1px solid var(--line)}
+.frontier,.frontier h2,.frontier h3,.frontier p,.frontier a{color:var(--ink)!important}
+.contribute-band{border-top:1px solid var(--line)!important;padding:64px 0}
+.frontier .eyebrow,.frontier .text-link,.frontier .section-head a{color:var(--ink)!important}
+.frontier-list,.frontier-row{border-color:var(--line)!important}
+.frontier-row{color:var(--ink)!important}
+.frontier-row:hover{color:var(--red)!important}
+.frontier-row .number{display:none}
+.footer-bottom,.policy-links{border-color:var(--line)!important}
+.footer-bottom{font-size:13px}
+
+/* 6. Panels and cards become plain rows */
+.topic-card,.landscape-topics .topic-card,.group-card,.perspective-card,.perspective-card.featured,.researcher-card,.community-card,.community-jump a,
+.reading,.knowledge-related,.timeline article,.landscape-panel,.editorial-feature,.area-navigation,.filters,.empty,.citation,
+.lifecycle span,.timeline-key span,.area-grid a[class^=theme-],.hero-figure{
+  background:none!important;box-shadow:none!important;border-radius:0!important;border:0!important;border-top:1px solid var(--line)!important;transform:none!important}
+.topic-card:hover,.landscape-topics .topic-card:hover{background:var(--fill)!important}
+.callout,.workflow,.draft-note{background:none!important;border:0!important;border-left:2px solid var(--ink)!important;border-radius:0!important}
+.landscape-panel{padding:28px 0!important}
+.landscape-panel>header h3{color:var(--ink)!important}
+.researcher-initials{background:var(--fill)!important;color:var(--ink)!important;border-radius:50%}
+
+/* 7. Tags and buttons */
+.tag,.tag.amber,.topic-tag,.record-tags a,.record-tags a.topic-tag{background:none!important;border:1px solid var(--line)!important;border-radius:999px!important;color:var(--soft)!important;font-size:12.5px!important;padding:2px 10px!important}
+.button{background:var(--ink);border-color:var(--ink);color:#fff;border-radius:999px;font-size:15.5px;font-weight:500;gap:10px;padding:12px 24px;min-height:46px}
+.button:hover{background:#000;border-color:#000;color:#fff}
+.button.secondary{background:transparent;color:var(--ink);border-color:var(--line)}
+.button.secondary:hover{background:var(--fill);color:var(--ink)}
+.explore-strip a{border-radius:999px}
+.explore-strip a[aria-current=page],.explore-strip a.is-current{background:var(--ink)!important}
+th{background:var(--fill)}
+
+/* 8. Footer */
+.footer{background:#fff;color:var(--soft);border-top:1px solid var(--line);font-size:14.5px}
+.footer a{color:var(--soft)}
+.footer a:hover{color:var(--red)}
+.footer h3{color:var(--ink);font-size:15px;font-weight:500;letter-spacing:0}
+.footer .brand{color:var(--ink)}
+.footer-bottom{color:var(--soft)}
+
+/* 9. Research Atlas tool: same data and behaviour, neutral palette */
+html body #research-atlas{--bg:#ffffff;--ink:#16181b;--land:#e1e4e7;--edge:#ffffff;--soft:#5f656c;--card:#f6f7f8;--route:#16181b;--hot:#d0262d;--line:#e3e5e8;font-family:"IBM Plex Sans",system-ui,sans-serif;padding:1.4rem 0}
+html body #research-atlas *{font-family:inherit}
+
+/* 10. Homepage: headline, one panorama, then text */
+.pano-hero{padding:80px 0 12px}
+.pano-hero h1{max-width:18ch;margin-bottom:22px}
+.pano-sub{font-size:clamp(19px,1.6vw,22px);line-height:1.45;color:var(--soft);max-width:44ch;margin:0}
+.pano-acts{display:flex;flex-wrap:wrap;gap:12px 28px;align-items:center;margin-top:30px}
+.pano-fig{max-width:1320px;margin:8px auto 0;padding:0 16px;overflow-x:auto}
+.pano-fig svg{display:block;width:100%;height:auto;min-width:720px;max-width:none}
+.pano-fig text{font-family:"IBM Plex Sans",system-ui,sans-serif}
+.pano-fig a:hover text,.pano-fig a:focus text{fill:var(--red)}
+.pano-statement{font-size:clamp(24px,2.6vw,34px);line-height:1.3;letter-spacing:-.015em;max-width:32ch;margin:0 0 22px;font-weight:400}
+.pano-areas{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:40px 32px;margin-top:36px}
+.pano-areas h3{font-size:16px;font-weight:400;color:var(--soft);margin:0 0 12px;letter-spacing:0}
+.pano-areas ul{list-style:none;margin:0;padding:0}
+.pano-areas li{display:flex;justify-content:space-between;gap:14px;margin:0;padding:8px 0;border-top:1px solid var(--line);font-size:17px;line-height:1.35}
+.pano-areas li a{text-decoration:none}
+.pano-areas li span{color:var(--soft);font-variant-numeric:tabular-nums}
+.pano-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:12px 24px}
+.pano-head h2{margin:0}
+.pano-note{font-size:14.5px;color:var(--soft)}
+.pano-qs{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:32px}
+.pano-qs li{margin:0}
+.pano-qs h3{font-size:19px;margin:0 0 8px}
+.pano-qs h3 a{text-decoration:none}
+.pano-qs p{font-size:16px;color:var(--soft);margin:0}
+.pano-more{display:flex;flex-wrap:wrap;gap:10px 28px;margin:0;padding:0;list-style:none;font-size:17px}
+.pano-more li{margin:0}
+@media(max-width:900px){.pano-areas{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.pano-areas{grid-template-columns:minmax(0,1fr)}.pano-hero{padding-top:48px}.section{padding:64px 0}}
+
+/* 11. The four groups: one colour and one line icon each, on the research page, the 14 area pages and the homepage */
+:root{--g-foundations:#315dc4;--g-engineering:#27835c;--g-operation:#a35f0c;--g-intelligence:#7856b8;}
+.theme-foundations,body[data-theme=foundations],.g-foundations{--gc:var(--g-foundations);--gi:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M12 6 L17.5 15.5 H6.5 Z%22/%3E%3Cpath d=%22M3 19 H21%22/%3E%3Cpath d=%22M6 19 l-2 3 M10 19 l-2 3 M14 19 l-2 3 M18 19 l-2 3%22/%3E%3C/svg%3E")}
+.theme-engineering,body[data-theme=engineering],.g-engineering{--gc:var(--g-engineering);--gi:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Crect x=%223%22 y=%223.5%22 width=%228%22 height=%226%22/%3E%3Crect x=%2213%22 y=%2214.5%22 width=%228%22 height=%226%22/%3E%3Cpath d=%22M7 9.5 V17.5 H13%22/%3E%3Cpath d=%22M15 9.5 V12.5 M15 6.5 H11%22/%3E%3C/svg%3E")}
+.theme-operation,body[data-theme=operation],.g-operation{--gc:var(--g-operation);--gi:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Cpath d=%22M6 21 V3.5 L17.5 7.5 L6 11.5%22/%3E%3Cpath d=%22M2.5 21 H5 M9 21 H11.5 M15 21 H17.5 M20 21 H21.5%22/%3E%3C/svg%3E")}
+.theme-intelligence,body[data-theme=intelligence],.g-intelligence{--gc:var(--g-intelligence);--gi:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 24 24%22 fill=%22none%22 stroke=%22%23000%22 stroke-width=%221.8%22 stroke-linecap=%22round%22 stroke-linejoin=%22round%22%3E%3Ccircle cx=%225.5%22 cy=%2217.5%22 r=%222.5%22/%3E%3Ccircle cx=%2212%22 cy=%225.5%22 r=%222.5%22/%3E%3Ccircle cx=%2218.5%22 cy=%2215.5%22 r=%222.5%22/%3E%3Cpath d=%22M6.8 15.3 L10.7 7.7 M13.5 7.6 L17.3 13.3 M8 17.3 L16 15.7%22/%3E%3C/svg%3E")}
+.landscape-panel>header h3:before,body[data-page="research/foundations/"] .page-head .eyebrow:before,body[data-page="research/requirements/"] .page-head .eyebrow:before,body[data-page="research/mission-engineering/"] .page-head .eyebrow:before,body[data-page="research/architecture/"] .page-head .eyebrow:before,body[data-page="research/modelling/"] .page-head .eyebrow:before,body[data-page="research/digital-twins/"] .page-head .eyebrow:before,body[data-page="research/variability/"] .page-head .eyebrow:before,body[data-page="research/middleware/"] .page-head .eyebrow:before,body[data-page="research/autonomy/"] .page-head .eyebrow:before,body[data-page="research/multi-robot/"] .page-head .eyebrow:before,body[data-page="research/verification-testing/"] .page-head .eyebrow:before,body[data-page="research/assurance/"] .page-head .eyebrow:before,body[data-page="research/democratisation/"] .page-head .eyebrow:before,body[data-page="research/ai-engineering/"] .page-head .eyebrow:before,.pano-areas h3:before{content:"";display:inline-block!important;flex:none;width:30px;height:30px;background:var(--gc)!important;-webkit-mask:var(--gi) center/contain no-repeat;mask:var(--gi) center/contain no-repeat;vertical-align:-7px;margin-right:12px}
+.landscape-panel{border-top:3px solid var(--gc)!important}
+.landscape-panel>header h3{display:flex;align-items:center;color:var(--ink)!important}
+.landscape-panel .topic-card{border-top-color:color-mix(in srgb,var(--gc) 35%,#ffffff)!important}
+.landscape-panel .topic-card:hover h3{color:var(--gc)!important}
+body[data-page="research/foundations/"] .page-head .eyebrow,body[data-page="research/requirements/"] .page-head .eyebrow,body[data-page="research/mission-engineering/"] .page-head .eyebrow,body[data-page="research/architecture/"] .page-head .eyebrow,body[data-page="research/modelling/"] .page-head .eyebrow,body[data-page="research/digital-twins/"] .page-head .eyebrow,body[data-page="research/variability/"] .page-head .eyebrow,body[data-page="research/middleware/"] .page-head .eyebrow,body[data-page="research/autonomy/"] .page-head .eyebrow,body[data-page="research/multi-robot/"] .page-head .eyebrow,body[data-page="research/verification-testing/"] .page-head .eyebrow,body[data-page="research/assurance/"] .page-head .eyebrow,body[data-page="research/democratisation/"] .page-head .eyebrow,body[data-page="research/ai-engineering/"] .page-head .eyebrow{display:flex!important;align-items:center;color:var(--gc)!important;font-weight:500!important}
+body[data-page="research/foundations/"] .page-head .eyebrow:before,body[data-page="research/requirements/"] .page-head .eyebrow:before,body[data-page="research/mission-engineering/"] .page-head .eyebrow:before,body[data-page="research/architecture/"] .page-head .eyebrow:before,body[data-page="research/modelling/"] .page-head .eyebrow:before,body[data-page="research/digital-twins/"] .page-head .eyebrow:before,body[data-page="research/variability/"] .page-head .eyebrow:before,body[data-page="research/middleware/"] .page-head .eyebrow:before,body[data-page="research/autonomy/"] .page-head .eyebrow:before,body[data-page="research/multi-robot/"] .page-head .eyebrow:before,body[data-page="research/verification-testing/"] .page-head .eyebrow:before,body[data-page="research/assurance/"] .page-head .eyebrow:before,body[data-page="research/democratisation/"] .page-head .eyebrow:before,body[data-page="research/ai-engineering/"] .page-head .eyebrow:before{width:26px;height:26px;margin-right:10px}
+.pano-areas h3{display:flex;align-items:center;color:var(--ink)!important;font-weight:500!important;border-top:3px solid var(--gc);padding-top:14px}
+.pano-areas h3:before{width:26px;height:26px;margin-right:10px}
+/* 12. The homepage statement, set as a quotation */
+.pano-quote{margin:0;position:relative;padding-left:clamp(52px,7vw,104px)}
+.pano-quote:before{content:"\201C";position:absolute;left:0;top:-.12em;font-size:clamp(110px,12vw,180px);line-height:1;font-weight:600;color:var(--red)}
+.pano-quote p{font-size:clamp(27px,3.1vw,42px);line-height:1.22;letter-spacing:-.022em;font-weight:600;max-width:30ch;margin:0 0 28px}
+.pano-quote p:after{content:"\201D";color:var(--red);margin-left:.06em}
