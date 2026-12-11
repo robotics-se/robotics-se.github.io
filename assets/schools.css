@@ -1,0 +1,19 @@
+/* School guide: scoped additions to the shared portal identity. */
+.school-guide section{scroll-margin-top:6rem;margin-block:3.5rem}
+.school-jump{display:flex;flex-wrap:wrap;gap:.7rem 1.6rem;border-block:1px solid var(--line,#e3e5e8);padding:1rem 0;margin:2rem 0}
+.school-feature-grid,.school-series-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:2rem}
+.school-feature{border-top:4px solid var(--ink,#16181b);background:var(--pale,#f3f4f5);padding:1.75rem;display:flex;flex-direction:column;align-items:flex-start}
+.school-feature h3{font-size:1.65rem;line-height:1.25;margin:.3rem 0 1.25rem;overflow-wrap:anywhere}
+.school-feature .actions{margin-top:auto;padding-top:1rem}
+.school-feature .actions a{display:inline-block;background:var(--ink,#16181b);color:white;padding:.7rem 1rem;text-decoration:none}
+.school-feature .actions a:hover{background:#d0262d}
+.school-facts{margin:0 0 1rem;display:grid;grid-template-columns:3rem 1fr;gap:.4rem .8rem}
+.school-facts dt{font-weight:600}.school-facts dd{margin:0}
+.school-series{border-top:1px solid var(--line,#e3e5e8);padding-block:1.2rem}.school-series h3{margin-top:0;font-size:1.3rem}
+.school-table-scroll{overflow-x:auto;border-block:1px solid var(--line,#e3e5e8)}
+.school-archive{border-collapse:collapse;width:100%;font-size:.95rem;min-width:740px}
+.school-archive caption{text-align:left;padding:.8rem 0;color:var(--muted,#5f656c)}
+.school-archive th,.school-archive td{text-align:left;vertical-align:top;padding:1rem .7rem;border-bottom:1px solid var(--line,#e3e5e8)}
+.school-archive thead{background:#f3f4f5}.school-archive td:nth-child(2){min-width:170px}.school-archive td:nth-child(3){min-width:130px}.school-archive td:nth-child(5){min-width:210px}
+.school-archive p{margin:.5rem 0 0}.school-contribute{border-top:2px solid var(--ink,#16181b);padding-top:2rem}
+@media(max-width:700px){.school-feature-grid,.school-series-grid{grid-template-columns:1fr;gap:1.2rem}.school-feature{padding:1.2rem}.school-guide section{margin-block:2.5rem}.school-jump{font-size:.95rem}}

@@ -1463,7 +1463,7 @@
       "id": "events:spaceraise-2027",
       "entityId": "spaceraise-2027",
       "type": "events",
-      "title": "SPACERAISE 2027 · International doctoral school"
+      "title": "SPACERAISE 2027 · International School on Space Science, Technology, and Interdisciplinary Applications"
     },
     {
       "id": "events:se-robotics-school-2024",
@@ -1787,7 +1787,7 @@
       "id": "communities:spaceraise",
       "entityId": "spaceraise",
       "type": "communities",
-      "title": "SPACERAISE International Doctoral School"
+      "title": "SPACERAISE · International School on Space Science, Technology, and Interdisciplinary Applications"
     },
     {
       "id": "communities:ras-ssrr",
@@ -2100,6 +2100,12 @@
       "entityId": "gianluca-filippone",
       "type": "researchers",
       "title": "Gianluca Filippone"
+    },
+    {
+      "id": "researchers:filippo-lanubile",
+      "entityId": "filippo-lanubile",
+      "type": "researchers",
+      "title": "Filippo Lanubile"
     },
     {
       "id": "milestones:player",
@@ -11244,6 +11250,41 @@
       "type": "current-affiliation"
     },
     {
+      "source": "researchers:filippo-lanubile",
+      "target": "topics:foundations",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:filippo-lanubile",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:filippo-lanubile",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:filippo-lanubile",
+      "target": "publications:bari-llm-fsm",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:filippo-lanubile",
+      "target": "publications:bari-ros-monitoring",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:filippo-lanubile",
+      "target": "groups:bari-collab",
+      "type": "group"
+    },
+    {
+      "source": "researchers:filippo-lanubile",
+      "target": "institutions:inst-cff5a1caa74d",
+      "type": "current-affiliation"
+    },
+    {
       "source": "milestones:player",
       "target": "topics:middleware",
       "type": "classified-in"
@@ -13206,6 +13247,22 @@
       "target": "publications:self-adaptive-robotics-agenda",
       "type": "authored",
       "authorIndex": 7,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:filippo-lanubile",
+      "target": "publications:bari-llm-fsm",
+      "type": "authored",
+      "authorIndex": 2,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:filippo-lanubile",
+      "target": "publications:bari-ros-monitoring",
+      "type": "authored",
+      "authorIndex": 2,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -17554,6 +17611,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:filippo-lanubile",
+        "target": "topics:foundations",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:experimental-book",
         "target": "topics:foundations",
         "type": "classified-in"
@@ -20959,6 +21021,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:filippo-lanubile",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:formal-planning",
         "target": "topics:verification-testing",
         "type": "classified-in"
@@ -21896,6 +21963,11 @@
       },
       {
         "source": "researchers:fabio-ramos",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:filippo-lanubile",
         "target": "topics:ai-engineering",
         "type": "classified-in"
       },
@@ -25934,6 +26006,19 @@
         "source": "groups:bari-collab",
         "target": "publications:bari-llm-fsm",
         "type": "publication"
+      },
+      {
+        "source": "researchers:filippo-lanubile",
+        "target": "publications:bari-llm-fsm",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:filippo-lanubile",
+        "target": "publications:bari-llm-fsm",
+        "type": "authored",
+        "authorIndex": 2,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       }
     ],
     "publications:bari-ros-monitoring": [
@@ -25941,6 +26026,19 @@
         "source": "groups:bari-collab",
         "target": "publications:bari-ros-monitoring",
         "type": "publication"
+      },
+      {
+        "source": "researchers:filippo-lanubile",
+        "target": "publications:bari-ros-monitoring",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:filippo-lanubile",
+        "target": "publications:bari-ros-monitoring",
+        "type": "authored",
+        "authorIndex": 2,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       }
     ],
     "publications:nsf-rse-agenda": [
@@ -27038,6 +27136,11 @@
         "source": "communities:acm-sigsoft",
         "target": "groups:bari-collab",
         "type": "group"
+      },
+      {
+        "source": "researchers:filippo-lanubile",
+        "target": "groups:bari-collab",
+        "type": "group"
       }
     ],
     "projects:co4robots": [
@@ -28075,6 +28178,7 @@
     "researchers:luis-sentis": [],
     "researchers:ricardo-diniz-caldas": [],
     "researchers:gianluca-filippone": [],
+    "researchers:filippo-lanubile": [],
     "milestones:player": [],
     "milestones:orocos": [],
     "milestones:rt-middleware": [],
@@ -31734,6 +31838,11 @@
       }
     ],
     "institutions:inst-cff5a1caa74d": [
+      {
+        "source": "researchers:filippo-lanubile",
+        "target": "institutions:inst-cff5a1caa74d",
+        "type": "current-affiliation"
+      },
       {
         "source": "publications:bari-llm-fsm",
         "target": "institutions:inst-cff5a1caa74d",

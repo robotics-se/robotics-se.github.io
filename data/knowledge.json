@@ -6952,19 +6952,22 @@
           "modelling",
           "verification-testing"
         ],
-        "url": "https://www.robostar.hosted.york.ac.uk/",
+        "url": "https://www.robostar.hosted.york.ac.uk/robostar-summer-school/",
         "sources": [
-          "https://www.robostar.hosted.york.ac.uk/"
+          "https://www.robostar.hosted.york.ac.uk/",
+          "https://www.robostar.hosted.york.ac.uk/robostar-summer-school/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "year": 2026,
         "date": "2026-06-29",
         "endDate": "2026-07-02",
-        "location": "United Kingdom",
+        "location": "University of York, United Kingdom",
         "status": "past",
         "series": "RoboStar",
-        "kind": "school"
+        "kind": "school",
+        "learningLinks": [],
+        "editionWebsiteLabel": "Edition programme and resources"
       },
       {
         "id": "rse-2022",
@@ -7080,7 +7083,7 @@
         "id": "rome-2023",
         "slug": "rome-2023",
         "title": "RoME 2023 · Robotic Mission Engineering Summer School",
-        "summary": "A school connecting mission specification, software engineering, coordination and assurance. The official series index preserves the edition’s host, dates and links.",
+        "summary": "Edition 1 of RoME, held at University of Brasília, Brazil. The official edition record preserves its programme and venue information.",
         "topics": [
           "mission-engineering",
           "foundations"
@@ -7089,7 +7092,7 @@
         "sources": [
           "https://rome-school.github.io/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "RoME",
         "year": 2023,
@@ -7097,13 +7100,16 @@
         "endDate": "2023-03-03",
         "location": "University of Brasília, Brazil",
         "kind": "school",
-        "status": "past"
+        "status": "past",
+        "editionNumber": 1,
+        "editionWebsiteLabel": "Official series archive",
+        "sourceNote": "The series index preserves the original archived website and edition photographs."
       },
       {
         "id": "rome-2024",
         "slug": "rome-2024",
         "title": "RoME 2024 · Robotic Mission Engineering Summer School",
-        "summary": "A school connecting mission specification, software engineering, coordination and assurance. The official series index preserves the edition’s host, dates and links.",
+        "summary": "Edition 2 of RoME, held at University of Brasília, Brazil. The official edition record preserves its programme and venue information.",
         "topics": [
           "mission-engineering",
           "foundations"
@@ -7112,7 +7118,7 @@
         "sources": [
           "https://lesunb.github.io/RoME/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "RoME",
         "year": 2024,
@@ -7120,13 +7126,14 @@
         "endDate": "2024-02-23",
         "location": "University of Brasília, Brazil",
         "kind": "school",
-        "status": "past"
+        "status": "past",
+        "editionNumber": 2
       },
       {
         "id": "rome-2025",
         "slug": "rome-2025",
         "title": "RoME 2025 · Robotic Mission Engineering Summer School",
-        "summary": "A school connecting mission specification, software engineering, coordination and assurance. The official series index preserves the edition’s host, dates and links.",
+        "summary": "Edition 3 of RoME, held at State University of Ceará, Fortaleza, Brazil. The official edition record preserves its programme and venue information.",
         "topics": [
           "mission-engineering",
           "foundations"
@@ -7135,7 +7142,7 @@
         "sources": [
           "https://rome.gesaduece.com.br/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "RoME",
         "year": 2025,
@@ -7143,13 +7150,21 @@
         "endDate": "2025-03-14",
         "location": "State University of Ceará, Fortaleza, Brazil",
         "kind": "school",
-        "status": "past"
+        "status": "past",
+        "editionNumber": 3,
+        "sourceNote": "If the original edition site is unavailable, use the preserved copy linked by the official series archive.",
+        "learningLinks": [
+          {
+            "label": "Official series archive and preserved copy",
+            "url": "https://rome-school.github.io/#editions"
+          }
+        ]
       },
       {
         "id": "rome-2026",
         "slug": "rome-2026",
         "title": "RoME 2026 · Robotic Mission Engineering Summer School",
-        "summary": "A school connecting mission specification, software engineering, coordination and assurance. The official series index preserves the edition’s host, dates and links.",
+        "summary": "Edition 4 of RoME, held at University of Brasília, Brazil. The official edition record preserves its programme and venue information.",
         "topics": [
           "mission-engineering",
           "foundations"
@@ -7158,7 +7173,7 @@
         "sources": [
           "https://lesunb.github.io/RoME26/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "RoME",
         "year": 2026,
@@ -7166,7 +7181,8 @@
         "endDate": "2026-02-27",
         "location": "University of Brasília, Brazil",
         "kind": "school",
-        "status": "past"
+        "status": "past",
+        "editionNumber": 4
       },
       {
         "id": "rome-2027",
@@ -7181,7 +7197,7 @@
         "sources": [
           "https://rome-school.github.io/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "RoME",
         "year": 2027,
@@ -7189,7 +7205,9 @@
         "endDate": "",
         "location": "Gran Sasso Science Institute, L’Aquila, Italy",
         "kind": "school",
-        "status": "unannounced"
+        "status": "unannounced",
+        "editionNumber": 5,
+        "programmeNote": "The fifth edition will be hosted at GSSI. The series connects mission specification and coordination with ROS-based architectures, verification and responsible operation. The 2027 timetable and robotics sessions are still to be announced."
       },
       {
         "id": "spaceraise-2025",
@@ -7205,7 +7223,7 @@
         "sources": [
           "https://spaceraise.academy/pasteditions/2025/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "SPACERAISE",
         "year": 2025,
@@ -7213,7 +7231,11 @@
         "endDate": "2025-05-30",
         "location": "GSSI, L’Aquila, Italy",
         "kind": "school",
-        "status": "past"
+        "status": "past",
+        "editionNumber": 1,
+        "learningLinks": [],
+        "programmeNote": "Robotics: 12–16 May. Digital twins for space manufacturing and satellites: 19–23 May.",
+        "editionWebsiteLabel": "Edition programme and resources"
       },
       {
         "id": "spaceraise-2026",
@@ -7229,7 +7251,7 @@
         "sources": [
           "https://spaceraise.academy/spaceraise-2026/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "SPACERAISE",
         "year": 2026,
@@ -7237,12 +7259,16 @@
         "endDate": "2026-05-22",
         "location": "GSSI, L’Aquila, Italy",
         "kind": "school",
-        "status": "past"
+        "status": "past",
+        "editionNumber": 2,
+        "learningLinks": [],
+        "programmeNote": "Robotics for Space: 4–8 May.",
+        "editionWebsiteLabel": "Edition programme and resources"
       },
       {
         "id": "spaceraise-2027",
         "slug": "spaceraise-2027",
-        "title": "SPACERAISE 2027 · International doctoral school",
+        "title": "SPACERAISE 2027 · International School on Space Science, Technology, and Interdisciplinary Applications",
         "summary": "GSSI’s interdisciplinary space-science and technology school in L’Aquila. Robotics and Autonomous Systems for Space: 3–7 May. The third edition also includes AI, scientific missions and geospatial analysis.",
         "topics": [
           "mission-engineering",
@@ -7253,7 +7279,7 @@
         "sources": [
           "https://spaceraise.academy/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "SPACERAISE",
         "year": 2027,
@@ -7261,7 +7287,11 @@
         "endDate": "2027-05-28",
         "location": "GSSI, L’Aquila, Italy",
         "kind": "school",
-        "status": "upcoming"
+        "status": "upcoming",
+        "editionNumber": 3,
+        "learningLinks": [],
+        "programmeNote": "Robotics and Autonomous Systems for Space runs on 3–7 May, covering programming, safety strategies, exploration and maintenance robots. The four-week school also covers AI, scientific missions and geospatial analysis; schedules are being finalised.",
+        "editionWebsiteLabel": "Edition programme and resources"
       },
       {
         "id": "se-robotics-school-2024",
@@ -7276,7 +7306,7 @@
         "sources": [
           "https://discourse.openrobotics.org/t/acm-sigsoft-summer-school-on-software-engineering-for-robotics-in-brussels/35992"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "SE Robotics School",
         "year": 2024,
@@ -7284,7 +7314,9 @@
         "endDate": "2024-06-08",
         "location": "IRIDIA, Université libre de Bruxelles, Belgium",
         "kind": "school",
-        "status": "past"
+        "status": "past",
+        "editionNumber": 1,
+        "editionWebsiteLabel": "Original organiser announcement"
       },
       {
         "id": "se-robotics-school-2025",
@@ -7299,7 +7331,7 @@
         "sources": [
           "https://kas-lab.github.io/se_robotics_school/2025/index.html"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "SE Robotics School",
         "year": 2025,
@@ -7307,7 +7339,10 @@
         "endDate": "2025-07-04",
         "location": "TU Delft, Netherlands",
         "kind": "school",
-        "status": "past"
+        "status": "past",
+        "editionNumber": 2,
+        "learningLinks": [],
+        "editionWebsiteLabel": "Edition programme and resources"
       },
       {
         "id": "se-robotics-school-2026",
@@ -7322,7 +7357,7 @@
         "sources": [
           "https://kas-lab.github.io/se_robotics_school/2026/index.html"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "series": "SE Robotics School",
         "year": 2026,
@@ -7330,7 +7365,10 @@
         "endDate": "2026-07-03",
         "location": "TU Delft Robotics Institute / RoboHouse, Netherlands",
         "kind": "school",
-        "status": "past"
+        "status": "past",
+        "editionNumber": 3,
+        "learningLinks": [],
+        "editionWebsiteLabel": "Edition programme and resources"
       },
       {
         "id": "case2space-2027",
@@ -10271,7 +10309,7 @@
           "https://www2.sigsoft.org/activities/schools/"
         ],
         "note": "Follow the linked edition guide for dates, locations and announcement status. Teaching materials are linked where organisers make them public; programme availability does not imply every lecture has an open recording.",
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published"
       },
       {
@@ -10356,7 +10394,7 @@
           "https://www2.sigsoft.org/activities/schools/"
         ],
         "note": "Follow the linked edition guide for dates, locations and announcement status. Teaching materials are linked where organisers make them public; programme availability does not imply every lecture has an open recording.",
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published"
       },
       {
@@ -10366,7 +10404,7 @@
         "acronym": "RoboStar School",
         "category": "training",
         "parent": "RoboStar / University of York",
-        "url": "https://www.robostar.hosted.york.ac.uk/",
+        "url": "https://www.robostar.hosted.york.ac.uk/robostar-summer-school/",
         "summary": "An intensive school introducing formal and model-based engineering methods for trustworthy robotic systems.",
         "relevance": "Connects robot modelling, simulation, verification and testing through the RoboStar approach and toolchain.",
         "topics": [
@@ -10401,16 +10439,17 @@
         ],
         "leadership": [],
         "sources": [
-          "https://www.robostar.hosted.york.ac.uk/"
+          "https://www.robostar.hosted.york.ac.uk/",
+          "https://www.robostar.hosted.york.ac.uk/robostar-summer-school/"
         ],
         "note": "Follow the linked edition guide for dates, locations and announcement status. Teaching materials are linked where organisers make them public; programme availability does not imply every lecture has an open recording.",
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published"
       },
       {
         "id": "spaceraise",
         "slug": "spaceraise",
-        "title": "SPACERAISE International Doctoral School",
+        "title": "SPACERAISE · International School on Space Science, Technology, and Interdisciplinary Applications",
         "acronym": "SPACERAISE",
         "category": "training",
         "parent": "GSSI doctoral training initiative",
@@ -10453,7 +10492,7 @@
           "https://spaceraise.academy/"
         ],
         "note": "Follow the linked edition guide for dates, locations and announcement status. Teaching materials are linked where organisers make them public; programme availability does not imply every lecture has an open recording.",
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published"
       },
       {
@@ -12537,6 +12576,43 @@
           }
         ],
         "verifiedAt": "2026-11-26",
+        "editorialStatus": "published"
+      },
+      {
+        "id": "filippo-lanubile",
+        "slug": "filippo-lanubile",
+        "title": "Filippo Lanubile",
+        "initials": "FL",
+        "institution": "University of Bari Aldo Moro",
+        "institutionIds": [
+          "inst-cff5a1caa74d"
+        ],
+        "country": "Italy",
+        "region": "Europe",
+        "groupLabel": "Collab · Collaborative Development Group",
+        "url": "https://collab.di.uniba.it/lanubile/",
+        "summary": "Empirical and collaborative software engineering, AI engineering and human factors inform his robotics software engineering research. Author-listed work explores LLM-driven robot state machines and online anomaly monitoring in ROS 2.",
+        "topics": [
+          "foundations",
+          "verification-testing",
+          "ai-engineering"
+        ],
+        "groupIds": [
+          "bari-collab"
+        ],
+        "publicationIds": [
+          "bari-llm-fsm",
+          "bari-ros-monitoring"
+        ],
+        "resourceIds": [],
+        "projectIds": [],
+        "sources": [
+          "https://collab.di.uniba.it/lanubile/",
+          "https://collab.di.uniba.it/fabio/",
+          "https://rsemeeting.github.io/rse2026/"
+        ],
+        "identifiers": [],
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published"
       }
     ],
