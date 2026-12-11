@@ -1094,6 +1094,24 @@
       "title": "ONERA Robot Skills"
     },
     {
+      "id": "resources:robomax-exemplars",
+      "entityId": "robomax-exemplars",
+      "type": "resources",
+      "title": "RoboMAX — robotic mission adaptation exemplars"
+    },
+    {
+      "id": "resources:mission-requirements-corpus",
+      "entityId": "mission-requirements-corpus",
+      "type": "resources",
+      "title": "Specification Patterns — requirements corpus and replication materials"
+    },
+    {
+      "id": "resources:mission-formalisms-replication",
+      "entityId": "mission-formalisms-replication",
+      "type": "resources",
+      "title": "Robotic mission formalisms — replication package"
+    },
+    {
       "id": "groups:robostar-york",
       "entityId": "robostar-york",
       "type": "groups",
@@ -5027,6 +5045,66 @@
       "source": "resources:onera-robot-skills",
       "target": "topics:middleware",
       "type": "classified-in"
+    },
+    {
+      "source": "resources:robomax-exemplars",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:robomax-exemplars",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:robomax-exemplars",
+      "target": "publications:pp220",
+      "type": "publication"
+    },
+    {
+      "source": "resources:mission-requirements-corpus",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mission-requirements-corpus",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mission-requirements-corpus",
+      "target": "publications:p002",
+      "type": "publication"
+    },
+    {
+      "source": "resources:mission-requirements-corpus",
+      "target": "resources:mission-patterns",
+      "type": "resource"
+    },
+    {
+      "source": "resources:mission-requirements-corpus",
+      "target": "resources:psalm",
+      "type": "resource"
+    },
+    {
+      "source": "resources:mission-formalisms-replication",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mission-formalisms-replication",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mission-formalisms-replication",
+      "target": "publications:pp305",
+      "type": "publication"
+    },
+    {
+      "source": "resources:mission-formalisms-replication",
+      "target": "resources:robomax-exemplars",
+      "type": "resource"
     },
     {
       "source": "groups:robostar-york",
@@ -18555,6 +18633,21 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:robomax-exemplars",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mission-requirements-corpus",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mission-formalisms-replication",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:cornell-verifiable",
         "target": "topics:mission-engineering",
         "type": "classified-in"
@@ -19500,6 +19593,16 @@
       },
       {
         "source": "resources:onera-robot-skills",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mission-requirements-corpus",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mission-formalisms-replication",
         "target": "topics:modelling",
         "type": "classified-in"
       },
@@ -20463,6 +20566,11 @@
       },
       {
         "source": "resources:py-trees",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:robomax-exemplars",
         "target": "topics:autonomy",
         "type": "classified-in"
       },
@@ -22564,6 +22672,11 @@
       },
       {
         "source": "resources:psalm",
+        "target": "publications:p002",
+        "type": "publication"
+      },
+      {
+        "source": "resources:mission-requirements-corpus",
         "target": "publications:p002",
         "type": "publication"
       },
@@ -24958,6 +25071,11 @@
     ],
     "publications:pp220": [
       {
+        "source": "resources:robomax-exemplars",
+        "target": "publications:pp220",
+        "type": "publication"
+      },
+      {
         "source": "groups:robostar-york",
         "target": "publications:pp220",
         "type": "publication"
@@ -25704,6 +25822,11 @@
       }
     ],
     "publications:pp305": [
+      {
+        "source": "resources:mission-formalisms-replication",
+        "target": "publications:pp305",
+        "type": "publication"
+      },
       {
         "source": "perspectives:P02",
         "target": "publications:pp305",
@@ -26849,6 +26972,11 @@
     ],
     "resources:mission-patterns": [
       {
+        "source": "resources:mission-requirements-corpus",
+        "target": "resources:mission-patterns",
+        "type": "resource"
+      },
+      {
         "source": "perspectives:P01",
         "target": "resources:mission-patterns",
         "type": "resource"
@@ -26959,6 +27087,11 @@
       }
     ],
     "resources:psalm": [
+      {
+        "source": "resources:mission-requirements-corpus",
+        "target": "resources:psalm",
+        "type": "resource"
+      },
       {
         "source": "perspectives:P01",
         "target": "resources:psalm",
@@ -27305,6 +27438,15 @@
     "resources:pyrobot": [],
     "resources:viam": [],
     "resources:onera-robot-skills": [],
+    "resources:robomax-exemplars": [
+      {
+        "source": "resources:mission-formalisms-replication",
+        "target": "resources:robomax-exemplars",
+        "type": "resource"
+      }
+    ],
+    "resources:mission-requirements-corpus": [],
+    "resources:mission-formalisms-replication": [],
     "groups:robostar-york": [
       {
         "source": "perspectives:P02",

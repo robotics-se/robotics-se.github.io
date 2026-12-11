@@ -1,0 +1,34 @@
+name: Add or correct a scientific record
+description: Researchers, groups, projects, tools, datasets, events, milestones, landmarks and perspectives.
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Contribution type
+      options:
+        - Bibliographic correction
+        - Researcher or research group
+        - Project
+        - Tool or dataset
+        - Exemplar collection
+        - Requirements corpus
+        - Replication package
+        - Event or education
+        - Historical milestone
+        - Landmark contribution
+        - Perspective proposal
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source or page to correct
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: Proposed addition or correction
+      description: For experimental resources, describe available files, suggested use, related paper, version and reuse conditions where documented. Include evidence. Do not post private information or unpublished manuscripts without permission.
+    validations:
+      required: true

@@ -4,11 +4,11 @@
   "origin": "https://robotics-se.github.io",
   "hostingProvider": "github-pages",
   "production": true,
-  "pages": 303,
+  "pages": 306,
   "counts": {
     "topics": 14,
     "publications": 140,
-    "resources": 28,
+    "resources": 31,
     "groups": 28,
     "projects": 12,
     "events": 35,

@@ -5901,6 +5901,175 @@
           "verification"
         ],
         "provenance": "Scope checked against the official introduction and installation guide. Installation documentation identifies the RobotLanguage parser, verification tool and ROS 2 generator. The documentation provides associated publications and tutorials; current maintenance and deployment readiness have not been independently established."
+      },
+      {
+        "id": "robomax-exemplars",
+        "slug": "robomax-exemplars",
+        "title": "RoboMAX — robotic mission adaptation exemplars",
+        "type": "Exemplar collection",
+        "summary": "Semi-structured robotic mission scenarios describing objectives, robot capabilities, uncertainty and adaptation concerns. Use these cases to develop mission specifications and examine representations of changing conditions.",
+        "topics": [
+          "mission-engineering",
+          "autonomy"
+        ],
+        "url": "https://github.com/Askarpour/RoboMAX",
+        "credit": "RoboMAX contributors; repository contacts: Mehrnoosh Askarpour, Christos Tsigkanos and Claudio Menghi",
+        "publicationIds": [
+          "pp220"
+        ],
+        "categories": [
+          "datasets"
+        ],
+        "contents": [
+          "Exemplars.csv: scenario descriptions and adaptation concerns.",
+          "Questionnaire.pdf: a template for contributing exemplar information."
+        ],
+        "suggestedUses": [
+          "Develop your own mission specifications from described scenarios.",
+          "Examine how a modelling approach represents uncertainty and adaptation."
+        ],
+        "materials": [
+          {
+            "label": "Browse exemplars",
+            "url": "https://github.com/Askarpour/RoboMAX/blob/main/Exemplars.csv"
+          },
+          {
+            "label": "Contribution questionnaire",
+            "url": "https://github.com/Askarpour/RoboMAX/blob/main/Questionnaire.pdf"
+          },
+          {
+            "label": "Archived release",
+            "url": "https://zenodo.org/records/4613946"
+          }
+        ],
+        "limitations": "Scenario descriptions for developing your own models; executable robot applications, simulations and a benchmark evaluation procedure are not established. The contribution questionnaire is not an evaluation protocol.",
+        "resourceIds": [],
+        "sources": [
+          "https://github.com/Askarpour/RoboMAX",
+          "https://github.com/Askarpour/RoboMAX/blob/main/Exemplars.csv",
+          "https://github.com/Askarpour/RoboMAX/blob/main/Questionnaire.pdf",
+          "https://zenodo.org/records/4613946"
+        ],
+        "verifiedAt": "2026-12-11",
+        "editorialStatus": "published",
+        "licence": "Not established; consult the original sources for reuse conditions",
+        "maintenance": "Not assessed",
+        "repository": "https://github.com/Askarpour/RoboMAX",
+        "documentation": "https://github.com/Askarpour/RoboMAX",
+        "featured": false,
+        "artifactDoi": "10.5281/zenodo.4613946"
+      },
+      {
+        "id": "mission-requirements-corpus",
+        "slug": "mission-requirements-corpus",
+        "title": "Specification Patterns — requirements corpus and replication materials",
+        "type": "Requirements corpus",
+        "summary": "Robotic mission requirements, manual annotations and extraction/analysis materials associated with Specification Patterns for Robotic Missions. Examine how requirements are classified and expressed through specification patterns.",
+        "topics": [
+          "mission-engineering",
+          "modelling"
+        ],
+        "url": "https://dsg.tuwien.ac.at/team/ctsigkanos/patterns/reqcollection/",
+        "credit": "Claudio Menghi, Christos Tsigkanos, Thorsten Berger, Patrizio Pelliccione and Carlo Ghezzi",
+        "publicationIds": [
+          "p002"
+        ],
+        "categories": [
+          "datasets",
+          "reproducibility"
+        ],
+        "contents": [
+          "Requirements data in CSV format and collection methodology.",
+          "Experiment 2 documents manual annotations, requirements spreadsheets, extraction scripts and analysis archives."
+        ],
+        "suggestedUses": [
+          "Inspect requirements and their manual classification.",
+          "Revisit the documented extraction and analysis workflow."
+        ],
+        "materials": [
+          {
+            "label": "Requirements data (CSV)",
+            "url": "https://dsg.tuwien.ac.at/team/ctsigkanos/patterns/papers-reqs-considered.csv"
+          },
+          {
+            "label": "Replication instructions and archives",
+            "url": "https://dsg.tuwien.ac.at/team/ctsigkanos/patterns/experiments/exp2/"
+          }
+        ],
+        "limitations": "These are related data and replication components, not one uniform dataset. Manual annotations require interpretation; software compatibility and execution have not been verified.",
+        "resourceIds": [
+          "mission-patterns",
+          "psalm"
+        ],
+        "sources": [
+          "https://dsg.tuwien.ac.at/team/ctsigkanos/patterns/reqcollection/",
+          "https://dsg.tuwien.ac.at/team/ctsigkanos/patterns/papers-reqs-considered.csv",
+          "https://dsg.tuwien.ac.at/team/ctsigkanos/patterns/experiments/exp2/"
+        ],
+        "verifiedAt": "2026-12-11",
+        "editorialStatus": "published",
+        "licence": "Not established; consult the original sources for reuse conditions",
+        "maintenance": "Not assessed",
+        "repository": "",
+        "documentation": "https://dsg.tuwien.ac.at/team/ctsigkanos/patterns/reqcollection/",
+        "featured": false
+      },
+      {
+        "id": "mission-formalisms-replication",
+        "slug": "mission-formalisms-replication",
+        "title": "Robotic mission formalisms — replication package",
+        "type": "Replication package",
+        "summary": "Materials accompanying a comparison of Behavior Trees, State Machines, Hierarchical Task Networks and BPMN. The study considers 11 scenarios, including six from RoboMAX, with modelling and expert-validation materials.",
+        "topics": [
+          "mission-engineering",
+          "modelling"
+        ],
+        "url": "https://gssi-robotics.github.io/robotic-mission-formalisms/",
+        "credit": "Gianluca Filippone, Sara Pettinari and Patrizio Pelliccione",
+        "publicationIds": [
+          "pp305"
+        ],
+        "categories": [
+          "reproducibility"
+        ],
+        "contents": [
+          "Scenario descriptions, comparative mission models and tool analysis documented by the study.",
+          "Expert-validation questionnaire, anonymized answers and interview summary documented in the paper."
+        ],
+        "suggestedUses": [
+          "Examine how the four formalisms represent mission concepts.",
+          "Consult the modelling choices and expert-validation evidence behind the comparison."
+        ],
+        "materials": [
+          {
+            "label": "Replication materials",
+            "url": "https://gssi-robotics.github.io/robotic-mission-formalisms/"
+          },
+          {
+            "label": "Package repository",
+            "url": "https://github.com/gssi-robotics/robotic-mission-formalisms"
+          },
+          {
+            "label": "Study and authors",
+            "url": "https://arxiv.org/abs/2603.15427"
+          }
+        ],
+        "limitations": "The package website and repository are accessible. Individual model coverage, editable formats, runtime prerequisites and execution have not been verified. A model for every scenario in every formalism is not assumed.",
+        "resourceIds": [
+          "robomax-exemplars"
+        ],
+        "sources": [
+          "https://gssi-robotics.github.io/robotic-mission-formalisms/",
+          "https://github.com/gssi-robotics/robotic-mission-formalisms",
+          "https://arxiv.org/abs/2603.15427"
+        ],
+        "verifiedAt": "2026-12-11",
+        "editorialStatus": "published",
+        "licence": "Not established; consult the original sources for reuse conditions",
+        "maintenance": "Not assessed",
+        "repository": "",
+        "documentation": "https://gssi-robotics.github.io/robotic-mission-formalisms/",
+        "featured": false
       }
     ],
     "groups": [
