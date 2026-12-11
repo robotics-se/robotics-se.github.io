@@ -10266,12 +10266,12 @@
       "slug": "pp285",
       "title": "Extending FRET with SLEEC Rules: Formalization, Obligation Inference, and Monitoring",
       "year": 2026,
-      "venue": "32nd International Conference on Tools and Algorithms for the Construction and Analysis of Systems (TACAS 2026)",
+      "venue": "Tools and Algorithms for the Construction and Analysis of Systems (TACAS 2026)",
       "topics": [
         "assurance",
         "autonomy"
       ],
-      "doi": null,
+      "doi": "10.1007/978-3-032-22749-2_4",
       "metadataMatched": true,
       "affiliationStatus": "imported",
       "institutionIds": [
@@ -10415,7 +10415,7 @@
       "slug": "pp291",
       "title": "FeatX: Controlled Robot Configuration with Flexible Feature Binding",
       "year": 2026,
-      "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
+      "venue": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
       "topics": [
         "variability",
         "architecture"
@@ -10534,7 +10534,7 @@
       "slug": "pp300",
       "title": "CogNav: Human-Inspired Collision Avoidance Strategy",
       "year": 2026,
-      "venue": "8th International Workshop on Robotics Software Engineering (RoSE 2026)",
+      "venue": "Proceedings of the 8th International Workshop on Robotics Software Engineering (RoSE 2026)",
       "topics": [
         "ai-engineering",
         "autonomy"
@@ -10733,14 +10733,14 @@
       "unknownAuthorAffiliations": 5,
       "id": "pp307",
       "slug": "pp307",
-      "title": "Learning State-Space Models with Kolmogorov-Arnold Networks: an Autonomous Underwater Engineering perspective",
+      "title": "Learning state-space models with Kolmogorov-Arnold networks: an autonomous underwater engineering perspective",
       "year": 2026,
-      "venue": "ISA Transactions: The Journal of Automation, ISA, The International Society of Automation.",
+      "venue": "ISA Transactions",
       "topics": [
         "ai-engineering",
         "autonomy"
       ],
-      "doi": null,
+      "doi": "10.1016/j.isatra.2026.09.020",
       "metadataMatched": true,
       "affiliationStatus": "unknown",
       "institutionIds": [],
@@ -10753,14 +10753,14 @@
       "unknownAuthorAffiliations": 0,
       "id": "pp309",
       "slug": "pp309",
-      "title": "Multi-3 Adaptive Coordination of Robots",
-      "year": 2026,
+      "title": "Multi-3 adaptive coordination of robots",
+      "year": 2027,
       "venue": "Robotics and Autonomous Systems",
       "topics": [
         "mission-engineering",
         "autonomy"
       ],
-      "doi": null,
+      "doi": "10.1016/j.robot.2026.105770",
       "metadataMatched": true,
       "affiliationStatus": "imported",
       "institutionIds": [
@@ -10775,7 +10775,7 @@
           ],
           "status": "imported",
           "sourceName": "Juan Antonio Piñera García",
-          "name": "Juan Antonio Pinera Garcia"
+          "name": "Juan Antonio Piñera García"
         },
         {
           "authorIndex": 1,

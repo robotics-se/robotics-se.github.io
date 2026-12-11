@@ -53,7 +53,7 @@ if (form) {
     records.forEach(record => {
       const match = Object.entries(values).every(([key,value]) => !value || (key === 'q'
         ? normalise(value).trim().split(/\s+/).every(term => normalise(record.dataset.search || '').includes(term))
-        : key === 'topic' ? (record.dataset.topic || '').split(' ').includes(value) : record.dataset[key] === value));
+        : (key === 'topic' || key === 'category') ? (record.dataset[key] || '').split(' ').includes(value) : record.dataset[key] === value));
       record.hidden = !match;if(match) shown++;
     });
     count.textContent = `${shown} of ${records.length} ${records.length === 1 ? 'record' : 'records'}`;

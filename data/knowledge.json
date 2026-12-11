@@ -3551,11 +3551,12 @@
           "assurance",
           "autonomy"
         ],
-        "url": "https://publicationslist.org/patrizio.pelliccione",
+        "url": "https://doi.org/10.1007/978-3-032-22749-2_4",
         "sources": [
-          "https://publicationslist.org/patrizio.pelliccione"
+          "https://publicationslist.org/patrizio.pelliccione",
+          "https://link.springer.com/chapter/10.1007/978-3-032-22749-2_4"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "authors": [
           "Mahrokh Mirani",
@@ -3565,11 +3566,11 @@
           "Nicolas Troquard"
         ],
         "year": 2026,
-        "venue": "32nd International Conference on Tools and Algorithms for the Construction and Analysis of Systems (TACAS 2026)",
+        "venue": "Tools and Algorithms for the Construction and Analysis of Systems (TACAS 2026)",
         "type": "Conference paper",
-        "doi": "",
+        "doi": "10.1007/978-3-032-22749-2_4",
         "openAccess": "",
-        "provenance": "Metadata checked against the author-maintained bibliography. Where a DOI or independent record is unavailable, publication details are reported as listed by the author; no DOI is inferred.",
+        "provenance": "Springer’s chapter record identifies the published TACAS 2026 contribution, LNCS volume 16506 and pages 65–84.",
         "collectionExpansion": true,
         "founderSourceRef": 285,
         "keywords": [
@@ -3577,7 +3578,13 @@
           "normative requirements",
           "responsible robotics",
           "SLEEC"
-        ]
+        ],
+        "publicationStatus": "published",
+        "sourceType": "publisher",
+        "series": "Lecture Notes in Computer Science",
+        "volume": "16506",
+        "pages": "65–84",
+        "publisher": "Springer"
       },
       {
         "id": "pp289",
@@ -3621,11 +3628,14 @@
           "variability",
           "architecture"
         ],
-        "url": "https://publicationslist.org/patrizio.pelliccione",
+        "url": "https://iris.gssi.it/handle/20.500.12571/38186",
         "sources": [
-          "https://publicationslist.org/patrizio.pelliccione"
+          "https://publicationslist.org/patrizio.pelliccione",
+          "https://iris.gssi.it/handle/20.500.12571/38186",
+          "https://se.rub.de/wp-content/uploads/2026/03/2026-icra-featx.pdf",
+          "https://ras.papercept.net/conferences/conferences/ICRA26/program/ICRA26_ContentListWeb_5.html"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "authors": [
           "Jude Gyimah",
@@ -3634,13 +3644,15 @@
           "Patrizio Pelliccione"
         ],
         "year": 2026,
-        "venue": "IEEE International Conference on Robotics and Automation (ICRA)",
+        "venue": "2026 IEEE International Conference on Robotics and Automation (ICRA)",
         "type": "Conference paper",
         "doi": "",
-        "openAccess": "",
-        "provenance": "Metadata checked against the author-maintained bibliography. Where a DOI or independent record is unavailable, publication details are reported as listed by the author; no DOI is inferred.",
+        "openAccess": "https://se.rub.de/wp-content/uploads/2026/03/2026-icra-featx.pdf",
+        "provenance": "The GSSI institutional record, RUB open copy and ICRA programme entry ThI1I.316 identify the main-programme conference contribution. The institutional repository is distinct from a publisher record; no DOI or definitive pagination is inferred.",
         "collectionExpansion": true,
-        "founderSourceRef": 291
+        "founderSourceRef": 291,
+        "sourceType": "institutional-repository",
+        "publicationStatus": "published"
       },
       {
         "id": "pp299",
@@ -3681,11 +3693,14 @@
           "ai-engineering",
           "autonomy"
         ],
-        "url": "https://publicationslist.org/patrizio.pelliccione",
+        "url": "https://ceur-ws.org/Vol-4243/paper1.pdf",
         "sources": [
-          "https://publicationslist.org/patrizio.pelliccione"
+          "https://publicationslist.org/patrizio.pelliccione",
+          "https://ceur-ws.org/Vol-4243/",
+          "https://ceur-ws.org/Vol-4243/paper1.pdf",
+          "https://rose-workshops.github.io/rose2026/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "authors": [
           "Mahsa Nikmard",
@@ -3693,13 +3708,18 @@
           "Gianlorenzo D’Angelo"
         ],
         "year": 2026,
-        "venue": "8th International Workshop on Robotics Software Engineering (RoSE 2026)",
-        "type": "Conference paper",
+        "venue": "Proceedings of the 8th International Workshop on Robotics Software Engineering (RoSE 2026)",
+        "type": "Workshop paper",
         "doi": "",
-        "openAccess": "",
-        "provenance": "Metadata checked against the author-maintained bibliography. Where a DOI or independent record is unavailable, publication details are reported as listed by the author; no DOI is inferred.",
+        "openAccess": "https://ceur-ws.org/Vol-4243/paper1.pdf",
+        "provenance": "Published in CEUR Workshop Proceedings 4243. The RoSE programme identifies the work-in-progress track, separately from the main ICRA proceedings. No DOI or page range is inferred.",
         "collectionExpansion": true,
-        "founderSourceRef": 300
+        "founderSourceRef": 300,
+        "publicationStatus": "published",
+        "sourceType": "proceedings",
+        "series": "CEUR Workshop Proceedings",
+        "volume": "4243",
+        "note": "RoSE 2026, work-in-progress track"
       },
       {
         "id": "pp301",
@@ -3794,17 +3814,19 @@
       {
         "id": "pp307",
         "slug": "pp307",
-        "title": "Learning State-Space Models with Kolmogorov-Arnold Networks: an Autonomous Underwater Engineering perspective",
+        "title": "Learning state-space models with Kolmogorov-Arnold networks: an autonomous underwater engineering perspective",
         "summary": "Examines learned state-space models from an autonomous-underwater-engineering perspective.",
         "topics": [
           "ai-engineering",
           "autonomy"
         ],
-        "url": "https://publicationslist.org/patrizio.pelliccione",
+        "url": "https://doi.org/10.1016/j.isatra.2026.09.020",
         "sources": [
-          "https://publicationslist.org/patrizio.pelliccione"
+          "https://publicationslist.org/patrizio.pelliccione",
+          "https://www.sciencedirect.com/science/article/pii/S0019057826004891",
+          "https://pubmed.ncbi.nlm.nih.gov/42805870/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "authors": [
           "Daniele Masti",
@@ -3814,49 +3836,68 @@
           "Patrizio Pelliccione"
         ],
         "year": 2026,
-        "venue": "ISA Transactions: The Journal of Automation, ISA, The International Society of Automation.",
-        "type": "Author-listed article",
-        "doi": "",
+        "venue": "ISA Transactions",
+        "type": "Journal article",
+        "doi": "10.1016/j.isatra.2026.09.020",
         "openAccess": "",
-        "provenance": "Metadata checked against the author-maintained bibliography. Where a DOI or independent record is unavailable, publication details are reported as listed by the author; no DOI is inferred. Independent publisher publication status has not been established; this is not presented as a verified published journal article.",
+        "provenance": "Publisher and PubMed records identify the published article in ISA Transactions, volume 178, November 2026, pages 520–530.",
         "collectionExpansion": true,
-        "founderSourceRef": 307
+        "founderSourceRef": 307,
+        "publicationStatus": "published",
+        "sourceType": "publisher",
+        "volume": "178",
+        "pages": "520–530",
+        "month": "nov"
       },
       {
         "id": "pp309",
         "slug": "pp309",
-        "title": "Multi-3 Adaptive Coordination of Robots",
-        "summary": "Addresses adaptive coordination among robots; retained as an author-listed article pending independent publication-status verification.",
+        "title": "Multi-3 adaptive coordination of robots",
+        "summary": "Addresses adaptive coordination among robots. Assigned to the January 2027 issue of Robotics and Autonomous Systems, following online publication in 2026.",
         "topics": [
           "mission-engineering",
           "autonomy"
         ],
-        "url": "https://publicationslist.org/patrizio.pelliccione",
+        "url": "https://doi.org/10.1016/j.robot.2026.105770",
         "sources": [
-          "https://publicationslist.org/patrizio.pelliccione"
+          "https://publicationslist.org/patrizio.pelliccione",
+          "https://www.sciencedirect.com/science/article/pii/S0921889026004422",
+          "https://ricerca.univaq.it/handle/11697/289299"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "authors": [
-          "Juan Antonio Pinera Garcia",
+          "Juan Antonio Piñera García",
           "Gianluca Filippone",
           "Marco Autili",
           "Patrizio Pelliccione"
         ],
-        "year": 2026,
+        "year": 2027,
         "venue": "Robotics and Autonomous Systems",
-        "type": "Author-listed article",
-        "doi": "",
+        "type": "Journal article",
+        "doi": "10.1016/j.robot.2026.105770",
         "openAccess": "",
-        "provenance": "Metadata checked against the author-maintained bibliography. Where a DOI or independent record is unavailable, publication details are reported as listed by the author; no DOI is inferred. Independent publisher publication status has not been established; this is not presented as a verified published journal article.",
+        "provenance": "The publisher assigns the article to Robotics and Autonomous Systems, volume 207, January 2027, article 105770. Citation year follows the issue; online publication year 2026 is recorded separately without a precise online date.",
         "collectionExpansion": true,
-        "founderSourceRef": 309
+        "founderSourceRef": 309,
+        "authorBibtex": [
+          "Piñera García, Juan Antonio",
+          "Filippone, Gianluca",
+          "Autili, Marco",
+          "Pelliccione, Patrizio"
+        ],
+        "onlineYear": 2026,
+        "month": "jan",
+        "volume": "207",
+        "articleNumber": "105770",
+        "publicationStatus": "published",
+        "sourceType": "publisher"
       },
       {
         "id": "pp310",
         "slug": "pp310",
         "title": "Ethics-aware Adjustable Autonomous Systems",
-        "summary": "Studies adjustable autonomy with ethical concerns; retained as an author-listed article pending independent publication-status verification.",
+        "summary": "Studies adjustable autonomy with ethical concerns. To appear in Philosophical Transactions of the Royal Society A.",
         "topics": [
           "assurance",
           "autonomy"
@@ -3865,7 +3906,7 @@
         "sources": [
           "https://publicationslist.org/patrizio.pelliccione"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "authors": [
           "Marco Autili",
@@ -3875,10 +3916,10 @@
         ],
         "year": 2026,
         "venue": "Philosophical Transactions of the Royal Society A: Mathematical, physical and engineering sciences",
-        "type": "Author-listed article",
+        "type": "Journal article",
         "doi": "",
         "openAccess": "",
-        "provenance": "Metadata checked against the author-maintained bibliography. Where a DOI or independent record is unavailable, publication details are reported as listed by the author; no DOI is inferred. Independent publisher publication status has not been established; this is not presented as a verified published journal article.",
+        "provenance": "To appear, confirmed by coauthor Patrizio Pelliccione. Year and venue follow the author-maintained bibliography; no DOI, volume, issue or pages have been inferred.",
         "collectionExpansion": true,
         "founderSourceRef": 310,
         "keywords": [
@@ -3886,13 +3927,16 @@
           "normative requirements",
           "responsible robotics",
           "SLEEC"
-        ]
+        ],
+        "publicationStatus": "in-press",
+        "note": "to appear",
+        "sourceType": "author-bibliography"
       },
       {
         "id": "pp312",
         "slug": "pp312",
         "title": "Adaptive and Transparent Architectures for Autonomous Systems",
-        "summary": "Connects adaptation and transparency in autonomous-system architectures; retained as an author-listed article pending independent publication-status verification.",
+        "summary": "Connects adaptation and transparency in autonomous-system architectures. To appear in Philosophical Transactions A.",
         "topics": [
           "architecture",
           "autonomy"
@@ -3901,7 +3945,7 @@
         "sources": [
           "https://publicationslist.org/patrizio.pelliccione"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "authors": [
           "Dhaminda B. Abeywickrama",
@@ -3920,12 +3964,15 @@
         ],
         "year": 2026,
         "venue": "Philosophical Transactions A",
-        "type": "Author-listed article",
+        "type": "Journal article",
         "doi": "",
         "openAccess": "",
-        "provenance": "Metadata checked against the author-maintained bibliography. Where a DOI or independent record is unavailable, publication details are reported as listed by the author; no DOI is inferred. Independent publisher publication status has not been established; this is not presented as a verified published journal article.",
+        "provenance": "To appear, confirmed by coauthor Patrizio Pelliccione. Year and venue follow the author-maintained bibliography; no DOI, volume, issue or pages have been inferred.",
         "collectionExpansion": true,
-        "founderSourceRef": 312
+        "founderSourceRef": 312,
+        "publicationStatus": "in-press",
+        "note": "to appear",
+        "sourceType": "author-bibliography"
       },
       {
         "id": "sp-j-1",
@@ -5044,7 +5091,11 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://dsg.tuwien.ac.at/team/ctsigkanos/patterns/",
-        "featured": true
+        "featured": true,
+        "categories": [
+          "patterns",
+          "languages"
+        ]
       },
       {
         "id": "quartet",
@@ -5073,7 +5124,11 @@
         "repository": "",
         "documentation": "https://roboticpatterns.com/quantitative",
         "featured": true,
-        "provenance": "Original catalogue retrieved and checked via HTTPS after an initial browser-fetch failure. Metadata for the associated paper is cross-checked against the publisher deposit."
+        "provenance": "Original catalogue retrieved and checked via HTTPS after an initial browser-fetch failure. Metadata for the associated paper is cross-checked against the publisher deposit.",
+        "categories": [
+          "patterns",
+          "languages"
+        ]
       },
       {
         "id": "robostar",
@@ -5100,7 +5155,11 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://www.robostar.hosted.york.ac.uk/",
-        "featured": true
+        "featured": true,
+        "categories": [
+          "engineering",
+          "verification"
+        ]
       },
       {
         "id": "psalm",
@@ -5126,7 +5185,11 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://github.com/claudiomenghi/PsAlM",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "languages",
+          "engineering"
+        ]
       },
       {
         "id": "promise",
@@ -5151,7 +5214,10 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://sites.google.com/view/promise-dsl/home",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "languages"
+        ]
       },
       {
         "id": "ros-rvft",
@@ -5177,7 +5243,10 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://ros-rvft.github.io/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "guidelines"
+        ]
       },
       {
         "id": "robochart",
@@ -5203,7 +5272,11 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://robostar.cs.york.ac.uk/notations/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "languages",
+          "verification"
+        ]
       },
       {
         "id": "robosim",
@@ -5227,7 +5300,11 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://robostar.cs.york.ac.uk/notations/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "languages",
+          "simulation"
+        ]
       },
       {
         "id": "roboarch",
@@ -5251,7 +5328,10 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://robostar.cs.york.ac.uk/notations/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "languages"
+        ]
       },
       {
         "id": "roboscene",
@@ -5275,7 +5355,10 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://robostar.cs.york.ac.uk/notations/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "languages"
+        ]
       },
       {
         "id": "roboworld",
@@ -5300,7 +5383,10 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://robostar.cs.york.ac.uk/notations/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "languages"
+        ]
       },
       {
         "id": "behaviortree-cpp",
@@ -5324,7 +5410,10 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://www.behaviortree.dev/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "engineering"
+        ]
       },
       {
         "id": "webots",
@@ -5337,18 +5426,22 @@
         ],
         "url": "https://cyberbotics.com/",
         "sources": [
-          "https://cyberbotics.com/"
+          "https://cyberbotics.com/",
+          "https://github.com/cyberbotics/webots"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "type": "Simulator",
         "credit": "Cyberbotics and Webots contributors",
         "publicationIds": [],
         "licence": "Not independently verified; consult the original source",
-        "maintenance": "Not assessed",
-        "repository": "",
+        "maintenance": "Active development documented by the official project: Cyberbotics states that it continues to develop Webots, with releases and nightly builds. Checked 11 December 2026.",
+        "repository": "https://github.com/cyberbotics/webots",
         "documentation": "https://cyberbotics.com/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "simulation"
+        ]
       },
       {
         "id": "saycan",
@@ -5372,7 +5465,11 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://say-can.github.io/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "ai",
+          "reproducibility"
+        ]
       },
       {
         "id": "code-as-policies",
@@ -5396,7 +5493,11 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://code-as-policies.github.io/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "ai",
+          "reproducibility"
+        ]
       },
       {
         "id": "openvla",
@@ -5420,7 +5521,11 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://openvla.github.io/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "ai",
+          "engineering"
+        ]
       },
       {
         "id": "progprompt",
@@ -5444,7 +5549,11 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://progprompt.github.io/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "ai",
+          "reproducibility"
+        ]
       },
       {
         "id": "co-sleec",
@@ -5473,7 +5582,11 @@
         "maintenance": "Not assessed",
         "repository": "https://github.com/gssi-robotics/co-sleec",
         "documentation": "https://github.com/gssi-robotics/co-sleec",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "engineering",
+          "verification"
+        ]
       },
       {
         "id": "fame",
@@ -5503,7 +5616,11 @@
         "maintenance": "Not assessed",
         "repository": "https://github.com/SaraPettinari/fame",
         "documentation": "https://pros.unicam.it/fame/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "engineering",
+          "languages"
+        ]
       },
       {
         "id": "robotrace",
@@ -5532,7 +5649,11 @@
         "maintenance": "Not assessed",
         "repository": "https://github.com/SaraPettinari/robotrace",
         "documentation": "https://github.com/SaraPettinari/robotrace",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "verification",
+          "engineering"
+        ]
       },
       {
         "id": "pursue",
@@ -5559,7 +5680,11 @@
         "maintenance": "Not assessed",
         "repository": "https://github.com/deib-polimi/PuRSUE",
         "documentation": "https://github.com/deib-polimi/PuRSUE",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "verification",
+          "engineering"
+        ]
       },
       {
         "id": "flyaq",
@@ -5587,7 +5712,10 @@
         "maintenance": "Not assessed",
         "repository": "",
         "documentation": "https://iris.gssi.it/handle/20.500.12571/17926",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "engineering"
+        ]
       },
       {
         "id": "twinarch",
@@ -5615,7 +5743,10 @@
         "maintenance": "Not assessed",
         "repository": "https://github.com/alessandrasomma28/twinarch",
         "documentation": "https://alessandrasomma28.github.io/twinarch/",
-        "featured": false
+        "featured": false,
+        "categories": [
+          "patterns"
+        ]
       },
       {
         "id": "py-trees",
@@ -5643,7 +5774,10 @@
         "repository": "https://github.com/splintered-reality/py_trees",
         "documentation": "https://py-trees.readthedocs.io/",
         "featured": false,
-        "provenance": "Identity and scope checked against original repository or product documentation. Listing does not independently establish fitness for a particular deployment or current compatibility."
+        "provenance": "Identity and scope checked against original repository or product documentation. Listing does not independently establish fitness for a particular deployment or current compatibility.",
+        "categories": [
+          "engineering"
+        ]
       },
       {
         "id": "rosmonitoring",
@@ -5669,7 +5803,10 @@
         "repository": "https://github.com/autonomy-and-verification-uol/ROSMonitoring",
         "documentation": "https://github.com/autonomy-and-verification-uol/ROSMonitoring",
         "featured": false,
-        "provenance": "Identity and scope checked against original repository or product documentation. Listing does not independently establish fitness for a particular deployment or current compatibility."
+        "provenance": "Identity and scope checked against original repository or product documentation. Listing does not independently establish fitness for a particular deployment or current compatibility.",
+        "categories": [
+          "verification"
+        ]
       },
       {
         "id": "pyrobot",
@@ -5686,7 +5823,7 @@
           "https://pyrobot.org/docs/overview",
           "https://github.com/facebookresearch/pyrobot"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-11",
         "editorialStatus": "published",
         "type": "Research framework",
         "credit": "PyRobot / facebookresearch contributors",
@@ -5696,7 +5833,10 @@
         "repository": "https://github.com/facebookresearch/pyrobot",
         "documentation": "https://pyrobot.org/docs/overview",
         "featured": false,
-        "provenance": "Identity and scope checked against original repository or product documentation. Listing does not independently establish fitness for a particular deployment or current compatibility."
+        "provenance": "Identity and scope checked against original repository or product documentation. Listing does not independently establish fitness for a particular deployment or current compatibility.",
+        "categories": [
+          "engineering"
+        ]
       },
       {
         "id": "viam",
@@ -5723,7 +5863,44 @@
         "repository": "",
         "documentation": "https://docs.viam.com/",
         "featured": false,
-        "provenance": "Identity and scope checked against original repository or product documentation. Listing does not independently establish fitness for a particular deployment or current compatibility."
+        "provenance": "Identity and scope checked against original repository or product documentation. Listing does not independently establish fitness for a particular deployment or current compatibility.",
+        "categories": [
+          "engineering"
+        ]
+      },
+      {
+        "id": "onera-robot-skills",
+        "slug": "onera-robot-skills",
+        "title": "ONERA Robot Skills",
+        "summary": "A skill-based robotics toolchain combining RobotLanguage specifications, consistency checking and ROS 2 code generation. Skillset models describe resources, execution conditions and behaviour; generated managers connect skills with robot implementations and higher-level decision making.",
+        "topics": [
+          "modelling",
+          "architecture",
+          "verification-testing",
+          "middleware"
+        ],
+        "url": "https://onera-robot-skills.gitlab.io/",
+        "sources": [
+          "https://onera-robot-skills.gitlab.io/",
+          "https://onera-robot-skills.gitlab.io/introduction.html",
+          "https://onera-robot-skills.gitlab.io/install.html"
+        ],
+        "verifiedAt": "2026-12-11",
+        "editorialStatus": "published",
+        "type": "Framework",
+        "credit": "ONERA Robot Skills contributors",
+        "publicationIds": [],
+        "licence": "Consult the original repository and individual components; not independently assessed",
+        "maintenance": "Not assessed",
+        "repository": "https://gitlab.com/onera-robot-skills/robot_language",
+        "documentation": "https://onera-robot-skills.gitlab.io/",
+        "featured": false,
+        "categories": [
+          "languages",
+          "engineering",
+          "verification"
+        ],
+        "provenance": "Scope checked against the official introduction and installation guide. Installation documentation identifies the RobotLanguage parser, verification tool and ROS 2 generator. The documentation provides associated publications and tutorials; current maintenance and deployment readiness have not been independently established."
       }
     ],
     "groups": [
@@ -7591,7 +7768,8 @@
         "editorialStatus": "published",
         "level": "Intermediate",
         "type": "Keynote & slides",
-        "licence": "Consult the original source; materials are linked, not rehosted."
+        "licence": "Consult the original source; materials are linked, not rehosted.",
+        "educationCategory": "talks"
       },
       {
         "id": "robochart-learning",
@@ -7610,7 +7788,8 @@
         "editorialStatus": "published",
         "level": "Intermediate",
         "type": "Tutorials & manuals",
-        "licence": "Consult the original source; materials are linked, not rehosted."
+        "licence": "Consult the original source; materials are linked, not rehosted.",
+        "educationCategory": "tutorials"
       },
       {
         "id": "behaviortree-learning",
@@ -7629,7 +7808,8 @@
         "editorialStatus": "published",
         "level": "Intermediate",
         "type": "Documentation",
-        "licence": "Consult the original source; materials are linked, not rehosted."
+        "licence": "Consult the original source; materials are linked, not rehosted.",
+        "educationCategory": "tutorials"
       },
       {
         "id": "webots-learning",
@@ -7648,7 +7828,8 @@
         "editorialStatus": "published",
         "level": "Introductory",
         "type": "Tutorials",
-        "licence": "Consult the original source; materials are linked, not rehosted."
+        "licence": "Consult the original source; materials are linked, not rehosted.",
+        "educationCategory": "tutorials"
       },
       {
         "id": "robolab-bari",
@@ -7668,7 +7849,8 @@
         "editorialStatus": "published",
         "level": "Students & educators",
         "type": "Research meeting talk",
-        "licence": "Consult the original source; materials are linked, not rehosted."
+        "licence": "Consult the original source; materials are linked, not rehosted.",
+        "educationCategory": "experiences"
       }
     ],
     "perspectives": [
@@ -8786,7 +8968,9 @@
         ],
         "note": "The steering page retains some historical affiliations; use institutional profiles for present affiliations. RoSE 2027 remains proposed, with confirmation and dates pending.",
         "verifiedAt": "2026-11-25",
-        "editorialStatus": "published"
+        "editorialStatus": "published",
+        "eventSeries": true,
+        "portalRoute": "events/rose/"
       },
       {
         "id": "eurobotics-software",
@@ -8965,7 +9149,8 @@
         ],
         "note": "The series site documents MODELS 2018 and 2019, alongside earlier STAF and RoboCup editions. Its latest displayed edition is 2020; no current recurrence is inferred.",
         "verifiedAt": "2026-11-25",
-        "editorialStatus": "published"
+        "editorialStatus": "published",
+        "eventSeries": true
       },
       {
         "id": "dslrob",
@@ -9102,7 +9287,10 @@
         ],
         "note": "The meetings are distinct from RoSE and are not a proceedings publication venue.",
         "verifiedAt": "2026-11-25",
-        "editorialStatus": "published"
+        "editorialStatus": "published",
+        "eventSeries": true,
+        "portalRoute": "events/rse/",
+        "eventContext": "Initiated in 2022 by Patrizio Pelliccione, Thorsten Berger and Davide Brugali, who form the steering committee. The meetings prioritise discussion and feedback rather than proceedings."
       },
       {
         "id": "ieee-ras",
@@ -12614,6 +12802,139 @@
         "identifiers": [],
         "verifiedAt": "2026-12-11",
         "editorialStatus": "published"
+      },
+      {
+        "id": "marco-autili",
+        "title": "Marco Autili",
+        "institution": "University of L’Aquila",
+        "groupIds": [
+          "sosy-univaq"
+        ],
+        "topics": [
+          "mission-engineering",
+          "multi-robot",
+          "autonomy",
+          "assurance"
+        ],
+        "summary": "Automated synthesis, mission adaptation and distributed coordination support his work on self-adaptive multi-robot systems. Ethics-aware negotiation connects autonomous behaviour with context and user preferences.",
+        "sources": [
+          "https://people.disim.univaq.it/~marco.autili/",
+          "https://spaceraise.academy/pasteditions/2025/"
+        ],
+        "publicationIds": [
+          "pp193",
+          "pp253",
+          "pp270",
+          "pp283",
+          "pp284",
+          "pp309",
+          "pp310",
+          "pp312",
+          "ethics-runtime-dimension",
+          "ethics-robethichor",
+          "patterns-structured-english"
+        ],
+        "verifiedAt": "2026-12-11",
+        "slug": "marco-autili",
+        "country": "Italy",
+        "region": "Europe",
+        "groupLabel": "SoSy · Software Synthesis Lab",
+        "url": "https://people.disim.univaq.it/~marco.autili/",
+        "identifiers": [],
+        "resourceIds": [],
+        "projectIds": [],
+        "editorialStatus": "published",
+        "initials": "MA",
+        "institutionIds": [
+          "univaq"
+        ],
+        "authorAliases": [
+          "M. Autili"
+        ]
+      },
+      {
+        "id": "fabio-calefato",
+        "title": "Fabio Calefato",
+        "institution": "University of Bari Aldo Moro",
+        "groupIds": [
+          "bari-collab"
+        ],
+        "topics": [
+          "ai-engineering",
+          "verification-testing"
+        ],
+        "summary": "Collaborative software engineering and engineering for AI underpin his author-listed explorations of LLM-driven robot state machines and ROS 2 anomaly monitoring.",
+        "sources": [
+          "https://collab.di.uniba.it/fabio/"
+        ],
+        "publicationIds": [
+          "bari-llm-fsm",
+          "bari-ros-monitoring"
+        ],
+        "verifiedAt": "2026-12-11",
+        "slug": "fabio-calefato",
+        "country": "Italy",
+        "region": "Europe",
+        "groupLabel": "Collab · Collaborative Development Group",
+        "url": "https://collab.di.uniba.it/fabio/",
+        "identifiers": [],
+        "resourceIds": [],
+        "projectIds": [],
+        "editorialStatus": "published",
+        "initials": "FC",
+        "institutionIds": [
+          "inst-cff5a1caa74d"
+        ]
+      },
+      {
+        "id": "pedro-ribeiro",
+        "title": "Pedro Ribeiro",
+        "institution": "University of York",
+        "groupIds": [
+          "robostar-york"
+        ],
+        "topics": [
+          "modelling",
+          "verification-testing",
+          "assurance"
+        ],
+        "summary": "Formal modelling, verification and model-based testing connect his robotics notations and tool development with dependable robot software engineering.",
+        "sources": [
+          "https://www.cs.york.ac.uk/people/?username=pfr",
+          "https://www.robostar.hosted.york.ac.uk/robostar-summer-school/",
+          "https://lesunb.github.io/RoME26/"
+        ],
+        "publicationIds": [
+          "p018",
+          "p201",
+          "p206",
+          "p207",
+          "p216",
+          "p224",
+          "p225",
+          "p246",
+          "p293"
+        ],
+        "verifiedAt": "2026-12-11",
+        "slug": "pedro-ribeiro",
+        "country": "United Kingdom",
+        "region": "Europe",
+        "groupLabel": "Software Engineering for Robotics / RoboStar",
+        "url": "https://www.cs.york.ac.uk/people/?username=pfr",
+        "identifiers": [],
+        "resourceIds": [
+          "robochart",
+          "robosim"
+        ],
+        "projectIds": [],
+        "editorialStatus": "published",
+        "initials": "PR",
+        "institutionIds": [
+          "inst-7c3bfdb489b9"
+        ],
+        "authorAliases": [
+          "P. Ribeiro"
+        ]
       }
     ],
     "milestones": [
@@ -15459,13 +15780,15 @@
         "contributions": [
           "Scientific direction, editorial principles and publication approval."
         ],
-        "photo": null,
+        "photo": "assets/team/patrizio-pelliccione.jpg",
         "identifiers": {},
         "sources": [
-          "https://www.patriziopelliccione.com/"
+          "https://www.patriziopelliccione.com/",
+          "https://www.gssi.it/people/professors/lectures-computer-science/item/11874-pelliccione-patrizio"
         ],
-        "verifiedAt": "2026-11-26",
-        "editorialStatus": "published"
+        "verifiedAt": "2026-12-11",
+        "editorialStatus": "published",
+        "photoSource": "https://www.gssi.it/people/professors/lectures-computer-science/item/11874-pelliccione-patrizio"
       },
       {
         "id": "ricardo-diniz-caldas",
@@ -15485,16 +15808,18 @@
         "contributions": [
           "Original collaboration map concept and implementation."
         ],
-        "photo": null,
+        "photo": "assets/team/ricardo-diniz-caldas.jpg",
         "identifiers": {
           "orcid": "https://orcid.org/0000-0001-9997-8487"
         },
         "sources": [
           "https://ricardodcaldas.com/",
-          "https://orcid.org/0000-0001-9997-8487"
+          "https://orcid.org/0000-0001-9997-8487",
+          "https://www.gssi.it/people/post-doc/post-doc-computer-science/item/25684-diniz-caldas-ricardo"
         ],
-        "verifiedAt": "2026-11-26",
-        "editorialStatus": "published"
+        "verifiedAt": "2026-12-11",
+        "editorialStatus": "published",
+        "photoSource": "https://www.gssi.it/people/post-doc/post-doc-computer-science/item/25684-diniz-caldas-ricardo"
       },
       {
         "id": "gianluca-filippone",
@@ -15512,13 +15837,15 @@
           "Distributed and multi-robot systems"
         ],
         "contributions": [],
-        "photo": null,
+        "photo": "assets/team/gianluca-filippone.jpg",
         "identifiers": {},
         "sources": [
-          "https://gianlucafilippone.github.io/"
+          "https://gianlucafilippone.github.io/",
+          "https://www.gssi.it/people/post-doc/post-doc-computer-science/item/25234-filippone-gianluca"
         ],
-        "verifiedAt": "2026-11-26",
-        "editorialStatus": "published"
+        "verifiedAt": "2026-12-11",
+        "editorialStatus": "published",
+        "photoSource": "https://www.gssi.it/people/post-doc/post-doc-computer-science/item/25234-filippone-gianluca"
       },
       {
         "id": "sara-pettinari",
@@ -15536,15 +15863,17 @@
           "Autonomous robotic systems"
         ],
         "contributions": [],
-        "photo": null,
+        "photo": "assets/team/sara-pettinari.jpg",
         "identifiers": {
           "orcid": "https://orcid.org/0000-0002-5548-9806"
         },
         "sources": [
-          "https://sarapettinari.github.io/"
+          "https://sarapettinari.github.io/",
+          "https://www.gssi.it/people/post-doc/post-doc-computer-science/item/25380-pettinari-sara"
         ],
-        "verifiedAt": "2026-11-26",
-        "editorialStatus": "published"
+        "verifiedAt": "2026-12-11",
+        "editorialStatus": "published",
+        "photoSource": "https://www.gssi.it/people/post-doc/post-doc-computer-science/item/25380-pettinari-sara"
       }
     ],
     "publication-affiliations": [
@@ -24069,5 +24398,43 @@
         "classification": "editorial research direction"
       }
     ]
-  }
+  },
+  "resourceCategories": [
+    {
+      "id": "languages",
+      "title": "Modelling and specification languages"
+    },
+    {
+      "id": "engineering",
+      "title": "Engineering tools and frameworks"
+    },
+    {
+      "id": "verification",
+      "title": "Verification, validation and testing tools"
+    },
+    {
+      "id": "simulation",
+      "title": "Simulation environments"
+    },
+    {
+      "id": "patterns",
+      "title": "Patterns, catalogues and reference architectures"
+    },
+    {
+      "id": "datasets",
+      "title": "Datasets and benchmarks"
+    },
+    {
+      "id": "guidelines",
+      "title": "Guidelines and engineering practices"
+    },
+    {
+      "id": "reproducibility",
+      "title": "Reproducibility artefacts"
+    },
+    {
+      "id": "ai",
+      "title": "AI models and associated engineering resources"
+    }
+  ]
 }

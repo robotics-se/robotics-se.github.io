@@ -701,13 +701,13 @@
       "id": "publications:pp307",
       "entityId": "pp307",
       "type": "publications",
-      "title": "Learning State-Space Models with Kolmogorov-Arnold Networks: an Autonomous Underwater Engineering perspective"
+      "title": "Learning state-space models with Kolmogorov-Arnold networks: an autonomous underwater engineering perspective"
     },
     {
       "id": "publications:pp309",
       "entityId": "pp309",
       "type": "publications",
-      "title": "Multi-3 Adaptive Coordination of Robots"
+      "title": "Multi-3 adaptive coordination of robots"
     },
     {
       "id": "publications:pp310",
@@ -1086,6 +1086,12 @@
       "entityId": "viam",
       "type": "resources",
       "title": "Viam"
+    },
+    {
+      "id": "resources:onera-robot-skills",
+      "entityId": "onera-robot-skills",
+      "type": "resources",
+      "title": "ONERA Robot Skills"
     },
     {
       "id": "groups:robostar-york",
@@ -2106,6 +2112,24 @@
       "entityId": "filippo-lanubile",
       "type": "researchers",
       "title": "Filippo Lanubile"
+    },
+    {
+      "id": "researchers:marco-autili",
+      "entityId": "marco-autili",
+      "type": "researchers",
+      "title": "Marco Autili"
+    },
+    {
+      "id": "researchers:fabio-calefato",
+      "entityId": "fabio-calefato",
+      "type": "researchers",
+      "title": "Fabio Calefato"
+    },
+    {
+      "id": "researchers:pedro-ribeiro",
+      "entityId": "pedro-ribeiro",
+      "type": "researchers",
+      "title": "Pedro Ribeiro"
     },
     {
       "id": "milestones:player",
@@ -4982,6 +5006,26 @@
     {
       "source": "resources:viam",
       "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "topics:middleware",
       "type": "classified-in"
     },
     {
@@ -11285,6 +11329,201 @@
       "type": "current-affiliation"
     },
     {
+      "source": "researchers:marco-autili",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "topics:multi-robot",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp193",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp253",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp270",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp283",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp284",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp309",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp310",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp312",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:ethics-runtime-dimension",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:ethics-robethichor",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:patterns-structured-english",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "groups:sosy-univaq",
+      "type": "group"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "institutions:univaq",
+      "type": "current-affiliation"
+    },
+    {
+      "source": "researchers:fabio-calefato",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:fabio-calefato",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:fabio-calefato",
+      "target": "publications:bari-llm-fsm",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:fabio-calefato",
+      "target": "publications:bari-ros-monitoring",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:fabio-calefato",
+      "target": "groups:bari-collab",
+      "type": "group"
+    },
+    {
+      "source": "researchers:fabio-calefato",
+      "target": "institutions:inst-cff5a1caa74d",
+      "type": "current-affiliation"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p018",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p201",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p206",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p207",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p216",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p224",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p225",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p246",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p293",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "resources:robochart",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "resources:robosim",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "groups:robostar-york",
+      "type": "group"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "institutions:inst-7c3bfdb489b9",
+      "type": "current-affiliation"
+    },
+    {
       "source": "milestones:player",
       "target": "topics:middleware",
       "type": "classified-in"
@@ -11835,6 +12074,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p018",
+      "type": "authored",
+      "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:ana-cavalcanti",
       "target": "publications:p018",
       "type": "authored",
@@ -11859,6 +12106,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p201",
+      "type": "authored",
+      "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:radu-calinescu",
       "target": "publications:p201",
       "type": "authored",
@@ -11875,10 +12130,26 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p206",
+      "type": "authored",
+      "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:ana-cavalcanti",
       "target": "publications:p206",
       "type": "authored",
       "authorIndex": 3,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p207",
+      "type": "authored",
+      "authorIndex": 0,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -11901,6 +12172,46 @@
     {
       "source": "researchers:ana-cavalcanti",
       "target": "publications:p208",
+      "type": "authored",
+      "authorIndex": 3,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p216",
+      "type": "authored",
+      "authorIndex": 5,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p224",
+      "type": "authored",
+      "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p225",
+      "type": "authored",
+      "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p246",
+      "type": "authored",
+      "authorIndex": 2,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:pedro-ribeiro",
+      "target": "publications:p293",
       "type": "authored",
       "authorIndex": 3,
       "basis": "exact-normalized-name",
@@ -12347,6 +12658,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp193",
+      "type": "authored",
+      "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:patrizio-pelliccione",
       "target": "publications:pp193",
       "type": "authored",
@@ -12619,6 +12938,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp253",
+      "type": "authored",
+      "authorIndex": 2,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:davide-brugali",
       "target": "publications:pp262",
       "type": "authored",
@@ -12683,6 +13010,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp270",
+      "type": "authored",
+      "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:patrizio-pelliccione",
       "target": "publications:pp270",
       "type": "authored",
@@ -12707,6 +13042,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp283",
+      "type": "authored",
+      "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:patrizio-pelliccione",
       "target": "publications:pp283",
       "type": "authored",
@@ -12719,6 +13062,14 @@
       "target": "publications:pp283",
       "type": "authored",
       "authorIndex": 5,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp284",
+      "type": "authored",
+      "authorIndex": 0,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -12891,6 +13242,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp309",
+      "type": "authored",
+      "authorIndex": 2,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:patrizio-pelliccione",
       "target": "publications:pp309",
       "type": "authored",
@@ -12899,10 +13258,26 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp310",
+      "type": "authored",
+      "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:patrizio-pelliccione",
       "target": "publications:pp310",
       "type": "authored",
       "authorIndex": 3,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:pp312",
+      "type": "authored",
+      "authorIndex": 1,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -13107,6 +13482,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:marco-autili",
+      "target": "publications:ethics-runtime-dimension",
+      "type": "authored",
+      "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:gianluca-filippone",
       "target": "publications:ethics-runtime-dimension",
       "type": "authored",
@@ -13131,6 +13514,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:marco-autili",
+      "target": "publications:ethics-robethichor",
+      "type": "authored",
+      "authorIndex": 3,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:sara-pettinari",
       "target": "publications:sp-c-15",
       "type": "authored",
@@ -13143,6 +13534,14 @@
       "target": "publications:sp-c-15",
       "type": "authored",
       "authorIndex": 3,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:marco-autili",
+      "target": "publications:patterns-structured-english",
+      "type": "authored",
+      "authorIndex": 0,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -13251,10 +13650,26 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:fabio-calefato",
+      "target": "publications:bari-llm-fsm",
+      "type": "authored",
+      "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:filippo-lanubile",
       "target": "publications:bari-llm-fsm",
       "type": "authored",
       "authorIndex": 2,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:fabio-calefato",
+      "target": "publications:bari-ros-monitoring",
+      "type": "authored",
+      "authorIndex": 1,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -18355,6 +18770,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:marco-autili",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:formal-planning",
         "target": "topics:mission-engineering",
         "type": "classified-in"
@@ -18498,6 +18918,11 @@
       },
       {
         "source": "resources:viam",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:onera-robot-skills",
         "target": "topics:architecture",
         "type": "classified-in"
       },
@@ -19074,6 +19499,11 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:onera-robot-skills",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:robostar-york",
         "target": "topics:modelling",
         "type": "classified-in"
@@ -19255,6 +19685,11 @@
       },
       {
         "source": "researchers:herman-bruyninckx",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
         "target": "topics:modelling",
         "type": "classified-in"
       },
@@ -19541,6 +19976,11 @@
       },
       {
         "source": "resources:viam",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:onera-robot-skills",
         "target": "topics:middleware",
         "type": "classified-in"
       },
@@ -20272,6 +20712,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:marco-autili",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:adaptive-agenda-history",
         "target": "topics:autonomy",
         "type": "classified-in"
@@ -20460,6 +20905,11 @@
       },
       {
         "source": "researchers:gianluca-filippone",
+        "target": "topics:multi-robot",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:marco-autili",
         "target": "topics:multi-robot",
         "type": "classified-in"
       }
@@ -20692,6 +21142,11 @@
       },
       {
         "source": "resources:rosmonitoring",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:onera-robot-skills",
         "target": "topics:verification-testing",
         "type": "classified-in"
       },
@@ -21022,6 +21477,16 @@
       },
       {
         "source": "researchers:filippo-lanubile",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:fabio-calefato",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
         "target": "topics:verification-testing",
         "type": "classified-in"
       },
@@ -21513,6 +21978,16 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:marco-autili",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:adaptive-agenda-history",
         "target": "topics:assurance",
         "type": "classified-in"
@@ -21968,6 +22443,11 @@
       },
       {
         "source": "researchers:filippo-lanubile",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:fabio-calefato",
         "target": "topics:ai-engineering",
         "type": "classified-in"
       },
@@ -22633,9 +23113,22 @@
         "type": "publication"
       },
       {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p018",
+        "type": "publication"
+      },
+      {
         "source": "milestones:robochart-history",
         "target": "publications:p018",
         "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p018",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       },
       {
         "source": "researchers:ana-cavalcanti",
@@ -22706,6 +23199,19 @@
         "type": "publication"
       },
       {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p201",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p201",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
         "source": "researchers:radu-calinescu",
         "target": "publications:p201",
         "type": "authored",
@@ -22741,6 +23247,19 @@
         "type": "publication"
       },
       {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p206",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p206",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
         "source": "researchers:ana-cavalcanti",
         "target": "publications:p206",
         "type": "authored",
@@ -22774,6 +23293,19 @@
         "source": "researchers:radu-calinescu",
         "target": "publications:p207",
         "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p207",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p207",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       },
       {
         "source": "researchers:radu-calinescu",
@@ -22827,7 +23359,21 @@
       }
     ],
     "publications:p215": [],
-    "publications:p216": [],
+    "publications:p216": [
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p216",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p216",
+        "type": "authored",
+        "authorIndex": 5,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
     "publications:p218": [
       {
         "source": "groups:norway-robostar",
@@ -22862,9 +23408,36 @@
         "source": "communities:ras-robot-ethics",
         "target": "publications:p224",
         "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p224",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p224",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       }
     ],
-    "publications:p225": [],
+    "publications:p225": [
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p225",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p225",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
     "publications:p228": [],
     "publications:p230": [],
     "publications:p233": [],
@@ -22899,6 +23472,19 @@
         "source": "groups:norway-robostar",
         "target": "publications:p246",
         "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p246",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p246",
+        "type": "authored",
+        "authorIndex": 2,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       }
     ],
     "publications:p255": [],
@@ -22908,6 +23494,19 @@
         "source": "groups:robostar-brasil",
         "target": "publications:p293",
         "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p293",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
+        "target": "publications:p293",
+        "type": "authored",
+        "authorIndex": 3,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       }
     ],
     "publications:p101": [
@@ -23958,6 +24557,19 @@
         "type": "publication"
       },
       {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp193",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp193",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
         "source": "researchers:patrizio-pelliccione",
         "target": "publications:pp193",
         "type": "authored",
@@ -24529,6 +25141,19 @@
         "source": "researchers:gianluca-filippone",
         "target": "publications:pp253",
         "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp253",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp253",
+        "type": "authored",
+        "authorIndex": 2,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       }
     ],
     "publications:pp262": [
@@ -24711,6 +25336,19 @@
         "type": "publication"
       },
       {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp270",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp270",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
         "source": "researchers:patrizio-pelliccione",
         "target": "publications:pp270",
         "type": "authored",
@@ -24779,6 +25417,19 @@
         "type": "publication"
       },
       {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp283",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp283",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
         "source": "researchers:patrizio-pelliccione",
         "target": "publications:pp283",
         "type": "authored",
@@ -24810,6 +25461,19 @@
         "source": "researchers:patrizio-pelliccione",
         "target": "publications:pp284",
         "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp284",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp284",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       },
       {
         "source": "researchers:patrizio-pelliccione",
@@ -25122,10 +25786,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp309",
+        "type": "publication"
+      },
+      {
         "source": "researchers:gianluca-filippone",
         "target": "publications:pp309",
         "type": "authored",
         "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp309",
+        "type": "authored",
+        "authorIndex": 2,
         "basis": "exact-normalized-name",
         "status": "inferred"
       },
@@ -25143,6 +25820,19 @@
         "source": "researchers:patrizio-pelliccione",
         "target": "publications:pp310",
         "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp310",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp310",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       },
       {
         "source": "researchers:patrizio-pelliccione",
@@ -25173,6 +25863,19 @@
         "source": "researchers:marie-farrell",
         "target": "publications:pp312",
         "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp312",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:pp312",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       },
       {
         "source": "researchers:ana-cavalcanti",
@@ -25626,6 +26329,19 @@
         "type": "publication"
       },
       {
+        "source": "researchers:marco-autili",
+        "target": "publications:ethics-runtime-dimension",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:ethics-runtime-dimension",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
         "source": "researchers:gianluca-filippone",
         "target": "publications:ethics-runtime-dimension",
         "type": "authored",
@@ -25664,10 +26380,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:marco-autili",
+        "target": "publications:ethics-robethichor",
+        "type": "publication"
+      },
+      {
         "source": "researchers:gianluca-filippone",
         "target": "publications:ethics-robethichor",
         "type": "authored",
         "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:ethics-robethichor",
+        "type": "authored",
+        "authorIndex": 3,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -25725,6 +26454,19 @@
         "source": "researchers:patrizio-pelliccione",
         "target": "publications:patterns-structured-english",
         "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:patterns-structured-english",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "publications:patterns-structured-english",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       },
       {
         "source": "researchers:patrizio-pelliccione",
@@ -26013,6 +26755,19 @@
         "type": "publication"
       },
       {
+        "source": "researchers:fabio-calefato",
+        "target": "publications:bari-llm-fsm",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:fabio-calefato",
+        "target": "publications:bari-llm-fsm",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
         "source": "researchers:filippo-lanubile",
         "target": "publications:bari-llm-fsm",
         "type": "authored",
@@ -26031,6 +26786,19 @@
         "source": "researchers:filippo-lanubile",
         "target": "publications:bari-ros-monitoring",
         "type": "publication"
+      },
+      {
+        "source": "researchers:fabio-calefato",
+        "target": "publications:bari-ros-monitoring",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:fabio-calefato",
+        "target": "publications:bari-ros-monitoring",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       },
       {
         "source": "researchers:filippo-lanubile",
@@ -26308,6 +27076,11 @@
         "type": "resource"
       },
       {
+        "source": "researchers:pedro-ribeiro",
+        "target": "resources:robochart",
+        "type": "resource"
+      },
+      {
         "source": "milestones:robochart-history",
         "target": "resources:robochart",
         "type": "resource"
@@ -26336,6 +27109,11 @@
       },
       {
         "source": "researchers:jim-woodcock",
+        "target": "resources:robosim",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
         "target": "resources:robosim",
         "type": "resource"
       }
@@ -26526,6 +27304,7 @@
     ],
     "resources:pyrobot": [],
     "resources:viam": [],
+    "resources:onera-robot-skills": [],
     "groups:robostar-york": [
       {
         "source": "perspectives:P02",
@@ -26609,6 +27388,11 @@
       },
       {
         "source": "researchers:jim-woodcock",
+        "target": "groups:robostar-york",
+        "type": "group"
+      },
+      {
+        "source": "researchers:pedro-ribeiro",
         "target": "groups:robostar-york",
         "type": "group"
       }
@@ -27109,6 +27893,11 @@
         "source": "communities:ras-robot-ethics",
         "target": "groups:sosy-univaq",
         "type": "group"
+      },
+      {
+        "source": "researchers:marco-autili",
+        "target": "groups:sosy-univaq",
+        "type": "group"
       }
     ],
     "groups:bari-collab": [
@@ -27139,6 +27928,11 @@
       },
       {
         "source": "researchers:filippo-lanubile",
+        "target": "groups:bari-collab",
+        "type": "group"
+      },
+      {
+        "source": "researchers:fabio-calefato",
         "target": "groups:bari-collab",
         "type": "group"
       }
@@ -28179,6 +28973,9 @@
     "researchers:ricardo-diniz-caldas": [],
     "researchers:gianluca-filippone": [],
     "researchers:filippo-lanubile": [],
+    "researchers:marco-autili": [],
+    "researchers:fabio-calefato": [],
+    "researchers:pedro-ribeiro": [],
     "milestones:player": [],
     "milestones:orocos": [],
     "milestones:rt-middleware": [],
@@ -29650,6 +30447,11 @@
     "institutions:univaq": [
       {
         "source": "groups:sosy-univaq",
+        "target": "institutions:univaq",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "researchers:marco-autili",
         "target": "institutions:univaq",
         "type": "current-affiliation"
       },
@@ -31495,6 +32297,11 @@
     "institutions:inst-bb69191b183e": [],
     "institutions:inst-7c3bfdb489b9": [
       {
+        "source": "researchers:pedro-ribeiro",
+        "target": "institutions:inst-7c3bfdb489b9",
+        "type": "current-affiliation"
+      },
+      {
         "source": "publications:p209",
         "target": "institutions:inst-7c3bfdb489b9",
         "type": "publication-time-affiliation",
@@ -31840,6 +32647,11 @@
     "institutions:inst-cff5a1caa74d": [
       {
         "source": "researchers:filippo-lanubile",
+        "target": "institutions:inst-cff5a1caa74d",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "researchers:fabio-calefato",
         "target": "institutions:inst-cff5a1caa74d",
         "type": "current-affiliation"
       },
