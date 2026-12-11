@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "2026.11.26",
-  "updatedAt": "2026-11-27",
+  "updatedAt": "2026-12-11",
   "scope": "Curated RSE library, not a census or ranking of the international field.",
   "licence": "See dataset documentation: no blanket licence for scientific content or third-party material.",
   "collections": {
@@ -7747,20 +7747,20 @@
             ]
           }
         ],
-        "authors": [],
-        "proposedAuthors": [
+        "authors": [
           {
             "name": "Patrizio Pelliccione",
-            "affiliation": "Gran Sasso Science Institute"
+            "affiliation": "Gran Sasso Science Institute",
+            "researcherId": "patrizio-pelliccione"
           }
         ],
         "publicationStatus": "published",
         "editorialStatus": "published",
         "featured": true,
         "preparedDate": "2026-11-25",
-        "modifiedDate": "2026-11-25",
+        "modifiedDate": "2026-12-11",
         "verifiedAt": "2026-11-25",
-        "url": "https://www.patriziopelliccione.com/",
+        "url": "https://robotics-se.github.io/perspectives/democratizing-robotics/",
         "sources": [
           "https://doi.org/10.1109/tse.2019.2945329",
           "https://doi.org/10.1109/tse.2022.3230059",
@@ -7773,8 +7773,8 @@
         "seo": {
           "description": "Domain experts need ways to express intentions, constraints and feedback while retaining precision and meaningful control."
         },
-        "attribution": "unattributed",
-        "publicationDecision": "Owner requested the latest Perspectives on the live site after finding them absent from the uploaded production release. Publication authorised; personal author attribution remains pending."
+        "attribution": "attributed",
+        "publicationDate": "2026-12-11"
       },
       {
         "id": "P02",
@@ -7889,20 +7889,20 @@
             ]
           }
         ],
-        "authors": [],
-        "proposedAuthors": [
+        "authors": [
           {
             "name": "Patrizio Pelliccione",
-            "affiliation": "Gran Sasso Science Institute"
+            "affiliation": "Gran Sasso Science Institute",
+            "researcherId": "patrizio-pelliccione"
           }
         ],
         "publicationStatus": "published",
         "editorialStatus": "published",
         "featured": false,
         "preparedDate": "2026-11-25",
-        "modifiedDate": "2026-11-25",
+        "modifiedDate": "2026-12-11",
         "verifiedAt": "2026-11-25",
-        "url": "https://www.patriziopelliccione.com/",
+        "url": "https://robotics-se.github.io/perspectives/programming-robots-under-uncertainty/",
         "sources": [
           "https://doi.org/10.1109/tse.2019.2945329",
           "https://doi.org/10.1109/tse.2022.3230059",
@@ -7914,8 +7914,8 @@
         "seo": {
           "description": "Mission engineering connects outcomes, constraints and delegation with robotic capabilities in changing physical environments."
         },
-        "attribution": "unattributed",
-        "publicationDecision": "Owner requested the latest Perspectives on the live site after finding them absent from the uploaded production release. Publication authorised; personal author attribution remains pending."
+        "attribution": "attributed",
+        "publicationDate": "2026-12-11"
       },
       {
         "id": "P03",
@@ -8031,20 +8031,20 @@
             ]
           }
         ],
-        "authors": [],
-        "proposedAuthors": [
+        "authors": [
           {
             "name": "Patrizio Pelliccione",
-            "affiliation": "Gran Sasso Science Institute"
+            "affiliation": "Gran Sasso Science Institute",
+            "researcherId": "patrizio-pelliccione"
           }
         ],
         "publicationStatus": "published",
         "editorialStatus": "published",
         "featured": false,
         "preparedDate": "2026-11-25",
-        "modifiedDate": "2026-11-25",
+        "modifiedDate": "2026-12-11",
         "verifiedAt": "2026-11-25",
-        "url": "https://www.patriziopelliccione.com/",
+        "url": "https://robotics-se.github.io/perspectives/trustworthy-ai-for-robot-control/",
         "sources": [
           "https://doi.org/10.1145/3195555.3195558",
           "https://publicationslist.org/patrizio.pelliccione",
@@ -8062,8 +8062,8 @@
         "seo": {
           "description": "Powerful perception, language, learning and action models need explicit boundaries, evidence and accountable physical execution."
         },
-        "attribution": "unattributed",
-        "publicationDecision": "Owner requested the latest Perspectives on the live site after finding them absent from the uploaded production release. Publication authorised; personal author attribution remains pending."
+        "attribution": "attributed",
+        "publicationDate": "2026-12-11"
       },
       {
         "id": "P04",
@@ -8174,20 +8174,20 @@
             ]
           }
         ],
-        "authors": [],
-        "proposedAuthors": [
+        "authors": [
           {
             "name": "Patrizio Pelliccione",
-            "affiliation": "Gran Sasso Science Institute"
+            "affiliation": "Gran Sasso Science Institute",
+            "researcherId": "patrizio-pelliccione"
           }
         ],
         "publicationStatus": "published",
         "editorialStatus": "published",
         "featured": false,
         "preparedDate": "2026-11-25",
-        "modifiedDate": "2026-11-25",
+        "modifiedDate": "2026-12-11",
         "verifiedAt": "2026-11-25",
-        "url": "https://www.patriziopelliccione.com/",
+        "url": "https://robotics-se.github.io/perspectives/variational-autonomy/",
         "sources": [
           "https://doi.org/10.1109/3468.844354",
           "https://publicationslist.org/patrizio.pelliccione",
@@ -8200,8 +8200,8 @@
         "seo": {
           "description": "An emerging perspective on representing, negotiating and revising human and robot control across tasks and contexts."
         },
-        "attribution": "unattributed",
-        "publicationDecision": "Owner requested the latest Perspectives on the live site after finding them absent from the uploaded production release. Publication authorised; personal author attribution remains pending."
+        "attribution": "attributed",
+        "publicationDate": "2026-12-11"
       },
       {
         "id": "P05",
@@ -8310,20 +8310,20 @@
             ]
           }
         ],
-        "authors": [],
-        "proposedAuthors": [
+        "authors": [
           {
             "name": "Patrizio Pelliccione",
-            "affiliation": "Gran Sasso Science Institute"
+            "affiliation": "Gran Sasso Science Institute",
+            "researcherId": "patrizio-pelliccione"
           }
         ],
         "publicationStatus": "published",
         "editorialStatus": "published",
         "featured": false,
         "preparedDate": "2026-11-25",
-        "modifiedDate": "2026-11-25",
+        "modifiedDate": "2026-12-11",
         "verifiedAt": "2026-11-25",
-        "url": "https://www.patriziopelliccione.com/",
+        "url": "https://robotics-se.github.io/perspectives/architecting-intelligence/",
         "sources": [
           "https://publicationslist.org/patrizio.pelliccione",
           "https://doi.org/10.3389/frobt.2022.991637",
@@ -8337,8 +8337,8 @@
         "seo": {
           "description": "Architectural responsibilities and interfaces determine how heterogeneous intelligence can be composed and controlled."
         },
-        "attribution": "unattributed",
-        "publicationDecision": "Owner requested the latest Perspectives on the live site after finding them absent from the uploaded production release. Publication authorised; personal author attribution remains pending."
+        "attribution": "attributed",
+        "publicationDate": "2026-12-11"
       },
       {
         "id": "P06",
@@ -8453,20 +8453,20 @@
             ]
           }
         ],
-        "authors": [],
-        "proposedAuthors": [
+        "authors": [
           {
             "name": "Patrizio Pelliccione",
-            "affiliation": "Gran Sasso Science Institute"
+            "affiliation": "Gran Sasso Science Institute",
+            "researcherId": "patrizio-pelliccione"
           }
         ],
         "publicationStatus": "published",
         "editorialStatus": "published",
         "featured": false,
         "preparedDate": "2026-11-25",
-        "modifiedDate": "2026-11-25",
+        "modifiedDate": "2026-12-11",
         "verifiedAt": "2026-11-25",
-        "url": "https://www.patriziopelliccione.com/",
+        "url": "https://robotics-se.github.io/perspectives/beyond-runtime-adaptation/",
         "sources": [
           "https://doi.org/10.1007/978-3-319-08915-7_4",
           "https://doi.org/10.1145/3195555.3195558",
@@ -8480,8 +8480,8 @@
         "seo": {
           "description": "A research perspective on collaborative mission refinement that retains the foundations of self-adaptation, learning and runtime assurance."
         },
-        "attribution": "unattributed",
-        "publicationDecision": "Owner requested the latest Perspectives on the live site after finding them absent from the uploaded production release. Publication authorised; personal author attribution remains pending."
+        "attribution": "attributed",
+        "publicationDate": "2026-12-11"
       }
     ],
     "communities": [
