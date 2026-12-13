@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-13",
   "scope": "Curated RSE library, not a census or ranking of the international field.",
   "methodology": {
     "basis": "publication-time affiliations only",
@@ -10,24 +10,28 @@
     "authorship": "Names matched by exact normalized spelling only; graph matches are inferred, not identity verification."
   },
   "coverage": {
-    "totalPublications": 140,
-    "matchedExternalMetadata": 138,
-    "usableAffiliations": 137,
-    "reviewedAffiliations": 20,
-    "institutionsRepresented": 102,
-    "missingAffiliations": 3,
-    "partialAffiliationRecords": 28,
+    "totalPublications": 144,
+    "matchedExternalMetadata": 140,
+    "usableAffiliations": 139,
+    "reviewedAffiliations": 22,
+    "institutionsRepresented": 103,
+    "missingAffiliations": 5,
+    "partialAffiliationRecords": 29,
     "unplacedPublicationIds": [
       "pp307",
       "pp310",
-      "pp312"
+      "pp312",
+      "cloud-robotics-survey",
+      "droid-dataset-paper"
     ],
     "unresolvedAuthorNames": 25,
     "inferredAffiliations": 8,
     "importedAffiliations": 118,
     "unmatchedPublicationIds": [
       "pp310",
-      "pp312"
+      "pp312",
+      "cloud-robotics-survey",
+      "droid-dataset-paper"
     ]
   },
   "topics": [
@@ -2349,6 +2353,27 @@
       ],
       "verificationStatus": "verified",
       "verifiedAt": "2026-11-26",
+      "identifiers": {}
+    },
+    {
+      "id": "uc-berkeley",
+      "title": "University of California, Berkeley",
+      "country": "US",
+      "city": "Berkeley",
+      "coordinates": {
+        "latitude": 37.87,
+        "longitude": -122.27,
+        "precision": "city",
+        "status": "approximate",
+        "source": "https://www.berkeley.edu/about/",
+        "basis": "City-level orientation, not a campus or individual-author location."
+      },
+      "url": "https://www.berkeley.edu/",
+      "sources": [
+        "https://www.berkeley.edu/about/"
+      ],
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-12-13",
       "identifiers": {}
     }
   ],
@@ -13145,6 +13170,236 @@
         }
       ],
       "source": "https://openalex.org/"
+    },
+    {
+      "affiliationCompleteness": "partial",
+      "unknownAuthorAffiliations": 11,
+      "id": "gap-variational-automation",
+      "slug": "gap-variational-automation",
+      "title": "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks",
+      "year": 2026,
+      "venue": "Conference on Robot Learning (CoRL) 2026 · Spotlight",
+      "topics": [
+        "ai-engineering",
+        "architecture"
+      ],
+      "doi": "10.48550/arXiv.2607.05369",
+      "metadataMatched": true,
+      "affiliationStatus": "verified",
+      "institutionIds": [
+        "uc-berkeley"
+      ],
+      "authorAffiliations": [
+        {
+          "authorIndex": 0,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Kaiyuan Chen",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 1,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Shuangyu Xie",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 2,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Letian Fu",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 3,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Justin Yu",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 4,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "William Pacini",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 5,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Sandeep Bajamahal",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 6,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Hudson Kim",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 7,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Jaimyn Drake",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 8,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Daehwa Kim",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 9,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Haoru Xue",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 15,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Uksang Yoo",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 19,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "S. Shankar Sastry",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 23,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Ken Goldberg",
+          "status": "verified"
+        }
+      ],
+      "unresolvedAuthors": [],
+      "source": "https://arxiv.org/html/2607.05369v3"
+    },
+    {
+      "affiliationCompleteness": "unknown",
+      "unknownAuthorAffiliations": 4,
+      "id": "cloud-robotics-survey",
+      "slug": "cloud-robotics-survey",
+      "title": "A Survey of Research on Cloud Robotics and Automation",
+      "year": 2015,
+      "venue": "IEEE Transactions on Automation Science and Engineering",
+      "topics": [
+        "architecture",
+        "middleware"
+      ],
+      "doi": "10.1109/TASE.2014.2376492",
+      "metadataMatched": false,
+      "affiliationStatus": "unknown",
+      "institutionIds": [],
+      "authorAffiliations": [],
+      "unresolvedAuthors": [],
+      "source": null
+    },
+    {
+      "affiliationCompleteness": "complete",
+      "unknownAuthorAffiliations": 0,
+      "id": "fog-robotics-deep-learning",
+      "slug": "fog-robotics-deep-learning",
+      "title": "A Fog Robotics Approach to Deep Robot Learning: Application to Object Recognition and Grasp Planning in Surface Decluttering",
+      "year": 2019,
+      "venue": "IEEE International Conference on Robotics and Automation (ICRA) 2019",
+      "topics": [
+        "architecture",
+        "middleware",
+        "ai-engineering"
+      ],
+      "doi": null,
+      "metadataMatched": true,
+      "affiliationStatus": "verified",
+      "institutionIds": [
+        "uc-berkeley"
+      ],
+      "authorAffiliations": [
+        {
+          "authorIndex": 0,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Ajay Kumar Tanwani",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 1,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Nitesh Mor",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 2,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "John Kubiatowicz",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 3,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Joseph E. Gonzalez",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 4,
+          "institutionIds": [
+            "uc-berkeley"
+          ],
+          "name": "Ken Goldberg",
+          "status": "verified"
+        }
+      ],
+      "unresolvedAuthors": [],
+      "source": "https://arxiv.org/html/1903.09589v1"
+    },
+    {
+      "affiliationCompleteness": "unknown",
+      "unknownAuthorAffiliations": 98,
+      "id": "droid-dataset-paper",
+      "slug": "droid-dataset-paper",
+      "title": "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset",
+      "year": 2024,
+      "venue": "Robotics: Science and Systems XX",
+      "topics": [
+        "ai-engineering"
+      ],
+      "doi": "10.15607/RSS.2024.XX.120",
+      "metadataMatched": false,
+      "affiliationStatus": "unknown",
+      "institutionIds": [],
+      "authorAffiliations": [],
+      "unresolvedAuthors": [],
+      "source": null
     }
   ],
   "edges": [

@@ -926,6 +926,30 @@
       "title": "Software Engineering for Robotics: Future Research Directions; Report from the 2023 Workshop on Software Engineering for Robotics"
     },
     {
+      "id": "publications:gap-variational-automation",
+      "entityId": "gap-variational-automation",
+      "type": "publications",
+      "title": "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks"
+    },
+    {
+      "id": "publications:cloud-robotics-survey",
+      "entityId": "cloud-robotics-survey",
+      "type": "publications",
+      "title": "A Survey of Research on Cloud Robotics and Automation"
+    },
+    {
+      "id": "publications:fog-robotics-deep-learning",
+      "entityId": "fog-robotics-deep-learning",
+      "type": "publications",
+      "title": "A Fog Robotics Approach to Deep Robot Learning: Application to Object Recognition and Grasp Planning in Surface Decluttering"
+    },
+    {
+      "id": "publications:droid-dataset-paper",
+      "entityId": "droid-dataset-paper",
+      "type": "publications",
+      "title": "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset"
+    },
+    {
       "id": "resources:mission-patterns",
       "entityId": "mission-patterns",
       "type": "resources",
@@ -1112,6 +1136,24 @@
       "title": "Robotic mission formalisms — replication package"
     },
     {
+      "id": "resources:gap",
+      "entityId": "gap",
+      "type": "resources",
+      "title": "GaP · Graph-as-Policy and reusable robot skills"
+    },
+    {
+      "id": "resources:droid",
+      "entityId": "droid",
+      "type": "resources",
+      "title": "DROID · Dataset and data-collection stack"
+    },
+    {
+      "id": "resources:dex-net",
+      "entityId": "dex-net",
+      "type": "resources",
+      "title": "Dex-Net · Synthetic grasping datasets and code"
+    },
+    {
       "id": "groups:robostar-york",
       "entityId": "robostar-york",
       "type": "groups",
@@ -1278,6 +1320,12 @@
       "entityId": "bari-collab",
       "type": "groups",
       "title": "Collab · Collaborative Development Group"
+    },
+    {
+      "id": "groups:berkeley-autolab",
+      "entityId": "berkeley-autolab",
+      "type": "groups",
+      "title": "AUTOLAB · UC Berkeley"
     },
     {
       "id": "projects:co4robots",
@@ -1590,6 +1638,12 @@
       "entityId": "robolab-bari",
       "type": "education",
       "title": "RoboLab · Robotics within computer science at Bari"
+    },
+    {
+      "id": "education:ken-goldberg-icra-2026",
+      "entityId": "ken-goldberg-icra-2026",
+      "type": "education",
+      "title": "A Tale of Two Cultures: Can Agentic Coding Close the Gap?"
     },
     {
       "id": "perspectives:P01",
@@ -2148,6 +2202,12 @@
       "entityId": "pedro-ribeiro",
       "type": "researchers",
       "title": "Pedro Ribeiro"
+    },
+    {
+      "id": "researchers:ken-goldberg",
+      "entityId": "ken-goldberg",
+      "type": "researchers",
+      "title": "Ken Goldberg"
     },
     {
       "id": "milestones:player",
@@ -2964,6 +3024,12 @@
       "entityId": "google-deepmind",
       "type": "institutions",
       "title": "Google DeepMind"
+    },
+    {
+      "id": "institutions:uc-berkeley",
+      "entityId": "uc-berkeley",
+      "type": "institutions",
+      "title": "University of California, Berkeley"
     },
     {
       "id": "contributors:patrizio-pelliccione",
@@ -4622,6 +4688,96 @@
       "type": "classified-in"
     },
     {
+      "source": "publications:gap-variational-automation",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:gap-variational-automation",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:gap-variational-automation",
+      "target": "resources:gap",
+      "type": "resource"
+    },
+    {
+      "source": "publications:gap-variational-automation",
+      "target": "groups:berkeley-autolab",
+      "type": "group"
+    },
+    {
+      "source": "publications:gap-variational-automation",
+      "target": "researchers:ken-goldberg",
+      "type": "researcher"
+    },
+    {
+      "source": "publications:gap-variational-automation",
+      "target": "education:ken-goldberg-icra-2026",
+      "type": "education"
+    },
+    {
+      "source": "publications:cloud-robotics-survey",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:cloud-robotics-survey",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:cloud-robotics-survey",
+      "target": "groups:berkeley-autolab",
+      "type": "group"
+    },
+    {
+      "source": "publications:cloud-robotics-survey",
+      "target": "researchers:ken-goldberg",
+      "type": "researcher"
+    },
+    {
+      "source": "publications:fog-robotics-deep-learning",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:fog-robotics-deep-learning",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:fog-robotics-deep-learning",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:fog-robotics-deep-learning",
+      "target": "groups:berkeley-autolab",
+      "type": "group"
+    },
+    {
+      "source": "publications:fog-robotics-deep-learning",
+      "target": "researchers:ken-goldberg",
+      "type": "researcher"
+    },
+    {
+      "source": "publications:droid-dataset-paper",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:droid-dataset-paper",
+      "target": "resources:droid",
+      "type": "resource"
+    },
+    {
+      "source": "publications:droid-dataset-paper",
+      "target": "researchers:ken-goldberg",
+      "type": "researcher"
+    },
+    {
       "source": "resources:mission-patterns",
       "target": "topics:mission-engineering",
       "type": "classified-in"
@@ -5105,6 +5261,51 @@
       "source": "resources:mission-formalisms-replication",
       "target": "resources:robomax-exemplars",
       "type": "resource"
+    },
+    {
+      "source": "resources:gap",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:gap",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:gap",
+      "target": "publications:gap-variational-automation",
+      "type": "publication"
+    },
+    {
+      "source": "resources:gap",
+      "target": "groups:berkeley-autolab",
+      "type": "group"
+    },
+    {
+      "source": "resources:gap",
+      "target": "education:ken-goldberg-icra-2026",
+      "type": "education"
+    },
+    {
+      "source": "resources:droid",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:droid",
+      "target": "publications:droid-dataset-paper",
+      "type": "publication"
+    },
+    {
+      "source": "resources:dex-net",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:dex-net",
+      "target": "groups:berkeley-autolab",
+      "type": "group"
     },
     {
       "source": "groups:robostar-york",
@@ -5837,6 +6038,56 @@
       "type": "publication"
     },
     {
+      "source": "groups:berkeley-autolab",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:berkeley-autolab",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:berkeley-autolab",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:berkeley-autolab",
+      "target": "publications:gap-variational-automation",
+      "type": "publication"
+    },
+    {
+      "source": "groups:berkeley-autolab",
+      "target": "publications:cloud-robotics-survey",
+      "type": "publication"
+    },
+    {
+      "source": "groups:berkeley-autolab",
+      "target": "publications:fog-robotics-deep-learning",
+      "type": "publication"
+    },
+    {
+      "source": "groups:berkeley-autolab",
+      "target": "resources:gap",
+      "type": "resource"
+    },
+    {
+      "source": "groups:berkeley-autolab",
+      "target": "resources:dex-net",
+      "type": "resource"
+    },
+    {
+      "source": "groups:berkeley-autolab",
+      "target": "institutions:uc-berkeley",
+      "type": "current-affiliation"
+    },
+    {
+      "source": "groups:berkeley-autolab",
+      "target": "education:ken-goldberg-icra-2026",
+      "type": "education"
+    },
+    {
       "source": "projects:co4robots",
       "target": "topics:multi-robot",
       "type": "classified-in"
@@ -6420,6 +6671,41 @@
       "source": "education:robolab-bari",
       "target": "topics:democratisation",
       "type": "classified-in"
+    },
+    {
+      "source": "education:ken-goldberg-icra-2026",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "education:ken-goldberg-icra-2026",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "education:ken-goldberg-icra-2026",
+      "target": "publications:gap-variational-automation",
+      "type": "publication"
+    },
+    {
+      "source": "education:ken-goldberg-icra-2026",
+      "target": "resources:gap",
+      "type": "resource"
+    },
+    {
+      "source": "education:ken-goldberg-icra-2026",
+      "target": "groups:berkeley-autolab",
+      "type": "group"
+    },
+    {
+      "source": "education:ken-goldberg-icra-2026",
+      "target": "researchers:ken-goldberg",
+      "type": "researcher"
+    },
+    {
+      "source": "education:ken-goldberg-icra-2026",
+      "target": "institutions:uc-berkeley",
+      "type": "current-affiliation"
     },
     {
       "source": "perspectives:P01",
@@ -11602,6 +11888,71 @@
       "type": "current-affiliation"
     },
     {
+      "source": "researchers:ken-goldberg",
+      "target": "topics:ai-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "publications:gap-variational-automation",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "publications:cloud-robotics-survey",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "publications:fog-robotics-deep-learning",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "publications:droid-dataset-paper",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "resources:gap",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "resources:droid",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "resources:dex-net",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "groups:berkeley-autolab",
+      "type": "group"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "institutions:uc-berkeley",
+      "type": "current-affiliation"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "education:ken-goldberg-icra-2026",
+      "type": "education"
+    },
+    {
       "source": "milestones:player",
       "target": "topics:middleware",
       "type": "classified-in"
@@ -13772,6 +14123,38 @@
       "target": "publications:nsf-rse-agenda",
       "type": "authored",
       "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "publications:gap-variational-automation",
+      "type": "authored",
+      "authorIndex": 23,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "publications:cloud-robotics-survey",
+      "type": "authored",
+      "authorIndex": 3,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "publications:fog-robotics-deep-learning",
+      "type": "authored",
+      "authorIndex": 4,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:ken-goldberg",
+      "target": "publications:droid-dataset-paper",
+      "type": "authored",
+      "authorIndex": 82,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -17824,6 +18207,26 @@
       "sourceUrls": [
         "https://openalex.org/"
       ]
+    },
+    {
+      "source": "publications:gap-variational-automation",
+      "target": "institutions:uc-berkeley",
+      "type": "publication-time-affiliation",
+      "status": "verified",
+      "sourceUrl": "https://arxiv.org/html/2607.05369v3",
+      "sourceUrls": [
+        "https://arxiv.org/html/2607.05369v3"
+      ]
+    },
+    {
+      "source": "publications:fog-robotics-deep-learning",
+      "target": "institutions:uc-berkeley",
+      "type": "publication-time-affiliation",
+      "status": "verified",
+      "sourceUrl": "https://arxiv.org/html/1903.09589v1",
+      "sourceUrls": [
+        "https://arxiv.org/html/1903.09589v1"
+      ]
     }
   ],
   "reverse": {
@@ -18990,6 +19393,21 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:gap-variational-automation",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:cloud-robotics-survey",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:fog-robotics-deep-learning",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:roboarch",
         "target": "topics:architecture",
         "type": "classified-in"
@@ -19016,6 +19434,11 @@
       },
       {
         "source": "resources:onera-robot-skills",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:gap",
         "target": "topics:architecture",
         "type": "classified-in"
       },
@@ -19061,6 +19484,11 @@
       },
       {
         "source": "groups:sosy-univaq",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "groups:berkeley-autolab",
         "target": "topics:architecture",
         "type": "classified-in"
       },
@@ -19116,6 +19544,11 @@
       },
       {
         "source": "education:behaviortree-learning",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "education:ken-goldberg-icra-2026",
         "target": "topics:architecture",
         "type": "classified-in"
       },
@@ -19341,6 +19774,11 @@
       },
       {
         "source": "researchers:luis-sentis",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:ken-goldberg",
         "target": "topics:architecture",
         "type": "classified-in"
       },
@@ -20058,6 +20496,16 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:cloud-robotics-survey",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:fog-robotics-deep-learning",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:ros-rvft",
         "target": "topics:middleware",
         "type": "classified-in"
@@ -20114,6 +20562,11 @@
       },
       {
         "source": "groups:bari-collab",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "groups:berkeley-autolab",
         "target": "topics:middleware",
         "type": "classified-in"
       },
@@ -20214,6 +20667,11 @@
       },
       {
         "source": "researchers:herman-bruyninckx",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:ken-goldberg",
         "target": "topics:middleware",
         "type": "classified-in"
       },
@@ -22360,6 +22818,21 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:gap-variational-automation",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:fog-robotics-deep-learning",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:droid-dataset-paper",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:saycan",
         "target": "topics:ai-engineering",
         "type": "classified-in"
@@ -22390,6 +22863,21 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:gap",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:droid",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:dex-net",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:gssi-se",
         "target": "topics:ai-engineering",
         "type": "classified-in"
@@ -22411,6 +22899,11 @@
       },
       {
         "source": "groups:bari-collab",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "groups:berkeley-autolab",
         "target": "topics:ai-engineering",
         "type": "classified-in"
       },
@@ -22456,6 +22949,11 @@
       },
       {
         "source": "events:rss-reliable-2025",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "education:ken-goldberg-icra-2026",
         "target": "topics:ai-engineering",
         "type": "classified-in"
       },
@@ -22556,6 +23054,11 @@
       },
       {
         "source": "researchers:fabio-calefato",
+        "target": "topics:ai-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:ken-goldberg",
         "target": "topics:ai-engineering",
         "type": "classified-in"
       },
@@ -26970,6 +27473,96 @@
         "status": "inferred"
       }
     ],
+    "publications:gap-variational-automation": [
+      {
+        "source": "resources:gap",
+        "target": "publications:gap-variational-automation",
+        "type": "publication"
+      },
+      {
+        "source": "groups:berkeley-autolab",
+        "target": "publications:gap-variational-automation",
+        "type": "publication"
+      },
+      {
+        "source": "education:ken-goldberg-icra-2026",
+        "target": "publications:gap-variational-automation",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "publications:gap-variational-automation",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "publications:gap-variational-automation",
+        "type": "authored",
+        "authorIndex": 23,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:cloud-robotics-survey": [
+      {
+        "source": "groups:berkeley-autolab",
+        "target": "publications:cloud-robotics-survey",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "publications:cloud-robotics-survey",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "publications:cloud-robotics-survey",
+        "type": "authored",
+        "authorIndex": 3,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:fog-robotics-deep-learning": [
+      {
+        "source": "groups:berkeley-autolab",
+        "target": "publications:fog-robotics-deep-learning",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "publications:fog-robotics-deep-learning",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "publications:fog-robotics-deep-learning",
+        "type": "authored",
+        "authorIndex": 4,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:droid-dataset-paper": [
+      {
+        "source": "resources:droid",
+        "target": "publications:droid-dataset-paper",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "publications:droid-dataset-paper",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "publications:droid-dataset-paper",
+        "type": "authored",
+        "authorIndex": 82,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
     "resources:mission-patterns": [
       {
         "source": "resources:mission-requirements-corpus",
@@ -27447,6 +28040,52 @@
     ],
     "resources:mission-requirements-corpus": [],
     "resources:mission-formalisms-replication": [],
+    "resources:gap": [
+      {
+        "source": "publications:gap-variational-automation",
+        "target": "resources:gap",
+        "type": "resource"
+      },
+      {
+        "source": "groups:berkeley-autolab",
+        "target": "resources:gap",
+        "type": "resource"
+      },
+      {
+        "source": "education:ken-goldberg-icra-2026",
+        "target": "resources:gap",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "resources:gap",
+        "type": "resource"
+      }
+    ],
+    "resources:droid": [
+      {
+        "source": "publications:droid-dataset-paper",
+        "target": "resources:droid",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "resources:droid",
+        "type": "resource"
+      }
+    ],
+    "resources:dex-net": [
+      {
+        "source": "groups:berkeley-autolab",
+        "target": "resources:dex-net",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "resources:dex-net",
+        "type": "resource"
+      }
+    ],
     "groups:robostar-york": [
       {
         "source": "perspectives:P02",
@@ -28079,6 +28718,43 @@
         "type": "group"
       }
     ],
+    "groups:berkeley-autolab": [
+      {
+        "source": "publications:gap-variational-automation",
+        "target": "groups:berkeley-autolab",
+        "type": "group"
+      },
+      {
+        "source": "publications:cloud-robotics-survey",
+        "target": "groups:berkeley-autolab",
+        "type": "group"
+      },
+      {
+        "source": "publications:fog-robotics-deep-learning",
+        "target": "groups:berkeley-autolab",
+        "type": "group"
+      },
+      {
+        "source": "resources:gap",
+        "target": "groups:berkeley-autolab",
+        "type": "group"
+      },
+      {
+        "source": "resources:dex-net",
+        "target": "groups:berkeley-autolab",
+        "type": "group"
+      },
+      {
+        "source": "education:ken-goldberg-icra-2026",
+        "target": "groups:berkeley-autolab",
+        "type": "group"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "groups:berkeley-autolab",
+        "type": "group"
+      }
+    ],
     "projects:co4robots": [
       {
         "source": "perspectives:P01",
@@ -28663,6 +29339,28 @@
     "education:behaviortree-learning": [],
     "education:webots-learning": [],
     "education:robolab-bari": [],
+    "education:ken-goldberg-icra-2026": [
+      {
+        "source": "publications:gap-variational-automation",
+        "target": "education:ken-goldberg-icra-2026",
+        "type": "education"
+      },
+      {
+        "source": "resources:gap",
+        "target": "education:ken-goldberg-icra-2026",
+        "type": "education"
+      },
+      {
+        "source": "groups:berkeley-autolab",
+        "target": "education:ken-goldberg-icra-2026",
+        "type": "education"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "education:ken-goldberg-icra-2026",
+        "type": "education"
+      }
+    ],
     "perspectives:P01": [],
     "perspectives:P02": [],
     "perspectives:P03": [],
@@ -29118,6 +29816,33 @@
     "researchers:marco-autili": [],
     "researchers:fabio-calefato": [],
     "researchers:pedro-ribeiro": [],
+    "researchers:ken-goldberg": [
+      {
+        "source": "publications:gap-variational-automation",
+        "target": "researchers:ken-goldberg",
+        "type": "researcher"
+      },
+      {
+        "source": "publications:cloud-robotics-survey",
+        "target": "researchers:ken-goldberg",
+        "type": "researcher"
+      },
+      {
+        "source": "publications:fog-robotics-deep-learning",
+        "target": "researchers:ken-goldberg",
+        "type": "researcher"
+      },
+      {
+        "source": "publications:droid-dataset-paper",
+        "target": "researchers:ken-goldberg",
+        "type": "researcher"
+      },
+      {
+        "source": "education:ken-goldberg-icra-2026",
+        "target": "researchers:ken-goldberg",
+        "type": "researcher"
+      }
+    ],
     "milestones:player": [],
     "milestones:orocos": [],
     "milestones:rt-middleware": [],
@@ -33485,6 +34210,43 @@
         "sourceUrl": "https://arxiv.org/html/2307.15818",
         "sourceUrls": [
           "https://arxiv.org/html/2307.15818"
+        ]
+      }
+    ],
+    "institutions:uc-berkeley": [
+      {
+        "source": "groups:berkeley-autolab",
+        "target": "institutions:uc-berkeley",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "education:ken-goldberg-icra-2026",
+        "target": "institutions:uc-berkeley",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "researchers:ken-goldberg",
+        "target": "institutions:uc-berkeley",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "publications:gap-variational-automation",
+        "target": "institutions:uc-berkeley",
+        "type": "publication-time-affiliation",
+        "status": "verified",
+        "sourceUrl": "https://arxiv.org/html/2607.05369v3",
+        "sourceUrls": [
+          "https://arxiv.org/html/2607.05369v3"
+        ]
+      },
+      {
+        "source": "publications:fog-robotics-deep-learning",
+        "target": "institutions:uc-berkeley",
+        "type": "publication-time-affiliation",
+        "status": "verified",
+        "sourceUrl": "https://arxiv.org/html/1903.09589v1",
+        "sourceUrls": [
+          "https://arxiv.org/html/1903.09589v1"
         ]
       }
     ],

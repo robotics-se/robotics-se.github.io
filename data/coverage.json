@@ -1,21 +1,25 @@
 {
-  "totalPublications": 140,
-  "matchedExternalMetadata": 138,
-  "usableAffiliations": 137,
-  "reviewedAffiliations": 20,
-  "institutionsRepresented": 102,
-  "missingAffiliations": 3,
-  "partialAffiliationRecords": 28,
+  "totalPublications": 144,
+  "matchedExternalMetadata": 140,
+  "usableAffiliations": 139,
+  "reviewedAffiliations": 22,
+  "institutionsRepresented": 103,
+  "missingAffiliations": 5,
+  "partialAffiliationRecords": 29,
   "unplacedPublicationIds": [
     "pp307",
     "pp310",
-    "pp312"
+    "pp312",
+    "cloud-robotics-survey",
+    "droid-dataset-paper"
   ],
   "unresolvedAuthorNames": 25,
   "inferredAffiliations": 8,
   "importedAffiliations": 118,
   "unmatchedPublicationIds": [
     "pp310",
-    "pp312"
+    "pp312",
+    "cloud-robotics-survey",
+    "droid-dataset-paper"
   ]
 }

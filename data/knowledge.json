@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "2026.11.26",
-  "updatedAt": "2026-12-11",
+  "updatedAt": "2026-12-13",
   "scope": "Curated RSE library, not a census or ranking of the international field.",
   "licence": "See dataset documentation: no blanket licence for scientific content or third-party material.",
   "collections": {
@@ -5063,6 +5063,285 @@
         "provenance": "Title, ordered author list and 22 January 2024 submission verified on the author-deposited arXiv record. Workshop sponsorship, dates and context checked on the official organiser site.",
         "verifiedAt": "2026-11-25",
         "editorialStatus": "published"
+      },
+      {
+        "id": "gap-variational-automation",
+        "slug": "gap-variational-automation",
+        "title": "GaP: A Graph-as-Policy Multi-Agent Self-Learning Harness For Variational Automation Tasks",
+        "topics": [
+          "ai-engineering",
+          "architecture"
+        ],
+        "url": "https://arxiv.org/abs/2607.05369v3",
+        "summary": "GaP uses coding agents to assemble reusable perception, planning and control skills into an executable graph, then refines it through simulation. It targets variational automation: repeating a job as objects, poses or task instances vary within a bounded setting. Eight benchmark tasks cover simulation and physical robots; reported reliability and throughput remain below industrial levels.",
+        "sources": [
+          "https://arxiv.org/abs/2607.05369v3",
+          "https://arxiv.org/html/2607.05369v3",
+          "https://graph-robots.github.io/gap/"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "authors": [
+          "Kaiyuan Chen",
+          "Shuangyu Xie",
+          "Letian Fu",
+          "Justin Yu",
+          "William Pacini",
+          "Sandeep Bajamahal",
+          "Hudson Kim",
+          "Jaimyn Drake",
+          "Daehwa Kim",
+          "Haoru Xue",
+          "Jonathan Francis",
+          "Christian Juette",
+          "Peter Schaldenbrand",
+          "Muhammet Yunus Seker",
+          "Ruwan Wickramarachchi",
+          "Uksang Yoo",
+          "Guanzhi Wang",
+          "Adithyavairavan Murali",
+          "Balakumar Sundaralingam",
+          "S. Shankar Sastry",
+          "Yuke Zhu",
+          "Linxi \"Jim\" Fan",
+          "Spencer Huang",
+          "Ken Goldberg"
+        ],
+        "year": 2026,
+        "venue": "Conference on Robot Learning (CoRL) 2026 · Spotlight",
+        "type": "Conference paper",
+        "doi": "10.48550/arXiv.2607.05369",
+        "doiKind": "arxiv",
+        "openAccess": "https://arxiv.org/abs/2607.05369v3",
+        "publicationStatus": "accepted",
+        "sourceType": "arxiv",
+        "note": "CoRL 2026 Spotlight according to the arXiv record and project page; citation follows arXiv v3 metadata. DOI is arXiv-issued; proceedings metadata not established.",
+        "provenance": "Complete ordered author list from arXiv version-3 citation metadata. Project-page and HTML author orders are not substituted. No proceedings DOI, volume or pagination is asserted.",
+        "resourceIds": [
+          "gap"
+        ],
+        "educationIds": [
+          "ken-goldberg-icra-2026"
+        ],
+        "groupIds": [
+          "berkeley-autolab"
+        ],
+        "researcherIds": [
+          "ken-goldberg"
+        ],
+        "keywords": [
+          "variational automation",
+          "AUTOLAB",
+          "Graph-as-Policy"
+        ]
+      },
+      {
+        "id": "cloud-robotics-survey",
+        "slug": "cloud-robotics-survey",
+        "title": "A Survey of Research on Cloud Robotics and Automation",
+        "topics": [
+          "architecture",
+          "middleware"
+        ],
+        "url": "https://doi.org/10.1109/TASE.2014.2376492",
+        "summary": "A survey of cloud robotics covering shared computation, data, software and collective learning. It provides background for engineering networked robot systems and understanding the benefits and limitations of off-board resources.",
+        "sources": [
+          "https://doi.org/10.1109/TASE.2014.2376492",
+          "https://escholarship.org/uc/item/3t04p9m1"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "authors": [
+          "Ben Kehoe",
+          "Sachin Patil",
+          "Pieter Abbeel",
+          "Ken Goldberg"
+        ],
+        "year": 2015,
+        "venue": "IEEE Transactions on Automation Science and Engineering",
+        "volume": "12(2)",
+        "pages": "398–409",
+        "type": "Journal article",
+        "doi": "10.1109/TASE.2014.2376492",
+        "openAccess": "https://escholarship.org/uc/item/3t04p9m1",
+        "publicationStatus": "published",
+        "sourceType": "publisher",
+        "provenance": "Ordered authors, issue year, volume and pages from the publisher-deposited Crossref record. The DOI contains 2014; the journal issue is April 2015.",
+        "groupIds": [
+          "berkeley-autolab"
+        ],
+        "researcherIds": [
+          "ken-goldberg"
+        ]
+      },
+      {
+        "id": "fog-robotics-deep-learning",
+        "slug": "fog-robotics-deep-learning",
+        "title": "A Fog Robotics Approach to Deep Robot Learning: Application to Object Recognition and Grasp Planning in Surface Decluttering",
+        "topics": [
+          "architecture",
+          "middleware",
+          "ai-engineering"
+        ],
+        "url": "https://arxiv.org/abs/1903.09589",
+        "summary": "A cloud/edge architecture separates learning on public synthetic images from adaptation to private local images and low-latency inference. The surface-decluttering study illustrates placement decisions and their latency, bandwidth and data-privacy tradeoffs.",
+        "sources": [
+          "https://arxiv.org/abs/1903.09589",
+          "https://arxiv.org/html/1903.09589v1"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "authors": [
+          "Ajay Kumar Tanwani",
+          "Nitesh Mor",
+          "John Kubiatowicz",
+          "Joseph E. Gonzalez",
+          "Ken Goldberg"
+        ],
+        "year": 2019,
+        "venue": "IEEE International Conference on Robotics and Automation (ICRA) 2019",
+        "type": "Conference paper",
+        "doi": "",
+        "openAccess": "https://arxiv.org/abs/1903.09589",
+        "publicationStatus": "published",
+        "sourceType": "arxiv",
+        "provenance": "Title, ordered authors and ICRA 2019 context from the author-deposited arXiv record. No unverified proceedings DOI or pagination is added.",
+        "groupIds": [
+          "berkeley-autolab"
+        ],
+        "researcherIds": [
+          "ken-goldberg"
+        ]
+      },
+      {
+        "id": "droid-dataset-paper",
+        "slug": "droid-dataset-paper",
+        "title": "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset",
+        "topics": [
+          "ai-engineering"
+        ],
+        "url": "https://www.roboticsproceedings.org/rss20/p120.html",
+        "summary": "A multi-institution robot manipulation dataset accompanied by a reproducible data-collection stack, policy-learning code and a hardware setup guide. The shared platform connects distributed data collection with repeatable learning experiments; DROID is a collaboration across institutions, not an AUTOLAB-only project.",
+        "sources": [
+          "https://www.roboticsproceedings.org/rss20/p120.html",
+          "https://droid-dataset.github.io/"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "authors": [
+          "Alexander Khazatsky",
+          "Karl Pertsch",
+          "Suraj Nair",
+          "Ashwin Balakrishna",
+          "Sudeep Dasari",
+          "Siddharth Karamcheti",
+          "Soroush Nasiriany",
+          "Mohan Kumar Srirama",
+          "Lawrence Yunliang Chen",
+          "Kirsty Ellis",
+          "Peter David Fagan",
+          "Joey Hejna",
+          "Masha Itkina",
+          "Marion Lepert",
+          "Yecheng Jason Ma",
+          "Patrick Tree Miller",
+          "Jimmy Wu",
+          "Suneel Belkhale",
+          "Shivin Dass",
+          "Huy Ha",
+          "Arhan Jain",
+          "Abraham Lee",
+          "Youngwoon Lee",
+          "Marius Memmel",
+          "Sungjae Park",
+          "Ilija Radosavovic",
+          "Kaiyuan Wang",
+          "Albert Zhan",
+          "Kevin Black",
+          "Cheng Chi",
+          "Kyle Beltran Hatch",
+          "Shan Lin",
+          "Jingpei Lu",
+          "Jean Mercat",
+          "Abdul Rehman",
+          "Pannag R Sanketi",
+          "Archit Sharma",
+          "Cody Simpson",
+          "Quan Vuong",
+          "Homer Rich Walke",
+          "Blake Wulfe",
+          "Ted Xiao",
+          "Jonathan Heewon Yang",
+          "Arefeh Yavary",
+          "Tony Z. Zhao",
+          "Christopher Agia",
+          "Rohan Baijal",
+          "Mateo Guaman Castro",
+          "Daphne Chen",
+          "Qiuyu Chen",
+          "Trinity Chung",
+          "Jaimyn Drake",
+          "Ethan Paul Foster",
+          "Jensen Gao",
+          "David Antonio Herrera",
+          "Minho Heo",
+          "Kyle Hsu",
+          "Jiaheng Hu",
+          "Donovon Jackson",
+          "Charlotte Le",
+          "Yunshuang Li",
+          "Roy Lin",
+          "Zehan Ma",
+          "Abhiram Maddukuri",
+          "Suvir Mirchandani",
+          "Daniel Morton",
+          "Tony Nguyen",
+          "Abigail O'Neill",
+          "Rosario Scalise",
+          "Derick Seale",
+          "Victor Son",
+          "Stephen Tian",
+          "Emi Tran",
+          "Andrew E. Wang",
+          "Yilin Wu",
+          "Annie Xie",
+          "Jingyun Yang",
+          "Patrick Yin",
+          "Yunchu Zhang",
+          "Osbert Bastani",
+          "Glen Berseth",
+          "Jeannette Bohg",
+          "Ken Goldberg",
+          "Abhinav Gupta",
+          "Abhishek Gupta",
+          "Dinesh Jayaraman",
+          "Joseph J Lim",
+          "Jitendra Malik",
+          "Roberto Martín-Martín",
+          "Subramanian Ramamoorthy",
+          "Dorsa Sadigh",
+          "Shuran Song",
+          "Jiajun Wu",
+          "Michael C. Yip",
+          "Yuke Zhu",
+          "Thomas Kollar",
+          "Sergey Levine",
+          "Chelsea Finn"
+        ],
+        "year": 2024,
+        "venue": "Robotics: Science and Systems XX",
+        "type": "Conference paper",
+        "doi": "10.15607/RSS.2024.XX.120",
+        "openAccess": "https://arxiv.org/abs/2403.12945",
+        "publicationStatus": "published",
+        "sourceType": "proceedings",
+        "provenance": "Complete ordered author list and DOI transcribed from the RSS 2024 proceedings BibTeX, without merging subsequent arXiv or project-page author lists.",
+        "resourceIds": [
+          "droid"
+        ],
+        "researcherIds": [
+          "ken-goldberg"
+        ]
       }
     ],
     "resources": [
@@ -6070,6 +6349,175 @@
         "repository": "",
         "documentation": "https://gssi-robotics.github.io/robotic-mission-formalisms/",
         "featured": false
+      },
+      {
+        "id": "gap",
+        "slug": "gap",
+        "title": "GaP · Graph-as-Policy and reusable robot skills",
+        "topics": [
+          "ai-engineering",
+          "architecture"
+        ],
+        "url": "https://graph-robots.github.io/gap/",
+        "summary": "A research harness for variational automation that composes engineered and learned skills into robot execution graphs. Code, MORSL skills, documentation and demonstrations accompany the paper.",
+        "sources": [
+          "https://graph-robots.github.io/gap/",
+          "https://github.com/graph-robots/graph-as-policy",
+          "https://github.com/graph-robots/open-robot-skills",
+          "https://graph-robots.github.io/graph-as-policy/"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "type": "Research framework",
+        "credit": "GaP authors and graph-robots contributors; UC Berkeley, Bosch and NVIDIA collaboration",
+        "publicationIds": [
+          "gap-variational-automation"
+        ],
+        "categories": [
+          "engineering",
+          "ai",
+          "reproducibility"
+        ],
+        "materials": [
+          {
+            "label": "GaP source code",
+            "url": "https://github.com/graph-robots/graph-as-policy"
+          },
+          {
+            "label": "Reusable robot skills (MORSL)",
+            "url": "https://github.com/graph-robots/open-robot-skills"
+          },
+          {
+            "label": "GaP documentation",
+            "url": "https://graph-robots.github.io/graph-as-policy/"
+          }
+        ],
+        "contents": [
+          "Graph execution framework, examples and simulation-based refinement pipeline.",
+          "Reusable skill bundles, documentation and project demonstrations."
+        ],
+        "suggestedUses": [
+          "Inspect how modular perception, planning and control skills are composed.",
+          "Explore graph-based generation and refinement for bounded task variations."
+        ],
+        "limitations": "Research beta code, not production-ready automation. The paper reports eight benchmark tasks and explicitly identifies gaps in industrial reliability and throughput. Hardware, model access and dependencies must be checked in the upstream quickstart.",
+        "licence": "Apache-2.0 for graph-as-policy and open-robot-skills; third-party components have their own terms (see upstream NOTICE).",
+        "maintenance": "Not assessed",
+        "repository": "https://github.com/graph-robots/graph-as-policy",
+        "documentation": "https://graph-robots.github.io/graph-as-policy/",
+        "featured": false,
+        "groupIds": [
+          "berkeley-autolab"
+        ],
+        "educationIds": [
+          "ken-goldberg-icra-2026"
+        ]
+      },
+      {
+        "id": "droid",
+        "slug": "droid",
+        "title": "DROID · Dataset and data-collection stack",
+        "topics": [
+          "ai-engineering"
+        ],
+        "url": "https://droid-dataset.github.io/",
+        "summary": "A multi-institution manipulation dataset with shared collection software, policy-learning code and a guide to reproducing the robot setup. Explore the software and hardware conventions that make distributed collection comparable.",
+        "sources": [
+          "https://droid-dataset.github.io/",
+          "https://droid-dataset.github.io/droid/",
+          "https://github.com/droid-dataset/droid",
+          "https://github.com/droid-dataset/droid_policy_learning"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "type": "Dataset",
+        "credit": "DROID Dataset Team — multi-institution collaboration; full authorship in the RSS paper",
+        "publicationIds": [
+          "droid-dataset-paper"
+        ],
+        "categories": [
+          "datasets",
+          "reproducibility",
+          "ai"
+        ],
+        "materials": [
+          {
+            "label": "Robot setup guide",
+            "url": "https://droid-dataset.github.io/droid/"
+          },
+          {
+            "label": "Data-collection and hardware code",
+            "url": "https://github.com/droid-dataset/droid"
+          },
+          {
+            "label": "Policy learning and evaluation code",
+            "url": "https://github.com/droid-dataset/droid_policy_learning"
+          }
+        ],
+        "contents": [
+          "Manipulation demonstrations and dataset access instructions.",
+          "Robot setup guide, collection software and policy-learning/evaluation code."
+        ],
+        "suggestedUses": [
+          "Study a shared robot data-collection stack.",
+          "Consult the documented setup and dataset for designing manipulation-learning experiments."
+        ],
+        "limitations": "Hardware reproduction requires the documented equipment, calibration and operational precautions. Dataset and software terms must be checked separately. No independent reproduction is claimed.",
+        "licence": "Consult original sources; no combined licence is asserted",
+        "maintenance": "Not assessed",
+        "repository": "https://github.com/droid-dataset/droid",
+        "documentation": "https://droid-dataset.github.io/droid/",
+        "featured": false
+      },
+      {
+        "id": "dex-net",
+        "slug": "dex-net",
+        "title": "Dex-Net · Synthetic grasping datasets and code",
+        "topics": [
+          "ai-engineering"
+        ],
+        "url": "https://berkeleyautomation.github.io/dex-net/",
+        "summary": "An AUTOLAB research resource connecting synthetic grasp datasets, grasp-quality models and code for data-driven robot grasp planning. One collection entry links the project and its original software.",
+        "sources": [
+          "https://berkeleyautomation.github.io/dex-net/",
+          "https://github.com/BerkeleyAutomation/dex-net",
+          "https://github.com/BerkeleyAutomation/gqcnn"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "type": "Research artefact",
+        "credit": "Berkeley AUTOLAB / Dex-Net research contributors",
+        "publicationIds": [],
+        "categories": [
+          "datasets",
+          "ai"
+        ],
+        "materials": [
+          {
+            "label": "Dex-Net code",
+            "url": "https://github.com/BerkeleyAutomation/dex-net"
+          },
+          {
+            "label": "GQ-CNN code",
+            "url": "https://github.com/BerkeleyAutomation/gqcnn"
+          }
+        ],
+        "contents": [
+          "Project documentation, synthetic grasping datasets and pretrained-model links.",
+          "Dex-Net and GQ-CNN software repositories."
+        ],
+        "suggestedUses": [
+          "Explore synthetic data generation and grasp-quality modelling."
+        ],
+        "limitations": "A research collection spanning several releases. Follow release-specific setup and reuse conditions; current maintenance and compatibility have not been established.",
+        "licence": "Consult original sources; no combined licence is asserted",
+        "maintenance": "Not assessed",
+        "repository": "https://github.com/BerkeleyAutomation/dex-net",
+        "documentation": "https://berkeleyautomation.github.io/dex-net/",
+        "featured": false,
+        "groupIds": [
+          "berkeley-autolab"
+        ]
       }
     ],
     "groups": [
@@ -6773,6 +7221,42 @@
           "bari-ros-monitoring"
         ],
         "contactUrl": "https://collab.di.uniba.it/lanubile/",
+        "participation": "Directory listing only; no affiliation with this portal is implied."
+      },
+      {
+        "id": "berkeley-autolab",
+        "slug": "berkeley-autolab",
+        "title": "AUTOLAB · UC Berkeley",
+        "topics": [
+          "ai-engineering",
+          "architecture",
+          "middleware"
+        ],
+        "url": "https://autolab.berkeley.edu/",
+        "summary": "Directed by Ken Goldberg, UC Berkeley’s AUTOLAB studies robotics and automation, including robust grasping, manipulation and agentic robotics. Its work combines analytic models, planning and learning. Selected links connect variational automation, cloud/fog architectures and reusable grasping resources; DROID is credited separately as a multi-institution collaboration. Original laboratory and project pages provide routes to code, demonstrations and the broader scientific publication record.",
+        "sources": [
+          "https://autolab.berkeley.edu/"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "institution": "University of California, Berkeley",
+        "institutionIds": [
+          "uc-berkeley"
+        ],
+        "country": "United States",
+        "contactUrl": "https://autolab.berkeley.edu/",
+        "publicationIds": [
+          "gap-variational-automation",
+          "cloud-robotics-survey",
+          "fog-robotics-deep-learning"
+        ],
+        "resourceIds": [
+          "gap",
+          "dex-net"
+        ],
+        "educationIds": [
+          "ken-goldberg-icra-2026"
+        ],
         "participation": "Directory listing only; no affiliation with this portal is implied."
       }
     ],
@@ -8020,6 +8504,48 @@
         "type": "Research meeting talk",
         "licence": "Consult the original source; materials are linked, not rehosted.",
         "educationCategory": "experiences"
+      },
+      {
+        "id": "ken-goldberg-icra-2026",
+        "slug": "ken-goldberg-icra-2026",
+        "title": "A Tale of Two Cultures: Can Agentic Coding Close the Gap?",
+        "topics": [
+          "ai-engineering",
+          "architecture"
+        ],
+        "url": "https://www.youtube.com/watch?v=7HWIUTcGFQ4",
+        "summary": "Ken Goldberg introduces variational automation between fixed automation and general-purpose robotics, and discusses combining engineered skills and learned policies through agent-generated modular programs. Watch the plenary for the concept; read GaP for a concrete implementation.",
+        "sources": [
+          "https://2026.ieee-icra.org/attend/plenary-sessions/",
+          "https://www.youtube.com/watch?v=7HWIUTcGFQ4",
+          "https://ieeetv.ieee.org/event/icra-2026"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "type": "Recorded plenary",
+        "level": "Researchers & practitioners",
+        "educationCategory": "talks",
+        "credit": "Ken Goldberg · University of California, Berkeley",
+        "event": "IEEE ICRA 2026 · Vienna, Austria",
+        "date": "2026-06-02",
+        "licence": "Recording linked to the original platform; no rehosting or redistribution licence is asserted.",
+        "publicationIds": [
+          "gap-variational-automation"
+        ],
+        "resourceIds": [
+          "gap"
+        ],
+        "groupIds": [
+          "berkeley-autolab"
+        ],
+        "researcherIds": [
+          "ken-goldberg"
+        ],
+        "institutionIds": [
+          "uc-berkeley"
+        ],
+        "programmeUrl": "https://2026.ieee-icra.org/attend/plenary-sessions/",
+        "fallbackUrl": "https://ieeetv.ieee.org/event/icra-2026"
       }
     ],
     "perspectives": [
@@ -13104,6 +13630,54 @@
         "authorAliases": [
           "P. Ribeiro"
         ]
+      },
+      {
+        "id": "ken-goldberg",
+        "slug": "ken-goldberg",
+        "title": "Ken Goldberg",
+        "topics": [
+          "ai-engineering",
+          "architecture",
+          "middleware"
+        ],
+        "url": "https://goldberg.berkeley.edu/",
+        "summary": "UC Berkeley professor and AUTOLAB director whose research connects robot manipulation, analytic engineering and learning. Selected work here covers variational automation, cloud/fog architectures and the multi-institution DROID collaboration.",
+        "sources": [
+          "https://goldberg.berkeley.edu/",
+          "https://autolab.berkeley.edu/"
+        ],
+        "verifiedAt": "2026-12-13",
+        "editorialStatus": "published",
+        "institution": "University of California, Berkeley",
+        "institutionIds": [
+          "uc-berkeley"
+        ],
+        "country": "United States",
+        "region": "North America",
+        "groupLabel": "AUTOLAB",
+        "groupIds": [
+          "berkeley-autolab"
+        ],
+        "publicationIds": [
+          "gap-variational-automation",
+          "cloud-robotics-survey",
+          "fog-robotics-deep-learning",
+          "droid-dataset-paper"
+        ],
+        "resourceIds": [
+          "gap",
+          "droid",
+          "dex-net"
+        ],
+        "educationIds": [
+          "ken-goldberg-icra-2026"
+        ],
+        "projectIds": [],
+        "identifiers": [],
+        "authorAliases": [
+          "Kenneth Goldberg"
+        ],
+        "initials": "KG"
       }
     ],
     "milestones": [
@@ -15926,6 +16500,27 @@
         ],
         "verificationStatus": "verified",
         "verifiedAt": "2026-11-26",
+        "identifiers": {}
+      },
+      {
+        "id": "uc-berkeley",
+        "title": "University of California, Berkeley",
+        "country": "US",
+        "city": "Berkeley",
+        "coordinates": {
+          "latitude": 37.87,
+          "longitude": -122.27,
+          "precision": "city",
+          "status": "approximate",
+          "source": "https://www.berkeley.edu/about/",
+          "basis": "City-level orientation, not a campus or individual-author location."
+        },
+        "url": "https://www.berkeley.edu/",
+        "sources": [
+          "https://www.berkeley.edu/about/"
+        ],
+        "verificationStatus": "verified",
+        "verifiedAt": "2026-12-13",
         "identifiers": {}
       }
     ],
@@ -24533,6 +25128,138 @@
           }
         ],
         "unresolvedAuthors": []
+      },
+      {
+        "id": "aff-gap-variational-automation",
+        "publicationId": "gap-variational-automation",
+        "status": "verified",
+        "basis": "publication-time",
+        "source": "https://arxiv.org/html/2607.05369v3",
+        "verifiedAt": "2026-12-13",
+        "metadataMatched": true,
+        "provenance": "Only authors explicitly labelled University of California, Berkeley in the paper are mapped, matched by name to the citation author order. Bosch/NVIDIA authors remain unplaced here; no corporate headquarters or current membership is substituted.",
+        "authors": [
+          {
+            "authorIndex": 0,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 1,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 2,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 3,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 4,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 5,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 6,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 7,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 8,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 9,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 15,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 19,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 23,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "aff-fog-robotics-deep-learning",
+        "publicationId": "fog-robotics-deep-learning",
+        "status": "verified",
+        "basis": "publication-time",
+        "source": "https://arxiv.org/html/1903.09589v1",
+        "verifiedAt": "2026-12-13",
+        "metadataMatched": true,
+        "provenance": "The paper explicitly assigns all five authors to University of California, Berkeley. Current directory affiliations were not used.",
+        "authors": [
+          {
+            "authorIndex": 0,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 1,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 2,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 3,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          },
+          {
+            "authorIndex": 4,
+            "institutionIds": [
+              "uc-berkeley"
+            ]
+          }
+        ]
       }
     ],
     "frontiers": [
