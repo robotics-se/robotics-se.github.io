@@ -88,6 +88,7 @@ document.querySelectorAll('[data-copy]').forEach(button => button.addEventListen
     const script = document.querySelector('script[src$="site.js"]');
     if(!citationData){if(filePreview)citationData=(await offlineData()).citations;else{const response=await fetch(new URL('../citations.json',script.src));if(!response.ok)throw Error();citationData=await response.json();}}
     await navigator.clipboard.writeText(citationData[button.dataset.copy]);status.textContent='Citation copied';
+    document.dispatchEvent(new CustomEvent('rse:citation-copied',{detail:{id:button.dataset.copy}}));
   } catch {status.textContent='Copy unavailable. Use the BibTeX download.';}
 }));
 const searchForm=document.querySelector('#site-search');

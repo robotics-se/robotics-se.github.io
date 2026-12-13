@@ -82,3 +82,7 @@ Bundled map dependencies retain their licence notices:
 - [World Atlas](assets/vendor/WORLD-ATLAS-LICENSE.txt)
 
 The original collaboration-map contribution is credited to Ricardo Diniz Caldas. No blanket licence over the combined scientific dataset or third-party material is asserted by this README.
+
+## Aggregate analytics
+
+Production-only GoatCounter measures visits and selected link clicks. See [ANALYTICS.md](ANALYTICS.md) for configuration, query exclusions, event names, disabling and the owner’s post-deployment checks. No account secrets are stored in this repository.
