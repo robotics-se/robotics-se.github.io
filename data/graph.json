@@ -2210,6 +2210,12 @@
       "title": "Ken Goldberg"
     },
     {
+      "id": "researchers:barbara-re",
+      "entityId": "barbara-re",
+      "type": "researchers",
+      "title": "Barbara Re"
+    },
+    {
       "id": "milestones:player",
       "entityId": "player",
       "type": "milestones",
@@ -11953,6 +11959,91 @@
       "type": "education"
     },
     {
+      "source": "researchers:barbara-re",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "topics:multi-robot",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-j-1",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-j-7",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-1",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-3",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-4",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-6",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-7",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-9",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-b-2",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "resources:fame",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "resources:robotrace",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "groups:pros-camerino",
+      "type": "group"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "institutions:inst-8c34bc03268d",
+      "type": "current-affiliation"
+    },
+    {
       "source": "milestones:player",
       "target": "topics:middleware",
       "type": "classified-in"
@@ -13751,10 +13842,26 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-j-1",
+      "type": "authored",
+      "authorIndex": 2,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:sara-pettinari",
       "target": "publications:sp-j-7",
       "type": "authored",
       "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-j-7",
+      "type": "authored",
+      "authorIndex": 1,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -13831,10 +13938,26 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-1",
+      "type": "authored",
+      "authorIndex": 3,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:sara-pettinari",
       "target": "publications:sp-c-3",
       "type": "authored",
       "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-3",
+      "type": "authored",
+      "authorIndex": 2,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -13847,10 +13970,26 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-4",
+      "type": "authored",
+      "authorIndex": 2,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:sara-pettinari",
       "target": "publications:sp-c-6",
       "type": "authored",
       "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-6",
+      "type": "authored",
+      "authorIndex": 2,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -13863,6 +14002,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-7",
+      "type": "authored",
+      "authorIndex": 2,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:sara-pettinari",
       "target": "publications:sp-c-9",
       "type": "authored",
@@ -13871,10 +14018,26 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-c-9",
+      "type": "authored",
+      "authorIndex": 2,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:sara-pettinari",
       "target": "publications:sp-b-2",
       "type": "authored",
       "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:barbara-re",
+      "target": "publications:sp-b-2",
+      "type": "authored",
+      "authorIndex": 2,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -19271,6 +19434,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:formal-planning",
         "target": "topics:mission-engineering",
         "type": "classified-in"
@@ -20231,6 +20399,11 @@
       },
       {
         "source": "researchers:pedro-ribeiro",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:barbara-re",
         "target": "topics:modelling",
         "type": "classified-in"
       },
@@ -21478,6 +21651,11 @@
         "source": "researchers:marco-autili",
         "target": "topics:multi-robot",
         "type": "classified-in"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "topics:multi-robot",
+        "type": "classified-in"
       }
     ],
     "topics:verification-testing": [
@@ -22053,6 +22231,11 @@
       },
       {
         "source": "researchers:pedro-ribeiro",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:barbara-re",
         "target": "topics:verification-testing",
         "type": "classified-in"
       },
@@ -26558,10 +26741,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-j-1",
+        "type": "publication"
+      },
+      {
         "source": "researchers:sara-pettinari",
         "target": "publications:sp-j-1",
         "type": "authored",
         "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-j-1",
+        "type": "authored",
+        "authorIndex": 2,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -26583,10 +26779,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-j-7",
+        "type": "publication"
+      },
+      {
         "source": "researchers:sara-pettinari",
         "target": "publications:sp-j-7",
         "type": "authored",
         "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-j-7",
+        "type": "authored",
+        "authorIndex": 1,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -26740,10 +26949,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-1",
+        "type": "publication"
+      },
+      {
         "source": "researchers:sara-pettinari",
         "target": "publications:sp-c-1",
         "type": "authored",
         "authorIndex": 2,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-1",
+        "type": "authored",
+        "authorIndex": 3,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -26760,10 +26982,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-3",
+        "type": "publication"
+      },
+      {
         "source": "researchers:sara-pettinari",
         "target": "publications:sp-c-3",
         "type": "authored",
         "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-3",
+        "type": "authored",
+        "authorIndex": 2,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -26785,10 +27020,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-4",
+        "type": "publication"
+      },
+      {
         "source": "researchers:sara-pettinari",
         "target": "publications:sp-c-4",
         "type": "authored",
         "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-4",
+        "type": "authored",
+        "authorIndex": 2,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -26800,10 +27048,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-6",
+        "type": "publication"
+      },
+      {
         "source": "researchers:sara-pettinari",
         "target": "publications:sp-c-6",
         "type": "authored",
         "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-6",
+        "type": "authored",
+        "authorIndex": 2,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -26815,10 +27076,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-7",
+        "type": "publication"
+      },
+      {
         "source": "researchers:sara-pettinari",
         "target": "publications:sp-c-7",
         "type": "authored",
         "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-7",
+        "type": "authored",
+        "authorIndex": 2,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -26835,10 +27109,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-9",
+        "type": "publication"
+      },
+      {
         "source": "researchers:sara-pettinari",
         "target": "publications:sp-c-9",
         "type": "authored",
         "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-c-9",
+        "type": "authored",
+        "authorIndex": 2,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -26850,10 +27137,23 @@
         "type": "publication"
       },
       {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-b-2",
+        "type": "publication"
+      },
+      {
         "source": "researchers:sara-pettinari",
         "target": "publications:sp-b-2",
         "type": "authored",
         "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "publications:sp-b-2",
+        "type": "authored",
+        "authorIndex": 2,
         "basis": "exact-normalized-name",
         "status": "inferred"
       }
@@ -27945,11 +28245,21 @@
         "source": "researchers:sara-pettinari",
         "target": "resources:fame",
         "type": "resource"
+      },
+      {
+        "source": "researchers:barbara-re",
+        "target": "resources:fame",
+        "type": "resource"
       }
     ],
     "resources:robotrace": [
       {
         "source": "researchers:sara-pettinari",
+        "target": "resources:robotrace",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:barbara-re",
         "target": "resources:robotrace",
         "type": "resource"
       }
@@ -28660,6 +28970,11 @@
       },
       {
         "source": "communities:rse-meetings",
+        "target": "groups:pros-camerino",
+        "type": "group"
+      },
+      {
+        "source": "researchers:barbara-re",
         "target": "groups:pros-camerino",
         "type": "group"
       }
@@ -29843,6 +30158,7 @@
         "type": "researcher"
       }
     ],
+    "researchers:barbara-re": [],
     "milestones:player": [],
     "milestones:orocos": [],
     "milestones:rt-middleware": [],
@@ -31732,6 +32048,11 @@
       }
     ],
     "institutions:inst-8c34bc03268d": [
+      {
+        "source": "researchers:barbara-re",
+        "target": "institutions:inst-8c34bc03268d",
+        "type": "current-affiliation"
+      },
       {
         "source": "publications:sp-j-7",
         "target": "institutions:inst-8c34bc03268d",

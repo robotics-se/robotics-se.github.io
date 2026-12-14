@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "2026.11.26",
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-14",
   "scope": "Curated RSE library, not a census or ranking of the international field.",
   "licence": "See dataset documentation: no blanket licence for scientific content or third-party material.",
   "collections": {
@@ -7151,9 +7151,10 @@
         ],
         "url": "https://pros.unicam.it/",
         "sources": [
-          "https://pros.unicam.it/"
+          "https://pros.unicam.it/",
+          "https://pros.unicam.it/members/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-14",
         "editorialStatus": "published",
         "institution": "University of Camerino",
         "country": "Italy",
@@ -13678,6 +13679,65 @@
           "Kenneth Goldberg"
         ],
         "initials": "KG"
+      },
+      {
+        "id": "barbara-re",
+        "slug": "barbara-re",
+        "title": "Barbara Re",
+        "institution": "Università di Camerino",
+        "institutionIds": [
+          "inst-8c34bc03268d"
+        ],
+        "country": "Italy",
+        "region": "Europe",
+        "groupLabel": "PROS · PROcesses & Services Lab",
+        "groupIds": [
+          "pros-camerino"
+        ],
+        "url": "https://computerscience.unicam.it/barbarare",
+        "summary": "Barbara Re is an Associate Professor of Computer Science at the University of Camerino, School of Science and Technology, and a member of PROS — PROcesses & Services Lab. Her research combines formal methods, business process management and process mining. Her robotics work includes BPMN-based modelling and execution of multi-robot missions, and the analysis of robotic mission data through process mining and visual analytics.",
+        "topics": [
+          "mission-engineering",
+          "modelling",
+          "multi-robot",
+          "verification-testing"
+        ],
+        "publicationIds": [
+          "sp-j-1",
+          "sp-j-7",
+          "sp-c-1",
+          "sp-c-3",
+          "sp-c-4",
+          "sp-c-6",
+          "sp-c-7",
+          "sp-c-9",
+          "sp-b-2"
+        ],
+        "resourceIds": [
+          "fame",
+          "robotrace"
+        ],
+        "projectIds": [],
+        "sources": [
+          "https://computerscience.unicam.it/barbarare",
+          "https://pros.unicam.it/members/"
+        ],
+        "identifiers": [
+          {
+            "label": "ORCID",
+            "url": "https://orcid.org/0000-0001-5374-2364"
+          },
+          {
+            "label": "DBLP",
+            "url": "https://dblp.org/pid/r/BarbaraRe.html"
+          }
+        ],
+        "authorAliases": [
+          "Re, Barbara"
+        ],
+        "initials": "BR",
+        "verifiedAt": "2026-12-14",
+        "editorialStatus": "published"
       }
     ],
     "milestones": [
