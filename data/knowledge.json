@@ -13695,7 +13695,7 @@
           "pros-camerino"
         ],
         "url": "https://computerscience.unicam.it/barbarare",
-        "summary": "Barbara Re is an Associate Professor of Computer Science at the University of Camerino, School of Science and Technology, and a member of PROS — PROcesses & Services Lab. Her research combines formal methods, business process management and process mining. Her robotics work includes BPMN-based modelling and execution of multi-robot missions, and the analysis of robotic mission data through process mining and visual analytics.",
+        "summary": "Her research combines formal methods, business process management and process mining. In robotics, she studies BPMN-based multi-robot mission modelling and execution, and mission analysis through process mining and visual analytics.",
         "topics": [
           "mission-engineering",
           "modelling",
@@ -13737,7 +13737,9 @@
         ],
         "initials": "BR",
         "verifiedAt": "2026-12-14",
-        "editorialStatus": "published"
+        "editorialStatus": "published",
+        "role": "Associate Professor of Computer Science",
+        "school": "School of Science and Technology"
       }
     ],
     "milestones": [
