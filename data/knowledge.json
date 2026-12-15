@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "2026.11.26",
-  "updatedAt": "2026-12-14",
+  "updatedAt": "2026-12-15",
   "scope": "Curated RSE library, not a census or ranking of the international field.",
   "licence": "See dataset documentation: no blanket licence for scientific content or third-party material.",
   "collections": {
@@ -6881,9 +6881,10 @@
           "ethics-verifiable-behaviour"
         ],
         "sources": [
-          "https://www.cs.manchester.ac.uk/research/expertise/autonomy-and-verification/"
+          "https://www.cs.manchester.ac.uk/research/expertise/autonomy-and-verification/",
+          "https://research.manchester.ac.uk/en/organisations/autonomy-and-verification/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-15",
         "editorialStatus": "published",
         "participation": "Directory listing only; no affiliation with this portal is implied."
       },
@@ -6902,9 +6903,10 @@
         "summary": "The Trustworthy Systems Laboratory investigates design, verification and analysis techniques that support justified confidence in computing systems. Its research includes test generation, verification and validation, and work on trustworthy robotic assistants. This provides a systems perspective on assurance that extends beyond any single testing method. The official laboratory website links its research areas, publications and public contacts, allowing visitors to examine how different sources of evidence contribute to trustworthiness.",
         "publicationIds": [],
         "sources": [
-          "https://www.bristol.ac.uk/research/groups/trustworthy-systems-laboratory/"
+          "https://www.bristol.ac.uk/research/groups/trustworthy-systems-laboratory/",
+          "https://www.bristol.ac.uk/research/groups/trustworthy-systems-laboratory/contacts/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-15",
         "editorialStatus": "published",
         "participation": "Directory listing only; no affiliation with this portal is implied."
       },
@@ -6934,7 +6936,7 @@
           "https://ece.au.dk/forskning/forskningsomraader-institut-for-elektro-og-computerteknologi-technical-sciences-aarhus-universitet/the-digital-twin-research-group",
           "https://pure.au.dk/portal/en/persons/mirgita.frasheri%40ece.au.dk"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-15",
         "editorialStatus": "published",
         "participation": "Directory listing only; no affiliation with this portal is implied."
       },
@@ -6955,9 +6957,10 @@
           "p293"
         ],
         "sources": [
-          "https://www.robostar.hosted.york.ac.uk/branches/"
+          "https://www.robostar.hosted.york.ac.uk/branches/",
+          "https://robostar.cs.york.ac.uk/branches/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-15",
         "editorialStatus": "published",
         "participation": "Directory listing only; no affiliation with this portal is implied."
       },
@@ -13740,6 +13743,217 @@
         "editorialStatus": "published",
         "role": "Associate Professor of Computer Science",
         "school": "School of Science and Technology"
+      },
+      {
+        "id": "louise-dennis",
+        "slug": "louise-dennis",
+        "title": "Louise Dennis",
+        "role": "Professor of Autonomous Systems",
+        "institution": "University of Manchester",
+        "country": "United Kingdom",
+        "region": "Europe",
+        "groupLabel": "Autonomy and Verification Group",
+        "groupIds": [
+          "manchester-av"
+        ],
+        "topics": [
+          "verification-testing",
+          "assurance",
+          "autonomy"
+        ],
+        "summary": "Verifies the decision-making of autonomous and agent-based systems, connecting formal reasoning with ethical robot behaviour and assurance of robotic autonomy.",
+        "url": "https://research.manchester.ac.uk/en/persons/louise.dennis/",
+        "sources": [
+          "https://research.manchester.ac.uk/en/persons/louise.dennis/",
+          "https://robostar.cs.york.ac.uk/news/2026-10-09-New-team-RoboStar-Manchester.html",
+          "https://robostar.cs.york.ac.uk/branches/"
+        ],
+        "verifiedAt": "2026-12-15",
+        "editorialStatus": "published",
+        "authorAliases": [
+          "Louise A. Dennis"
+        ],
+        "publicationIds": [
+          "p006",
+          "pp312",
+          "ethics-formal-choices",
+          "ethics-verifiable-behaviour",
+          "ethics-proactive"
+        ],
+        "resourceIds": [],
+        "projectIds": [
+          "robostar-programme"
+        ],
+        "identifiers": [
+          {
+            "label": "ORCID",
+            "url": "https://orcid.org/0000-0003-1426-1896"
+          }
+        ],
+        "initials": "LD",
+        "researchConnections": [
+          {
+            "title": "RoboStar Manchester",
+            "url": "https://robostar.cs.york.ac.uk/news/2026-10-09-New-team-RoboStar-Manchester.html",
+            "note": "Leads the Manchester branch of the RoboStar initiative, announced on 9 October 2026. Its work connects RoboStar models with assurance arguments and cognitive states."
+          }
+        ]
+      },
+      {
+        "id": "peter-gorm-larsen",
+        "slug": "peter-gorm-larsen",
+        "title": "Peter Gorm Larsen",
+        "role": "Professor",
+        "institution": "Aarhus University",
+        "country": "Denmark",
+        "region": "Europe",
+        "groupLabel": "Digital Twin Research Group",
+        "groupIds": [
+          "aarhus-dt"
+        ],
+        "topics": [
+          "digital-twins",
+          "modelling",
+          "verification-testing",
+          "autonomy"
+        ],
+        "summary": "Uses formal models and co-simulation to engineer digital twins of cyber-physical and robotic systems, connecting design assumptions with runtime evidence for safe adaptation.",
+        "url": "https://pure.au.dk/portal/en/persons/pgl%40ece.au.dk/",
+        "sources": [
+          "https://pure.au.dk/portal/en/persons/pgl%40ece.au.dk/",
+          "https://ece.au.dk/forskning/forskningsomraader-institut-for-elektro-og-computerteknologi-technical-sciences-aarhus-universitet/the-digital-twin-research-group",
+          "https://robostar.cs.york.ac.uk/branches/"
+        ],
+        "verifiedAt": "2026-12-15",
+        "editorialStatus": "published",
+        "authorAliases": [
+          "P. G. Larsen",
+          "Peter G. Larsen"
+        ],
+        "publicationIds": [
+          "p209",
+          "dt-framework",
+          "dt-time",
+          "dt-reporting",
+          "self-adaptive-robotics-agenda"
+        ],
+        "resourceIds": [],
+        "projectIds": [
+          "robostar-programme"
+        ],
+        "identifiers": [
+          {
+            "label": "ORCID",
+            "url": "https://orcid.org/0000-0002-4589-1500"
+          }
+        ],
+        "initials": "PL",
+        "institutionIds": [
+          "inst-62da7db8c701"
+        ],
+        "groupRole": "Head of research group",
+        "researchConnections": [
+          {
+            "title": "RoboStar Denmark",
+            "url": "https://robostar.cs.york.ac.uk/branches/",
+            "note": "Leads the Denmark branch, connecting FMI-based co-simulation and digital twins with RoboStar technology."
+          }
+        ]
+      },
+      {
+        "id": "kerstin-eder",
+        "slug": "kerstin-eder",
+        "title": "Kerstin Eder",
+        "role": "Professor of Computer Science",
+        "institution": "University of Bristol",
+        "country": "United Kingdom",
+        "region": "Europe",
+        "groupLabel": "Trustworthy Systems Laboratory",
+        "groupIds": [
+          "bristol-tsl"
+        ],
+        "topics": [
+          "verification-testing",
+          "assurance",
+          "modelling"
+        ],
+        "summary": "Combines formal and simulation-based verification, validation and testing to assess autonomous robotic systems, including robots interacting with people. Her work connects specifications with evidence about correctness and safety.",
+        "url": "https://www.bristol.ac.uk/people/person/Kerstin-Eder-257960da-ee49-4baa-8161-9f32707c3f93/",
+        "sources": [
+          "https://www.bristol.ac.uk/people/person/Kerstin-Eder-257960da-ee49-4baa-8161-9f32707c3f93/",
+          "https://www.bristol.ac.uk/research/groups/trustworthy-systems-laboratory/contacts/",
+          "https://www.bristol.ac.uk/research/groups/trustworthy-systems-laboratory/research/verification--validation/verification--validation-for-safety-in-robots-at-brl/"
+        ],
+        "verifiedAt": "2026-12-15",
+        "editorialStatus": "published",
+        "authorAliases": [
+          "Kerstin I. Eder"
+        ],
+        "publicationIds": [
+          "p103"
+        ],
+        "resourceIds": [],
+        "projectIds": [],
+        "identifiers": [],
+        "initials": "KE",
+        "institutionIds": [
+          "inst-443bc2e132d7"
+        ],
+        "groupRole": "Head of laboratory",
+        "researchConnections": [
+          {
+            "title": "Verification & Validation for Safety in Robots",
+            "url": "https://www.bristol.ac.uk/research/groups/trustworthy-systems-laboratory/research/verification--validation/verification--validation-for-safety-in-robots-at-brl/",
+            "note": "Leads this research theme at Bristol Robotics Laboratory, addressing autonomous systems and systems that interact with humans."
+          }
+        ]
+      },
+      {
+        "id": "augusto-sampaio",
+        "slug": "augusto-sampaio",
+        "title": "Augusto Sampaio",
+        "role": "Professor",
+        "institution": "Universidade Federal de Pernambuco",
+        "country": "Brazil",
+        "region": "South America",
+        "groupLabel": "RoboStar Brasil",
+        "groupIds": [
+          "robostar-brasil"
+        ],
+        "topics": [
+          "modelling",
+          "verification-testing",
+          "assurance"
+        ],
+        "summary": "Develops formal approaches to robotic software design, simulation, testing and verification. His RoboStar work connects reactive controller models with cyclic simulations and correctness arguments for robotic applications.",
+        "url": "https://www.cin.ufpe.br/~acas/index.php",
+        "sources": [
+          "https://www.cin.ufpe.br/~acas/index.php",
+          "https://robostar.cs.york.ac.uk/branches/",
+          "https://robostar.cs.york.ac.uk/robostar-summer-school/speakers-and-contributors/"
+        ],
+        "verifiedAt": "2026-12-15",
+        "editorialStatus": "published",
+        "authorAliases": [
+          "Augusto Cesar Alves Sampaio",
+          "A. C. A. Sampaio"
+        ],
+        "publicationIds": [
+          "p293"
+        ],
+        "resourceIds": [
+          "robochart",
+          "robosim"
+        ],
+        "projectIds": [
+          "robostar-programme"
+        ],
+        "identifiers": [],
+        "initials": "AS",
+        "institutionIds": [
+          "inst-03f4bc8f7dc4"
+        ],
+        "groupRole": "Brazil branch leader"
       }
     ],
     "milestones": [
