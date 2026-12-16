@@ -1154,6 +1154,12 @@
       "title": "Dex-Net · Synthetic grasping datasets and code"
     },
     {
+      "id": "resources:mutrose-artifacts",
+      "entityId": "mutrose-artifacts",
+      "type": "resources",
+      "title": "MutRoSe — mission specification and decomposition artefacts"
+    },
+    {
       "id": "groups:robostar-york",
       "entityId": "robostar-york",
       "type": "groups",
@@ -4099,7 +4105,22 @@
     },
     {
       "source": "publications:pp240",
+      "target": "topics:requirements",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:pp240",
       "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:pp240",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:pp240",
+      "target": "topics:multi-robot",
       "type": "classified-in"
     },
     {
@@ -4109,8 +4130,8 @@
     },
     {
       "source": "publications:pp240",
-      "target": "topics:multi-robot",
-      "type": "classified-in"
+      "target": "resources:mutrose-artifacts",
+      "type": "resource"
     },
     {
       "source": "publications:pp251",
@@ -5336,6 +5357,36 @@
       "source": "resources:dex-net",
       "target": "groups:berkeley-autolab",
       "type": "group"
+    },
+    {
+      "source": "resources:mutrose-artifacts",
+      "target": "topics:requirements",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mutrose-artifacts",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mutrose-artifacts",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mutrose-artifacts",
+      "target": "topics:multi-robot",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mutrose-artifacts",
+      "target": "publications:pp240",
+      "type": "publication"
+    },
+    {
+      "source": "resources:mutrose-artifacts",
+      "target": "resources:robomax-exemplars",
+      "type": "resource"
     },
     {
       "source": "groups:robostar-york",
@@ -11404,7 +11455,22 @@
     },
     {
       "source": "researchers:genaina-rodrigues",
+      "target": "topics:requirements",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:genaina-rodrigues",
       "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:genaina-rodrigues",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:genaina-rodrigues",
+      "target": "topics:autonomy",
       "type": "classified-in"
     },
     {
@@ -11436,6 +11502,11 @@
       "source": "researchers:genaina-rodrigues",
       "target": "publications:pp289",
       "type": "publication"
+    },
+    {
+      "source": "researchers:genaina-rodrigues",
+      "target": "resources:mutrose-artifacts",
+      "type": "resource"
     },
     {
       "source": "researchers:julie-shah",
@@ -12739,6 +12810,14 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:genaina-rodrigues",
+      "target": "publications:p004",
+      "type": "authored",
+      "authorIndex": 4,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:thorsten-berger",
       "target": "publications:p004",
       "type": "authored",
@@ -13667,10 +13746,26 @@
       "status": "inferred"
     },
     {
+      "source": "researchers:genaina-rodrigues",
+      "target": "publications:pp229",
+      "type": "authored",
+      "authorIndex": 4,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
       "source": "researchers:patrizio-pelliccione",
       "target": "publications:pp229",
       "type": "authored",
       "authorIndex": 5,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:genaina-rodrigues",
+      "target": "publications:pp240",
+      "type": "authored",
+      "authorIndex": 1,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -19057,6 +19152,11 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:pp240",
+        "target": "topics:requirements",
+        "type": "classified-in"
+      },
+      {
         "source": "publications:pp251",
         "target": "topics:requirements",
         "type": "classified-in"
@@ -19068,6 +19168,11 @@
       },
       {
         "source": "publications:patterns-structured-english",
+        "target": "topics:requirements",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mutrose-artifacts",
         "target": "topics:requirements",
         "type": "classified-in"
       },
@@ -19148,6 +19253,11 @@
       },
       {
         "source": "researchers:claudio-menghi",
+        "target": "topics:requirements",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:genaina-rodrigues",
         "target": "topics:requirements",
         "type": "classified-in"
       },
@@ -19515,6 +19625,11 @@
       },
       {
         "source": "resources:mission-formalisms-replication",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mutrose-artifacts",
         "target": "topics:mission-engineering",
         "type": "classified-in"
       },
@@ -20408,6 +20523,11 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:pp240",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
         "source": "publications:pp301",
         "target": "topics:modelling",
         "type": "classified-in"
@@ -20514,6 +20634,11 @@
       },
       {
         "source": "resources:mission-formalisms-replication",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mutrose-artifacts",
         "target": "topics:modelling",
         "type": "classified-in"
       },
@@ -21741,6 +21866,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:genaina-rodrigues",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
         "source": "researchers:julie-shah",
         "target": "topics:autonomy",
         "type": "classified-in"
@@ -21874,6 +22004,11 @@
       },
       {
         "source": "resources:promise",
+        "target": "topics:multi-robot",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mutrose-artifacts",
         "target": "topics:multi-robot",
         "type": "classified-in"
       },
@@ -22541,6 +22676,11 @@
       },
       {
         "source": "researchers:mirgita-frasheri",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:genaina-rodrigues",
         "target": "topics:verification-testing",
         "type": "classified-in"
       },
@@ -23966,6 +24106,14 @@
         "target": "publications:p004",
         "type": "authored",
         "authorIndex": 3,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
+        "source": "researchers:genaina-rodrigues",
+        "target": "publications:p004",
+        "type": "authored",
+        "authorIndex": 4,
         "basis": "exact-normalized-name",
         "status": "inferred"
       },
@@ -26286,6 +26434,14 @@
         "status": "inferred"
       },
       {
+        "source": "researchers:genaina-rodrigues",
+        "target": "publications:pp229",
+        "type": "authored",
+        "authorIndex": 4,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      },
+      {
         "source": "researchers:patrizio-pelliccione",
         "target": "publications:pp229",
         "type": "authored",
@@ -26295,6 +26451,11 @@
       }
     ],
     "publications:pp240": [
+      {
+        "source": "resources:mutrose-artifacts",
+        "target": "publications:pp240",
+        "type": "publication"
+      },
       {
         "source": "groups:robostar-york",
         "target": "publications:pp240",
@@ -26319,6 +26480,14 @@
         "source": "researchers:genaina-rodrigues",
         "target": "publications:pp240",
         "type": "publication"
+      },
+      {
+        "source": "researchers:genaina-rodrigues",
+        "target": "publications:pp240",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
       },
       {
         "source": "researchers:patrizio-pelliccione",
@@ -28882,6 +29051,11 @@
         "source": "resources:mission-formalisms-replication",
         "target": "resources:robomax-exemplars",
         "type": "resource"
+      },
+      {
+        "source": "resources:mutrose-artifacts",
+        "target": "resources:robomax-exemplars",
+        "type": "resource"
       }
     ],
     "resources:mission-requirements-corpus": [],
@@ -28929,6 +29103,18 @@
       {
         "source": "researchers:ken-goldberg",
         "target": "resources:dex-net",
+        "type": "resource"
+      }
+    ],
+    "resources:mutrose-artifacts": [
+      {
+        "source": "publications:pp240",
+        "target": "resources:mutrose-artifacts",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:genaina-rodrigues",
+        "target": "resources:mutrose-artifacts",
         "type": "resource"
       }
     ],

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-13",
+  "updatedAt": "2026-12-16",
   "scope": "Curated RSE library, not a census or ranking of the international field.",
   "methodology": {
     "basis": "publication-time affiliations only",
@@ -9678,11 +9678,13 @@
       "year": 2023,
       "venue": "Robotics and Autonomous Systems",
       "topics": [
+        "requirements",
         "mission-engineering",
-        "autonomy",
-        "multi-robot"
+        "modelling",
+        "multi-robot",
+        "autonomy"
       ],
-      "doi": null,
+      "doi": "10.1016/j.robot.2023.104386",
       "metadataMatched": true,
       "affiliationStatus": "imported",
       "institutionIds": [

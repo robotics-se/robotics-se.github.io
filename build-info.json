@@ -1,14 +1,14 @@
 {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "base": "/",
   "origin": "https://robotics-se.github.io",
   "hostingProvider": "github-pages",
   "production": true,
-  "pages": 320,
+  "pages": 321,
   "counts": {
     "topics": 14,
     "publications": 144,
-    "resources": 34,
+    "resources": 35,
     "groups": 29,
     "projects": 12,
     "events": 35,

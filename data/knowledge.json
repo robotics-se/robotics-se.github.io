@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "2026.11.26",
-  "updatedAt": "2026-12-15",
+  "updatedAt": "2026-12-16",
   "scope": "Curated RSE library, not a census or ranking of the international field.",
   "licence": "See dataset documentation: no blanket licence for scientific content or third-party material.",
   "collections": {
@@ -45,13 +45,14 @@
         "title": "Requirements engineering for robotic systems",
         "group": "Foundations",
         "summary": "Engineer the capabilities, constraints and stakeholder expectations that guide robotic-system development.",
-        "introduction": "Requirements engineering establishes what a robotic system must provide and under which conditions it should operate. It connects stakeholder needs with capabilities, interfaces, quality constraints and evidence that guide development and evolution. A navigation requirement might constrain obstacle detection, while a safety requirement might define a response to lost sensing. These concerns involve robotics engineers, software and systems engineers, safety specialists and application stakeholders.\n\nRobotic requirements must account for interaction with people and a changing physical environment. Assumptions about perception, timing, communication and human intervention need to be explicit enough to analyse. Structured languages and reusable specification patterns can help bridge accessible expression and formal interpretation. Normative requirements also introduce social, legal and ethical expectations that require clarification and conflict analysis.\n\nThe distinction from mission engineering concerns the object of engineering. System requirements shape the robot and its available capabilities; mission engineering configures an existing robot to accomplish a particular operational objective. Mission specifications can themselves be operational requirements, and field experience can reveal new system needs. The two activities therefore inform one another across the lifecycle rather than forming an absolute disciplinary boundary.",
+        "introduction": "Requirements engineering establishes what a robotic system must provide and under which conditions it should operate. It connects stakeholder needs with capabilities, interfaces, quality constraints and evidence that guide development and evolution. A navigation requirement might constrain obstacle detection, while a safety requirement might define a response to lost sensing. These concerns involve robotics engineers, software and systems engineers, safety specialists and application stakeholders.\n\nRobotic requirements must account for interaction with people and a changing physical environment. Assumptions about perception, timing, communication and human intervention need to be explicit enough to analyse. Goal-oriented modelling, structured languages and reusable specification patterns can connect stakeholder intentions with analysable mission and system specifications. Normative requirements also introduce social, legal and ethical expectations that require clarification and conflict analysis.\n\nThe distinction from mission engineering concerns the object of engineering. System requirements shape the robot and its available capabilities; mission engineering configures an existing robot to accomplish a particular operational objective. Mission specifications can themselves be operational requirements, and field experience can reveal new system needs. The two activities therefore inform one another across the lifecycle rather than forming an absolute disciplinary boundary.",
         "challenges": [
           "Eliciting goals across technical and domain stakeholders.",
           "Making environmental assumptions and capability limits explicit.",
           "Reconciling functional, quantitative and normative constraints."
         ],
         "concepts": [
+          "Goal-oriented requirements modelling and mission specification",
           "Structured English and property-specification patterns",
           "Traceability from requirements to architecture and evidence",
           "Normative requirements and conflict analysis"
@@ -67,7 +68,7 @@
           "modelling"
         ],
         "sources": [],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-16",
         "editorialStatus": "published"
       },
       {
@@ -3236,32 +3237,49 @@
         "id": "pp240",
         "slug": "pp240",
         "title": "Mission Specification and Decomposition for Multi-Robot Systems",
-        "summary": "Examines mission specification and decomposition for multi-robot systems, including collaboration with Radu Calinescu.",
+        "summary": "Introduces MutRoSe for goal-oriented requirements modelling and high-level mission specification, capturing environment variability, task dependencies and reusable task libraries, then automatically decomposing multi-robot missions into task instances.",
         "topics": [
+          "requirements",
           "mission-engineering",
-          "autonomy",
-          "multi-robot"
+          "modelling",
+          "multi-robot",
+          "autonomy"
         ],
-        "url": "https://publicationslist.org/patrizio.pelliccione",
+        "url": "https://doi.org/10.1016/j.robot.2023.104386",
         "sources": [
-          "https://publicationslist.org/patrizio.pelliccione"
+          "https://publicationslist.org/patrizio.pelliccione",
+          "https://doi.org/10.1016/j.robot.2023.104386",
+          "https://pure.york.ac.uk/portal/en/publications/mission-specification-and-decomposition-for-multi-robot-systems/",
+          "https://repositorio.unb.br/handle/10482/50893",
+          "https://eprints.whiterose.ac.uk/id/eprint/204904/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-16",
         "editorialStatus": "published",
         "authors": [
           "Eric Bernd Gil",
-          "Genaına Nunes Rodrigues",
+          "Genaína Nunes Rodrigues",
           "Patrizio Pelliccione",
           "Radu Calinescu"
         ],
         "year": 2023,
         "venue": "Robotics and Autonomous Systems",
         "type": "Journal article",
-        "doi": "",
-        "openAccess": "",
-        "provenance": "Metadata checked against the author-maintained bibliography. Where a DOI or independent record is unavailable, publication details are reported as listed by the author; no DOI is inferred.",
+        "doi": "10.1016/j.robot.2023.104386",
+        "openAccess": "https://eprints.whiterose.ac.uk/id/eprint/204904/",
+        "provenance": "Bibliographic details and author order checked against publisher-deposited Crossref metadata and the University of York record; scientific scope checked against the published article.",
         "collectionExpansion": true,
-        "founderSourceRef": 240
+        "founderSourceRef": 240,
+        "volume": "163",
+        "articleNumber": "104386",
+        "keywords": [
+          "MutRoSe",
+          "goal-oriented requirements engineering",
+          "mission requirements specification",
+          "mission decomposition"
+        ],
+        "resourceIds": [
+          "mutrose-artifacts"
+        ]
       },
       {
         "id": "pp251",
@@ -6518,6 +6536,68 @@
         "groupIds": [
           "berkeley-autolab"
         ]
+      },
+      {
+        "id": "mutrose-artifacts",
+        "slug": "mutrose-artifacts",
+        "title": "MutRoSe — mission specification and decomposition artefacts",
+        "type": "Replication package",
+        "summary": "Goal-oriented mission models, specification documentation and experimental materials accompanying MutRoSe, with a linked implementation of the mission decomposer.",
+        "topics": [
+          "requirements",
+          "mission-engineering",
+          "modelling",
+          "multi-robot"
+        ],
+        "url": "https://github.com/lesunb/MutRoSe-Artifacts",
+        "credit": "Eric Bernd Gil, Genaína Nunes Rodrigues, Patrizio Pelliccione and Radu Calinescu; repository maintainer: Eric Gil",
+        "publicationIds": [
+          "pp240"
+        ],
+        "categories": [
+          "languages",
+          "engineering",
+          "reproducibility"
+        ],
+        "contents": [
+          "Mission-specification documentation, example models and formalization materials.",
+          "Models, world-knowledge inputs and results for four existing RoboMAX missions; these reuse scenarios from the linked exemplar collection.",
+          "iHTN transformation outputs and scalability experiment materials."
+        ],
+        "suggestedUses": [
+          "Explore how goals, environmental conditions and task dependencies are modelled before mission decomposition.",
+          "Inspect the published evaluation materials and consult the linked decomposer source and installation instructions."
+        ],
+        "materials": [
+          {
+            "label": "Specification documentation and examples",
+            "url": "https://github.com/lesunb/MutRoSe-Artifacts/tree/main/Documentation"
+          },
+          {
+            "label": "Experiment materials",
+            "url": "https://github.com/lesunb/MutRoSe-Artifacts/tree/main/Experiments"
+          },
+          {
+            "label": "Mission decomposer source and instructions",
+            "url": "https://github.com/lesunb/MutRoSe-Mission-Decomposer"
+          }
+        ],
+        "limitations": "The public repositories and their documentation were inspected; installation, execution and reproduction of results were not tested. No package-wide licence or current maintenance commitment has been established. These materials do not establish deployment support or a general benchmark service.",
+        "resourceIds": [
+          "robomax-exemplars"
+        ],
+        "sources": [
+          "https://github.com/lesunb/MutRoSe-Artifacts",
+          "https://github.com/lesunb/MutRoSe-Mission-Decomposer",
+          "https://eprints.whiterose.ac.uk/id/eprint/204904/"
+        ],
+        "verifiedAt": "2026-12-16",
+        "editorialStatus": "published",
+        "licence": "No package-wide licence established; consult each repository and its components for reuse conditions",
+        "maintenance": "Not assessed",
+        "repository": "https://github.com/lesunb/MutRoSe-Artifacts",
+        "documentation": "https://github.com/lesunb/MutRoSe-Artifacts",
+        "featured": false
       }
     ],
     "groups": [
@@ -13162,9 +13242,12 @@
         "region": "South America",
         "groupLabel": "Department of Computer Science",
         "url": "https://cic.unb.br/professores/79-genaina",
-        "summary": "Dependability and mission-engineering research connect specifications, coordination architectures and multi-robot development.",
+        "summary": "Research spans goal-oriented requirements engineering and mission specification, formal verification, self-adaptive systems and robotics software engineering, including coordination architectures for multi-robot systems.",
         "topics": [
+          "requirements",
           "mission-engineering",
+          "verification-testing",
+          "autonomy",
           "multi-robot",
           "architecture"
         ],
@@ -13175,14 +13258,22 @@
           "pp240",
           "pp289"
         ],
-        "resourceIds": [],
+        "resourceIds": [
+          "mutrose-artifacts"
+        ],
         "projectIds": [],
         "sources": [
-          "https://cic.unb.br/professores/79-genaina"
+          "https://cic.unb.br/professores/79-genaina",
+          "https://genaina.github.io/",
+          "https://pure.york.ac.uk/portal/en/publications/mission-specification-and-decomposition-for-multi-robot-systems/"
         ],
         "identifiers": [],
-        "verifiedAt": "2026-11-25",
-        "editorialStatus": "published"
+        "verifiedAt": "2026-12-16",
+        "editorialStatus": "published",
+        "authorAliases": [
+          "Genaína Rodrigues"
+        ],
+        "role": "Associate Professor"
       },
       {
         "id": "julie-shah",
