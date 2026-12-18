@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-18",
   "scope": "Curated RSE library, not a census or ranking of the international field.",
   "methodology": {
     "basis": "publication-time affiliations only",
@@ -10,19 +10,25 @@
     "authorship": "Names matched by exact normalized spelling only; graph matches are inferred, not identity verification."
   },
   "coverage": {
-    "totalPublications": 144,
-    "matchedExternalMetadata": 140,
-    "usableAffiliations": 139,
-    "reviewedAffiliations": 22,
-    "institutionsRepresented": 103,
-    "missingAffiliations": 5,
+    "totalPublications": 153,
+    "matchedExternalMetadata": 149,
+    "usableAffiliations": 142,
+    "reviewedAffiliations": 25,
+    "institutionsRepresented": 104,
+    "missingAffiliations": 11,
     "partialAffiliationRecords": 29,
     "unplacedPublicationIds": [
       "pp307",
       "pp310",
       "pp312",
       "cloud-robotics-survey",
-      "droid-dataset-paper"
+      "droid-dataset-paper",
+      "lesire-skills-2020",
+      "lesire-dependable-architectures-2023",
+      "lesire-skill-composition-2025",
+      "lesire-realtime-architectures-2019",
+      "lesire-multi-robot-repair-2020",
+      "lesire-skinet-2022"
     ],
     "unresolvedAuthorNames": 25,
     "inferredAffiliations": 8,
@@ -2374,6 +2380,28 @@
       ],
       "verificationStatus": "verified",
       "verifiedAt": "2026-12-13",
+      "identifiers": {}
+    },
+    {
+      "id": "onera-toulouse",
+      "title": "ONERA",
+      "country": "France",
+      "city": "Toulouse",
+      "coordinates": {
+        "latitude": 43.57,
+        "longitude": 1.47,
+        "precision": "city",
+        "status": "approximate",
+        "source": "https://onera.fr/sites/default/files/ONERA-TOULOUSE%20DEF-VA-web%20juin2024.pdf",
+        "basis": "City-level orientation for the documented Toulouse research unit; not ONERA headquarters or an individual workplace."
+      },
+      "url": "https://www.onera.fr/",
+      "sources": [
+        "https://www.onera.fr/en/dtis/research-units",
+        "https://onera.fr/sites/default/files/ONERA-TOULOUSE%20DEF-VA-web%20juin2024.pdf"
+      ],
+      "verificationStatus": "verified",
+      "verifiedAt": "2026-12-18",
       "identifiers": {}
     }
   ],
@@ -13402,6 +13430,316 @@
       "authorAffiliations": [],
       "unresolvedAuthors": [],
       "source": null
+    },
+    {
+      "affiliationCompleteness": "unknown",
+      "unknownAuthorAffiliations": 3,
+      "id": "lesire-skills-2020",
+      "slug": "lesire-skills-2020",
+      "title": "Formalization of Robot Skills with Descriptive and Operational Models",
+      "year": 2020,
+      "venue": "2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+      "topics": [
+        "modelling",
+        "architecture",
+        "variability"
+      ],
+      "doi": "10.1109/iros45743.2020.9340698",
+      "metadataMatched": true,
+      "affiliationStatus": "unknown",
+      "institutionIds": [],
+      "authorAffiliations": [],
+      "unresolvedAuthors": [],
+      "source": "https://api.crossref.org/works/10.1109/iros45743.2020.9340698"
+    },
+    {
+      "affiliationCompleteness": "complete",
+      "unknownAuthorAffiliations": 0,
+      "id": "lesire-skill-reconfiguration-2021",
+      "slug": "lesire-skill-reconfiguration-2021",
+      "title": "Skill-Based Architecture Development for Online Mission Reconfiguration and Failure Management",
+      "year": 2021,
+      "venue": "2021 IEEE/ACM 3rd International Workshop on Robotics Software Engineering (RoSE)",
+      "topics": [
+        "architecture",
+        "mission-engineering",
+        "autonomy"
+      ],
+      "doi": "10.1109/rose52553.2021.00015",
+      "metadataMatched": true,
+      "affiliationStatus": "verified",
+      "institutionIds": [
+        "onera-toulouse"
+      ],
+      "authorAffiliations": [
+        {
+          "authorIndex": 0,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Alexandre Albore",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 1,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "David Doose",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 2,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Christophe Grand",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 3,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Charles Lesire",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 4,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Augustin Manecy",
+          "status": "verified"
+        }
+      ],
+      "unresolvedAuthors": [],
+      "source": "https://rose-workshops.github.io/files/rose2021/papers/rose2021_9.pdf"
+    },
+    {
+      "affiliationCompleteness": "unknown",
+      "unknownAuthorAffiliations": 6,
+      "id": "lesire-dependable-architectures-2023",
+      "slug": "lesire-dependable-architectures-2023",
+      "title": "Skill-based design of dependable robotic architectures",
+      "year": 2023,
+      "venue": "Robotics and Autonomous Systems",
+      "topics": [
+        "architecture",
+        "modelling",
+        "assurance"
+      ],
+      "doi": "10.1016/j.robot.2022.104318",
+      "metadataMatched": true,
+      "affiliationStatus": "unknown",
+      "institutionIds": [],
+      "authorAffiliations": [],
+      "unresolvedAuthors": [],
+      "source": "https://api.crossref.org/works/10.1016/j.robot.2022.104318"
+    },
+    {
+      "affiliationCompleteness": "unknown",
+      "unknownAuthorAffiliations": 3,
+      "id": "lesire-skill-composition-2025",
+      "slug": "lesire-skill-composition-2025",
+      "title": "A formal framework for the specification and verification of robotic skills composition for autonomous behaviors",
+      "year": 2025,
+      "venue": "Robotics and Autonomous Systems",
+      "topics": [
+        "modelling",
+        "mission-engineering",
+        "verification-testing"
+      ],
+      "doi": "10.1016/j.robot.2025.105041",
+      "metadataMatched": true,
+      "affiliationStatus": "unknown",
+      "institutionIds": [],
+      "authorAffiliations": [],
+      "unresolvedAuthors": [],
+      "source": "https://api.crossref.org/works/10.1016/j.robot.2025.105041"
+    },
+    {
+      "affiliationCompleteness": "complete",
+      "unknownAuthorAffiliations": 0,
+      "id": "lesire-goal-decomposition-2022",
+      "slug": "lesire-goal-decomposition-2022",
+      "title": "A Hierarchical Deliberative Architecture Framework based on Goal Decomposition",
+      "year": 2022,
+      "venue": "2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+      "topics": [
+        "architecture",
+        "mission-engineering",
+        "autonomy"
+      ],
+      "doi": "10.1109/iros47612.2022.9981488",
+      "metadataMatched": true,
+      "affiliationStatus": "verified",
+      "institutionIds": [
+        "onera-toulouse"
+      ],
+      "authorAffiliations": [
+        {
+          "authorIndex": 0,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Charles Lesire",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 1,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Rafael Bailon-Ruiz",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 2,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Magali Barbier",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 3,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Christophe Grand",
+          "status": "verified"
+        }
+      ],
+      "unresolvedAuthors": [],
+      "source": "https://api.crossref.org/works/10.1109/iros47612.2022.9981488"
+    },
+    {
+      "affiliationCompleteness": "unknown",
+      "unknownAuthorAffiliations": 3,
+      "id": "lesire-realtime-architectures-2019",
+      "slug": "lesire-realtime-architectures-2019",
+      "title": "A Design and Analysis Methodology for Component-Based Real-Time Architectures of Autonomous Systems",
+      "year": 2019,
+      "venue": "Journal of Intelligent & Robotic Systems",
+      "topics": [
+        "architecture",
+        "modelling",
+        "middleware",
+        "verification-testing"
+      ],
+      "doi": "10.1007/s10846-018-0967-5",
+      "metadataMatched": true,
+      "affiliationStatus": "unknown",
+      "institutionIds": [],
+      "authorAffiliations": [],
+      "unresolvedAuthors": [],
+      "source": "https://api.crossref.org/works/10.1007/s10846-018-0967-5"
+    },
+    {
+      "affiliationCompleteness": "unknown",
+      "unknownAuthorAffiliations": 3,
+      "id": "lesire-multi-robot-repair-2020",
+      "slug": "lesire-multi-robot-repair-2020",
+      "title": "Hybrid planning and distributed iterative repair for multi-robot missions with communication losses",
+      "year": 2020,
+      "venue": "Autonomous Robots",
+      "topics": [
+        "multi-robot",
+        "mission-engineering",
+        "autonomy"
+      ],
+      "doi": "10.1007/s10514-019-09869-w",
+      "metadataMatched": true,
+      "affiliationStatus": "unknown",
+      "institutionIds": [],
+      "authorAffiliations": [],
+      "unresolvedAuthors": [],
+      "source": "https://api.crossref.org/works/10.1007/s10514-019-09869-w"
+    },
+    {
+      "affiliationCompleteness": "complete",
+      "unknownAuthorAffiliations": 0,
+      "id": "lesire-predictive-verification-2023",
+      "slug": "lesire-predictive-verification-2023",
+      "title": "Predictive Runtime Verification of Skill-based Robotic Systems using Petri Nets",
+      "year": 2023,
+      "venue": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+      "topics": [
+        "verification-testing",
+        "assurance",
+        "modelling"
+      ],
+      "doi": "10.1109/icra48891.2023.10160434",
+      "metadataMatched": true,
+      "affiliationStatus": "verified",
+      "institutionIds": [
+        "onera-toulouse"
+      ],
+      "authorAffiliations": [
+        {
+          "authorIndex": 0,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Baptiste Pelletier",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 1,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Charles Lesire",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 2,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Christophe Grand",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 3,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "David Doose",
+          "status": "verified"
+        },
+        {
+          "authorIndex": 4,
+          "institutionIds": [
+            "onera-toulouse"
+          ],
+          "name": "Mathieu Rognant",
+          "status": "verified"
+        }
+      ],
+      "unresolvedAuthors": [],
+      "source": "https://api.crossref.org/works/10.1109/icra48891.2023.10160434"
+    },
+    {
+      "affiliationCompleteness": "unknown",
+      "unknownAuthorAffiliations": 5,
+      "id": "lesire-skinet-2022",
+      "slug": "lesire-skinet-2022",
+      "title": "SkiNet, A Petri Net Generation Tool for the Verification of Skillset-based Autonomous Systems",
+      "year": 2022,
+      "venue": "Electronic Proceedings in Theoretical Computer Science",
+      "topics": [
+        "verification-testing",
+        "modelling"
+      ],
+      "doi": "10.4204/eptcs.371.9",
+      "metadataMatched": true,
+      "affiliationStatus": "unknown",
+      "institutionIds": [],
+      "authorAffiliations": [],
+      "unresolvedAuthors": [],
+      "source": "https://api.crossref.org/works/10.4204/eptcs.371.9"
     }
   ],
   "edges": [

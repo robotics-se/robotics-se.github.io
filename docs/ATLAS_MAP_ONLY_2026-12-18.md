@@ -1,0 +1,13 @@
+# Map-only Research Atlas — 18 December 2026
+
+The Atlas now opens directly in Map View. Removed the Research Landscape, Scientific Contributions, Research Community and Research Connections controls, their diagram/results UI, and Reset Atlas. The Map View control remains as the single active view. The heading and introduction now describe geographic exploration.
+
+The map retains Publication co-authorship, Researchers and groups, Researchers, and Research groups layers, along with their relevant area, year, evidence, placement, search, institution and zoom controls. All 153 papers and 80 researcher/group profiles remain available, including unplaced papers. No scientific records, areas or relationships were deleted from the public datasets. The collapsed complete-record alternative and no-JavaScript fallback remain accessible.
+
+The Atlas entry controller now loads the existing map assets directly, without initializing the removed taxonomy interface. Former view URLs resolve to the map. Legacy researcher/group entity URLs are translated to the community layer with the matching profile; other entity URLs use the record's first research area when an area was not supplied. Current detail-page backlinks now use map/profile or map/area URLs, area navigation opens that area's map filter, and project cards link to their mapped research area. The existing map controllers and geographic evidence distinction are preserved. Assets have a new cache version.
+
+Updated maintained source and the local GitHub Pages checkout while preserving its theme and unrelated page layouts. No commit, push or deployment was performed.
+
+Validation: source validation, isolated production build and knowledge integrity pass (zero errors, 273 existing editorial warnings). All 343 pages pass generated HTML/internal-link checks. The map-only loader, retained data contract, map controller, community projection and Charles Lesire data checks pass. Thirteen isolated Chrome cases pass: default auto-loading with exactly one view control; absence of the removed controls; complete publication links; filters/counts; zoom and keyboard/institution selection; all community layers; separate GSSI/L'Aquila selections; old URLs; new profile backlinks; 390px/320px touch layouts; no-JavaScript content and map-load failure fallback. See qa/atlas-browser-review/results.json and map-only-desktop.png, map-only-community.png and map-only-mobile-320.png.
+
+Follow-up: removed the redundant instruction sentence and the standalone Map View button at the user’s request. The map now follows the page introduction directly, with its native layer and filtering controls unchanged.

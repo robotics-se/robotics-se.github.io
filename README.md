@@ -86,3 +86,5 @@ The original collaboration-map contribution is credited to Ricardo Diniz Caldas.
 ## Aggregate analytics
 
 Production-only GoatCounter measures visits and selected link clicks. See [ANALYTICS.md](ANALYTICS.md) for configuration, query exclusions, event names, disabling and the owner’s post-deployment checks. No account secrets are stored in this repository.
+
+Research Atlas history and retained third-party notices: [Atlas provenance and acknowledgements](docs/ATLAS_PROVENANCE.md).

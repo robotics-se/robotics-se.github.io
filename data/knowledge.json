@@ -5360,6 +5360,328 @@
         "researcherIds": [
           "ken-goldberg"
         ]
+      },
+      {
+        "id": "lesire-skills-2020",
+        "slug": "lesire-skills-2020",
+        "title": "Formalization of Robot Skills with Descriptive and Operational Models",
+        "authors": [
+          "Charles Lesire",
+          "David Doose",
+          "Christophe Grand"
+        ],
+        "year": 2020,
+        "venue": "2020 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+        "type": "Conference paper",
+        "doi": "10.1109/iros45743.2020.9340698",
+        "url": "https://doi.org/10.1109/iros45743.2020.9340698",
+        "openAccess": "",
+        "topics": [
+          "modelling",
+          "architecture",
+          "variability"
+        ],
+        "summary": "Defines descriptive and operational models that connect robot capabilities with execution semantics and reusable skill interfaces.",
+        "sources": [
+          "https://api.crossref.org/works/10.1109/iros45743.2020.9340698"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "publicationStatus": "published",
+        "resourceIds": [
+          "onera-robot-skills"
+        ],
+        "projectIds": [
+          "onera-robot-skills-programme"
+        ],
+        "provenance": "Ordered authors, title and DOI checked against the publisher-deposited Crossref record. Print/issue year is used where available; MAUVE and multi-robot planning appeared online in the preceding year."
+      },
+      {
+        "id": "lesire-skill-reconfiguration-2021",
+        "slug": "lesire-skill-reconfiguration-2021",
+        "title": "Skill-Based Architecture Development for Online Mission Reconfiguration and Failure Management",
+        "authors": [
+          "Alexandre Albore",
+          "David Doose",
+          "Christophe Grand",
+          "Charles Lesire",
+          "Augustin Manecy"
+        ],
+        "year": 2021,
+        "venue": "2021 IEEE/ACM 3rd International Workshop on Robotics Software Engineering (RoSE)",
+        "type": "Workshop paper",
+        "doi": "10.1109/rose52553.2021.00015",
+        "url": "https://doi.org/10.1109/rose52553.2021.00015",
+        "openAccess": "https://rose-workshops.github.io/files/rose2021/papers/rose2021_9.pdf",
+        "topics": [
+          "architecture",
+          "mission-engineering",
+          "autonomy"
+        ],
+        "summary": "Uses a skill layer to connect mission reconfiguration with failure management in robotic architectures.",
+        "sources": [
+          "https://api.crossref.org/works/10.1109/rose52553.2021.00015"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "publicationStatus": "published",
+        "resourceIds": [
+          "onera-robot-skills"
+        ],
+        "projectIds": [
+          "onera-robot-skills-programme"
+        ],
+        "provenance": "Ordered authors, title and DOI checked against the publisher-deposited Crossref record. Print/issue year is used where available; MAUVE and multi-robot planning appeared online in the preceding year."
+      },
+      {
+        "id": "lesire-dependable-architectures-2023",
+        "slug": "lesire-dependable-architectures-2023",
+        "title": "Skill-based design of dependable robotic architectures",
+        "authors": [
+          "Alexandre Albore",
+          "David Doose",
+          "Christophe Grand",
+          "Jérémie Guiochet",
+          "Charles Lesire",
+          "Augustin Manecy"
+        ],
+        "year": 2023,
+        "venue": "Robotics and Autonomous Systems",
+        "type": "Journal article",
+        "doi": "10.1016/j.robot.2022.104318",
+        "url": "https://doi.org/10.1016/j.robot.2022.104318",
+        "openAccess": "",
+        "topics": [
+          "architecture",
+          "modelling",
+          "assurance"
+        ],
+        "summary": "Presents a skill-based engineering approach linking capability specifications, execution management and dependability analysis.",
+        "sources": [
+          "https://api.crossref.org/works/10.1016/j.robot.2022.104318"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "publicationStatus": "published",
+        "resourceIds": [
+          "onera-robot-skills"
+        ],
+        "projectIds": [
+          "onera-robot-skills-programme"
+        ],
+        "provenance": "Ordered authors, title and DOI checked against the publisher-deposited Crossref record. Print/issue year is used where available; MAUVE and multi-robot planning appeared online in the preceding year."
+      },
+      {
+        "id": "lesire-skill-composition-2025",
+        "slug": "lesire-skill-composition-2025",
+        "title": "A formal framework for the specification and verification of robotic skills composition for autonomous behaviors",
+        "authors": [
+          "Baptiste Pelletier",
+          "Charles Lesire",
+          "Karen Godary-Dejean"
+        ],
+        "year": 2025,
+        "venue": "Robotics and Autonomous Systems",
+        "type": "Journal article",
+        "doi": "10.1016/j.robot.2025.105041",
+        "url": "https://doi.org/10.1016/j.robot.2025.105041",
+        "openAccess": "",
+        "topics": [
+          "modelling",
+          "mission-engineering",
+          "verification-testing"
+        ],
+        "summary": "Develops a formal framework for composing robotic skills into autonomous behaviours and analysing the resulting models.",
+        "sources": [
+          "https://api.crossref.org/works/10.1016/j.robot.2025.105041"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "publicationStatus": "published",
+        "resourceIds": [
+          "onera-robot-skills",
+          "skinet"
+        ],
+        "projectIds": [
+          "onera-robot-skills-programme"
+        ],
+        "provenance": "Ordered authors, title and DOI checked against the publisher-deposited Crossref record. Print/issue year is used where available; MAUVE and multi-robot planning appeared online in the preceding year."
+      },
+      {
+        "id": "lesire-goal-decomposition-2022",
+        "slug": "lesire-goal-decomposition-2022",
+        "title": "A Hierarchical Deliberative Architecture Framework based on Goal Decomposition",
+        "authors": [
+          "Charles Lesire",
+          "Rafael Bailon-Ruiz",
+          "Magali Barbier",
+          "Christophe Grand"
+        ],
+        "year": 2022,
+        "venue": "2022 IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+        "type": "Conference paper",
+        "doi": "10.1109/iros47612.2022.9981488",
+        "url": "https://doi.org/10.1109/iros47612.2022.9981488",
+        "openAccess": "",
+        "topics": [
+          "architecture",
+          "mission-engineering",
+          "autonomy"
+        ],
+        "summary": "Organises robot deliberation through hierarchical goal decomposition, providing the scientific basis cited by OARA.",
+        "sources": [
+          "https://api.crossref.org/works/10.1109/iros47612.2022.9981488"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "publicationStatus": "published",
+        "resourceIds": [
+          "oara"
+        ],
+        "projectIds": [
+          "onera-oara"
+        ],
+        "provenance": "Ordered authors, title and DOI checked against the publisher-deposited Crossref record. Print/issue year is used where available; MAUVE and multi-robot planning appeared online in the preceding year."
+      },
+      {
+        "id": "lesire-realtime-architectures-2019",
+        "slug": "lesire-realtime-architectures-2019",
+        "title": "A Design and Analysis Methodology for Component-Based Real-Time Architectures of Autonomous Systems",
+        "authors": [
+          "Nicolas Gobillot",
+          "Charles Lesire",
+          "David Doose"
+        ],
+        "year": 2019,
+        "venue": "Journal of Intelligent & Robotic Systems",
+        "type": "Journal article",
+        "doi": "10.1007/s10846-018-0967-5",
+        "url": "https://doi.org/10.1007/s10846-018-0967-5",
+        "openAccess": "",
+        "topics": [
+          "architecture",
+          "modelling",
+          "middleware",
+          "verification-testing"
+        ],
+        "summary": "Connects component-based architecture models with implementation and real-time analysis for autonomous systems.",
+        "sources": [
+          "https://api.crossref.org/works/10.1007/s10846-018-0967-5"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "publicationStatus": "published",
+        "resourceIds": [
+          "mauve"
+        ],
+        "projectIds": [],
+        "provenance": "Ordered authors, title and DOI checked against the publisher-deposited Crossref record. Print/issue year is used where available; MAUVE and multi-robot planning appeared online in the preceding year."
+      },
+      {
+        "id": "lesire-multi-robot-repair-2020",
+        "slug": "lesire-multi-robot-repair-2020",
+        "title": "Hybrid planning and distributed iterative repair for multi-robot missions with communication losses",
+        "authors": [
+          "Patrick Bechon",
+          "Charles Lesire",
+          "Magali Barbier"
+        ],
+        "year": 2020,
+        "venue": "Autonomous Robots",
+        "type": "Journal article",
+        "doi": "10.1007/s10514-019-09869-w",
+        "url": "https://doi.org/10.1007/s10514-019-09869-w",
+        "openAccess": "",
+        "topics": [
+          "multi-robot",
+          "mission-engineering",
+          "autonomy"
+        ],
+        "summary": "Combines hybrid planning and distributed plan repair to support multi-robot missions under communication losses.",
+        "sources": [
+          "https://api.crossref.org/works/10.1007/s10514-019-09869-w"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "publicationStatus": "published",
+        "resourceIds": [],
+        "projectIds": [],
+        "provenance": "Ordered authors, title and DOI checked against the publisher-deposited Crossref record. Print/issue year is used where available; MAUVE and multi-robot planning appeared online in the preceding year."
+      },
+      {
+        "id": "lesire-predictive-verification-2023",
+        "slug": "lesire-predictive-verification-2023",
+        "title": "Predictive Runtime Verification of Skill-based Robotic Systems using Petri Nets",
+        "authors": [
+          "Baptiste Pelletier",
+          "Charles Lesire",
+          "Christophe Grand",
+          "David Doose",
+          "Mathieu Rognant"
+        ],
+        "year": 2023,
+        "venue": "2023 IEEE International Conference on Robotics and Automation (ICRA)",
+        "type": "Conference paper",
+        "doi": "10.1109/icra48891.2023.10160434",
+        "url": "https://doi.org/10.1109/icra48891.2023.10160434",
+        "openAccess": "",
+        "topics": [
+          "verification-testing",
+          "assurance",
+          "modelling"
+        ],
+        "summary": "Investigates predictive runtime verification by translating skill-based robotic behaviour into Petri-net models.",
+        "sources": [
+          "https://api.crossref.org/works/10.1109/icra48891.2023.10160434"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "publicationStatus": "published",
+        "resourceIds": [
+          "onera-robot-skills",
+          "skinet"
+        ],
+        "projectIds": [
+          "onera-robot-skills-programme"
+        ],
+        "provenance": "Ordered authors, title and DOI checked against the publisher-deposited Crossref record. Print/issue year is used where available; MAUVE and multi-robot planning appeared online in the preceding year."
+      },
+      {
+        "id": "lesire-skinet-2022",
+        "slug": "lesire-skinet-2022",
+        "title": "SkiNet, A Petri Net Generation Tool for the Verification of Skillset-based Autonomous Systems",
+        "authors": [
+          "Baptiste Pelletier",
+          "Charles Lesire",
+          "David Doose",
+          "Karen Godary-Dejean",
+          "Charles Dramé-Maigné"
+        ],
+        "year": 2022,
+        "venue": "Electronic Proceedings in Theoretical Computer Science",
+        "type": "Workshop paper",
+        "doi": "10.4204/eptcs.371.9",
+        "url": "https://doi.org/10.4204/eptcs.371.9",
+        "openAccess": "",
+        "topics": [
+          "verification-testing",
+          "modelling"
+        ],
+        "summary": "Introduces SkiNet, which generates Petri-net models for analysis of skillset-based autonomous systems.",
+        "sources": [
+          "https://api.crossref.org/works/10.4204/eptcs.371.9"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "publicationStatus": "published",
+        "resourceIds": [
+          "onera-robot-skills",
+          "skinet"
+        ],
+        "projectIds": [
+          "onera-robot-skills-programme"
+        ],
+        "provenance": "Ordered authors, title and DOI checked against the publisher-deposited Crossref record. Print/issue year is used where available; MAUVE and multi-robot planning appeared online in the preceding year."
       }
     ],
     "resources": [
@@ -6185,13 +6507,21 @@
         "sources": [
           "https://onera-robot-skills.gitlab.io/",
           "https://onera-robot-skills.gitlab.io/introduction.html",
-          "https://onera-robot-skills.gitlab.io/install.html"
+          "https://onera-robot-skills.gitlab.io/install.html",
+          "https://onera-robot-skills.gitlab.io/refs.html"
         ],
-        "verifiedAt": "2026-12-11",
+        "verifiedAt": "2026-12-18",
         "editorialStatus": "published",
         "type": "Framework",
         "credit": "ONERA Robot Skills contributors",
-        "publicationIds": [],
+        "publicationIds": [
+          "lesire-skills-2020",
+          "lesire-skill-reconfiguration-2021",
+          "lesire-dependable-architectures-2023",
+          "lesire-skill-composition-2025",
+          "lesire-predictive-verification-2023",
+          "lesire-skinet-2022"
+        ],
         "licence": "Consult the original repository and individual components; not independently assessed",
         "maintenance": "Not assessed",
         "repository": "https://gitlab.com/onera-robot-skills/robot_language",
@@ -6202,7 +6532,10 @@
           "engineering",
           "verification"
         ],
-        "provenance": "Scope checked against the official introduction and installation guide. Installation documentation identifies the RobotLanguage parser, verification tool and ROS 2 generator. The documentation provides associated publications and tutorials; current maintenance and deployment readiness have not been independently established."
+        "provenance": "Scope checked against the official introduction and installation guide. Installation documentation identifies the RobotLanguage parser, verification tool and ROS 2 generator. The documentation provides associated publications and tutorials; current maintenance and deployment readiness have not been independently established.",
+        "projectIds": [
+          "onera-robot-skills-programme"
+        ]
       },
       {
         "id": "robomax-exemplars",
@@ -6739,6 +7072,114 @@
           }
         ],
         "limitations": "Technical documentation and example descriptions are accessible. Availability, licensing, installation and executability of each linked component or pilot were not individually established."
+      },
+      {
+        "id": "oara",
+        "slug": "oara",
+        "title": "OARA — ONERA’s Architecture for Robot Autonomy",
+        "url": "https://oara-architecture.gitlab.io/",
+        "summary": "A ROS 2 toolchain for organising robot decision-making modules around hierarchical goals. It provides goal messages, module APIs and inspection tools, and documents its relationship to the Robot Skills language and toolchain.",
+        "topics": [
+          "architecture",
+          "mission-engineering",
+          "autonomy",
+          "middleware"
+        ],
+        "sources": [
+          "https://oara-architecture.gitlab.io/"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "type": "Framework",
+        "credit": "Charles Lesire, Rafael Bailon-Ruiz, Magali Barbier, Christophe Grand and OARA contributors",
+        "publicationIds": [
+          "lesire-goal-decomposition-2022"
+        ],
+        "projectIds": [
+          "onera-oara"
+        ],
+        "licence": "Consult the original source and component licences",
+        "maintenance": "Not assessed",
+        "repository": "",
+        "documentation": "https://oara-architecture.gitlab.io/",
+        "featured": false,
+        "categories": [
+          "engineering",
+          "patterns"
+        ],
+        "provenance": "Function and scientific attribution checked against original documentation and associated publications. No maintenance or deployment-readiness claim is made."
+      },
+      {
+        "id": "mauve",
+        "slug": "mauve",
+        "title": "MAUVE Toolchain",
+        "url": "https://mauve.gitlab.io/",
+        "summary": "A component-based design and validation toolchain for real-time robotic software. Its runtime, tracing and analysis tools connect architecture models, deployment, execution measurements and reconfiguration.",
+        "topics": [
+          "architecture",
+          "modelling",
+          "middleware",
+          "verification-testing"
+        ],
+        "sources": [
+          "https://mauve.gitlab.io/"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "type": "Framework",
+        "credit": "MAUVE contributors; associated methodology by Nicolas Gobillot, Charles Lesire and David Doose",
+        "publicationIds": [
+          "lesire-realtime-architectures-2019"
+        ],
+        "projectIds": [],
+        "licence": "Consult the original source and component licences",
+        "maintenance": "Not assessed",
+        "repository": "https://gitlab.com/mauve/mauve_runtime",
+        "documentation": "https://mauve.gitlab.io/",
+        "featured": false,
+        "categories": [
+          "engineering",
+          "languages",
+          "verification"
+        ],
+        "provenance": "Function and scientific attribution checked against original documentation and associated publications. No maintenance or deployment-readiness claim is made."
+      },
+      {
+        "id": "skinet",
+        "slug": "skinet",
+        "title": "SkiNet",
+        "url": "https://doi.org/10.4204/EPTCS.371.9",
+        "summary": "A research tool that generates Petri-net models from robotic skillsets for formal analysis. Related work extends skill composition and predictive runtime verification.",
+        "topics": [
+          "verification-testing",
+          "modelling"
+        ],
+        "sources": [
+          "https://doi.org/10.4204/EPTCS.371.9",
+          "https://onera-robot-skills.gitlab.io/refs.html"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "type": "Verification tool",
+        "credit": "Baptiste Pelletier, Charles Lesire, David Doose, Karen Godary-Dejean and Charles Dramé-Maigné; subsequent contributors are credited in the linked publications.",
+        "publicationIds": [
+          "lesire-skinet-2022",
+          "lesire-predictive-verification-2023",
+          "lesire-skill-composition-2025"
+        ],
+        "projectIds": [
+          "onera-robot-skills-programme"
+        ],
+        "licence": "Consult the original source and component licences",
+        "maintenance": "Availability of a current software distribution not established",
+        "repository": "",
+        "documentation": "https://doi.org/10.4204/EPTCS.371.9",
+        "featured": false,
+        "categories": [
+          "verification",
+          "languages"
+        ],
+        "provenance": "Function and scientific attribution checked against original documentation and associated publications. No maintenance or deployment-readiness claim is made."
       }
     ],
     "groups": [
@@ -6844,23 +7285,30 @@
         "id": "vu-s2",
         "slug": "vu-s2",
         "title": "Software and Sustainability (S2)",
-        "summary": "S2 studies the architecture, modelling and evaluation of software-intensive systems, including their environmental and socio-technical sustainability. It is included here for the connection between empirical software engineering, architectural reasoning and robotics ecosystem research associated with its researchers. The group provides a broader software engineering perspective on the dependencies and long-term evolution of robotic applications. Its official university page describes its scope and leadership.",
+        "summary": "S2 studies the architecture, modelling and evaluation of software-intensive systems, with particular attention to energy efficiency and sustainability. Its robotics-related work includes empirical engineering studies, mission modelling and architecture-based self-adaptation. Ivano Malavolta co-leads the group, and Ilias Gerostathopoulos contributes research on software architecture and adaptive systems. These contributions examine how robotic software can evolve while meeting runtime quality requirements, connecting architecture decisions with evidence from experiments and systematic studies.",
         "topics": [
           "foundations",
           "architecture",
-          "middleware"
+          "middleware",
+          "autonomy"
         ],
         "url": "https://vu.nl/en/about-vu/more-about/software-and-sustainability-computer-science",
         "sources": [
-          "https://vu.nl/en/about-vu/more-about/software-and-sustainability-computer-science"
+          "https://vu.nl/en/about-vu/more-about/software-and-sustainability-computer-science",
+          "https://s2group.cs.vu.nl/",
+          "https://research.vu.nl/en/persons/ivano-malavolta/",
+          "https://research.vu.nl/en/persons/ilias-gerostathopoulos/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-18",
         "editorialStatus": "published",
         "institution": "Vrije Universiteit Amsterdam",
         "country": "Netherlands",
         "contactUrl": "https://vu.nl/en/about-vu/more-about/software-and-sustainability-computer-science",
         "publicationIds": [],
-        "participation": "Directory listing only; no affiliation with this portal is implied."
+        "participation": "Directory listing only; no affiliation with this portal is implied.",
+        "institutionIds": [
+          "inst-64e9e901250a"
+        ]
       },
       {
         "id": "ucsd-erl",
@@ -7520,6 +7968,59 @@
           }
         ],
         "participation": "Directory listing only; no affiliation with this portal is implied."
+      },
+      {
+        "id": "onera-seas",
+        "slug": "onera-seas",
+        "title": "ONERA — Safe, Embedded and Autonomous Systems (SEAS)",
+        "institution": "ONERA",
+        "institutionIds": [
+          "onera-toulouse"
+        ],
+        "country": "France",
+        "summary": "SEAS is a research unit within ONERA’s Department of Information Processing and Systems in Toulouse. Its work combines formal specification, architecture modelling, verification and real-time analysis with decision-making and execution management for autonomous systems. Robotics software contributions include skill-based architectures, reusable deliberation frameworks and multi-robot mission planning. Led by Charles Lesire, the team connects these methods with experimental robotic and embedded platforms. The linked records distinguish the unit’s research software initiatives from individual tools and publications.",
+        "topics": [
+          "architecture",
+          "modelling",
+          "verification-testing",
+          "mission-engineering",
+          "multi-robot",
+          "autonomy",
+          "middleware",
+          "assurance"
+        ],
+        "url": "https://www.onera.fr/en/dtis/research-units",
+        "sources": [
+          "https://www.onera.fr/en/dtis/research-units",
+          "https://sites.google.com/view/charles-lesire",
+          "https://onera-robot-skills.gitlab.io/",
+          "https://oara-architecture.gitlab.io/"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "contactUrl": "https://sites.google.com/view/charles-lesire",
+        "publicationIds": [
+          "lesire-skills-2020",
+          "lesire-skill-reconfiguration-2021",
+          "lesire-dependable-architectures-2023",
+          "lesire-skill-composition-2025",
+          "lesire-goal-decomposition-2022",
+          "lesire-realtime-architectures-2019",
+          "lesire-multi-robot-repair-2020",
+          "lesire-predictive-verification-2023",
+          "lesire-skinet-2022"
+        ],
+        "resourceIds": [
+          "onera-robot-skills",
+          "oara",
+          "mauve",
+          "skinet"
+        ],
+        "projectIds": [
+          "onera-robot-skills-programme",
+          "onera-oara"
+        ],
+        "participation": "Directory listing only; no affiliation with this portal is implied."
       }
     ],
     "projects": [
@@ -7856,6 +8357,91 @@
         "coordinator": "",
         "participants": [],
         "provenance": "Identity and scope checked against the linked original project, institutional, funding-register or programme page. Descriptions distinguish research objectives from universally validated outcomes."
+      },
+      {
+        "id": "onera-robot-skills-programme",
+        "slug": "onera-robot-skills-programme",
+        "title": "ONERA Robot Skills research initiative",
+        "url": "https://onera-robot-skills.gitlab.io/",
+        "summary": "A research software initiative connecting skill descriptions with executable robot architectures and analysis models. Its outputs include the RobotLanguage specification and code-generation toolchain, together with work on dependable skill layers, Petri-net analysis and verified composition. The linked publications document successive contributions by ONERA and collaborators.",
+        "topics": [
+          "architecture",
+          "modelling",
+          "mission-engineering",
+          "verification-testing",
+          "assurance"
+        ],
+        "sources": [
+          "https://onera-robot-skills.gitlab.io/",
+          "https://onera-robot-skills.gitlab.io/introduction.html",
+          "https://onera-robot-skills.gitlab.io/refs.html"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "kind": "Research software initiative",
+        "region": "France · International research resources",
+        "status": "Research software initiative",
+        "participants": [
+          "ONERA"
+        ],
+        "resourceIds": [
+          "onera-robot-skills",
+          "skinet"
+        ],
+        "publicationIds": [
+          "lesire-skills-2020",
+          "lesire-skill-reconfiguration-2021",
+          "lesire-dependable-architectures-2023",
+          "lesire-skill-composition-2025",
+          "lesire-predictive-verification-2023",
+          "lesire-skinet-2022"
+        ],
+        "groupIds": [
+          "onera-seas"
+        ],
+        "researcherIds": [
+          "charles-lesire"
+        ],
+        "provenance": "Documented research software activity, not a claim of a separate funded grant. Project links and associated publications are listed by the original documentation; no start/end dates, funding award or principal-investigator role are inferred."
+      },
+      {
+        "id": "onera-oara",
+        "slug": "onera-oara",
+        "title": "OARA autonomy architecture initiative",
+        "url": "https://oara-architecture.gitlab.io/",
+        "summary": "OARA develops reusable support for organising decision-making architectures in autonomous robots. Its documented framework connects goal decomposition with ROS 2 modules, common messages and inspection interfaces. The project documentation identifies Robot Skills as a sister project, linking high-level deliberation with formally described robot capabilities.",
+        "topics": [
+          "architecture",
+          "mission-engineering",
+          "autonomy",
+          "middleware"
+        ],
+        "sources": [
+          "https://oara-architecture.gitlab.io/",
+          "https://onera-robot-skills.gitlab.io/"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "kind": "Research software initiative",
+        "region": "France · International research resources",
+        "status": "Research software initiative",
+        "participants": [
+          "ONERA"
+        ],
+        "resourceIds": [
+          "oara",
+          "onera-robot-skills"
+        ],
+        "publicationIds": [
+          "lesire-goal-decomposition-2022"
+        ],
+        "groupIds": [
+          "onera-seas"
+        ],
+        "researcherIds": [
+          "charles-lesire"
+        ],
+        "provenance": "Documented research software activity, not a claim of a separate funded grant. Project links and associated publications are listed by the original documentation; no start/end dates, funding award or principal-investigator role are inferred."
       }
     ],
     "events": [
@@ -9900,11 +10486,13 @@
         ],
         "groupIds": [
           "gssi-se",
-          "vu-s2"
+          "vu-s2",
+          "onera-seas"
         ],
         "publicationIds": [
           "p001",
-          "pp262"
+          "pp262",
+          "lesire-skill-reconfiguration-2021"
         ],
         "eventIds": [
           "rose-2018",
@@ -9966,7 +10554,8 @@
           "https://rose-workshops.github.io/workshops/",
           "https://rose-workshops.github.io/rose2027/",
           "https://rose-workshops.github.io/publications/",
-          "https://rose-workshops.github.io/people/"
+          "https://rose-workshops.github.io/people/",
+          "https://rose-workshops.github.io/files/rose2021/papers/rose2021_9.pdf"
         ],
         "note": "The steering page retains some historical affiliations; use institutional profiles for present affiliations. RoSE 2027 remains proposed, with confirmation and dates pending.",
         "verifiedAt": "2026-11-25",
@@ -12642,11 +13231,13 @@
         "region": "Europe",
         "groupLabel": "Software and Sustainability (S2)",
         "url": "https://research.vu.nl/en/persons/ivano-malavolta/",
-        "summary": "Empirical software engineering and architecture research examine how robotic systems are designed, evaluated and maintained.",
+        "summary": "Investigates software architecture, empirical methods and energy efficiency for robotic software. His work connects mission modelling, safety studies and runtime adaptation with evidence about engineering practice.",
         "topics": [
           "architecture",
           "foundations",
-          "verification-testing"
+          "verification-testing",
+          "mission-engineering",
+          "autonomy"
         ],
         "groupIds": [
           "vu-s2"
@@ -12669,7 +13260,9 @@
         ],
         "projectIds": [],
         "sources": [
-          "https://research.vu.nl/en/persons/ivano-malavolta/"
+          "https://research.vu.nl/en/persons/ivano-malavolta/",
+          "https://www.ivanomalavolta.com/research/",
+          "https://vu.nl/en/about-vu/more-about/software-and-sustainability-computer-science"
         ],
         "identifiers": [
           {
@@ -12677,8 +13270,20 @@
             "url": "https://orcid.org/0000-0001-5773-8346"
           }
         ],
-        "verifiedAt": "2026-11-25",
-        "editorialStatus": "published"
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "role": "Associate Professor",
+        "groupRole": "Co-lead",
+        "institutionIds": [
+          "inst-64e9e901250a"
+        ],
+        "researchConnections": [
+          {
+            "title": "Software architecture-based self-adaptation in robotics",
+            "url": "https://doi.org/10.1016/j.jss.2024.112258",
+            "note": "Journal of Systems and Software, 2025 · Coauthored systematic mapping study of architectural adaptation approaches and their evaluation in robotics."
+          }
+        ]
       },
       {
         "id": "thorsten-berger",
@@ -14417,6 +15022,136 @@
             "note": "NFM 2024 · author-hosted paper on specification decomposition for safe trajectory planning."
           }
         ]
+      },
+      {
+        "id": "ilias-gerostathopoulos",
+        "slug": "ilias-gerostathopoulos",
+        "title": "Ilias Gerostathopoulos",
+        "role": "Assistant Professor",
+        "institution": "Vrije Universiteit Amsterdam",
+        "institutionIds": [
+          "inst-64e9e901250a"
+        ],
+        "country": "Netherlands",
+        "region": "Europe",
+        "groupLabel": "Software and Sustainability (S2)",
+        "url": "https://research.vu.nl/en/persons/ilias-gerostathopoulos/",
+        "summary": "Studies software architecture and self-adaptive cyber-physical systems. His robotics research examines runtime architectural change and reusable adaptation mechanisms that connect behaviour trees with explicit quality requirements.",
+        "topics": [
+          "architecture",
+          "autonomy",
+          "middleware"
+        ],
+        "groupIds": [
+          "vu-s2"
+        ],
+        "publicationIds": [],
+        "resourceIds": [],
+        "projectIds": [],
+        "sources": [
+          "https://research.vu.nl/en/persons/ilias-gerostathopoulos/",
+          "https://iliasger.github.io/",
+          "https://research.vu.nl/en/publications/software-architecture-based-self-adaptation-in-robotics/",
+          "https://research.tudelft.nl/en/publications/rebet-architecture-based-self-adaptation-of-robotic-systems-throu/"
+        ],
+        "identifiers": [
+          {
+            "label": "ORCID",
+            "url": "https://orcid.org/0000-0001-9333-7101"
+          }
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "representativeWorks": [
+          {
+            "title": "Software architecture-based self-adaptation in robotics",
+            "url": "https://doi.org/10.1016/j.jss.2024.112258",
+            "note": "Journal of Systems and Software, 219, article 112258, 2025 · Elvin Alberts, Ilias Gerostathopoulos, Ivano Malavolta, Carlos Hernández Corbato and Patricia Lago. Systematic mapping of adaptation approaches and evaluation strategies in robotic systems."
+          },
+          {
+            "title": "ReBeT: Architecture-based Self-adaptation of Robotic Systems through Behavior Trees",
+            "url": "https://doi.org/10.1109/ACSOS61780.2024.00018",
+            "note": "ACSOS 2024, pp. 1–10 · Elvin Alberts, Ilias Gerostathopoulos, Vincenzo Stoico and Patricia Lago. Reusable behaviour-tree extensions for quality-driven task adaptation and architectural reconfiguration in ROS 2."
+          }
+        ],
+        "researchConnections": [
+          {
+            "title": "ReBeT: original software repository",
+            "url": "https://github.com/EGAlberts/ReBeT",
+            "note": "ROS 2 library accompanying ReBeT, providing quality-requirement decorators and hooks for architectural adaptation."
+          }
+        ]
+      },
+      {
+        "id": "charles-lesire",
+        "slug": "charles-lesire",
+        "title": "Charles Lesire",
+        "role": "Research Director",
+        "institution": "ONERA",
+        "institutionIds": [
+          "onera-toulouse"
+        ],
+        "country": "France",
+        "region": "Europe",
+        "groupLabel": "ONERA — Safe, Embedded and Autonomous Systems (SEAS)",
+        "groupRole": "Head of unit",
+        "url": "https://sites.google.com/view/charles-lesire",
+        "summary": "Develops algorithms, formal models and software architectures for autonomous robots. His work connects reusable skills, goal-based deliberation, runtime verification and real-time execution with resilient multi-robot mission planning.",
+        "topics": [
+          "architecture",
+          "modelling",
+          "mission-engineering",
+          "verification-testing",
+          "multi-robot",
+          "autonomy",
+          "middleware",
+          "assurance"
+        ],
+        "groupIds": [
+          "onera-seas"
+        ],
+        "publicationIds": [
+          "lesire-skills-2020",
+          "lesire-skill-reconfiguration-2021",
+          "lesire-dependable-architectures-2023",
+          "lesire-skill-composition-2025",
+          "lesire-goal-decomposition-2022",
+          "lesire-realtime-architectures-2019",
+          "lesire-multi-robot-repair-2020",
+          "lesire-predictive-verification-2023",
+          "lesire-skinet-2022"
+        ],
+        "resourceIds": [
+          "onera-robot-skills",
+          "oara",
+          "mauve",
+          "skinet"
+        ],
+        "projectIds": [
+          "onera-robot-skills-programme",
+          "onera-oara"
+        ],
+        "sources": [
+          "https://sites.google.com/view/charles-lesire",
+          "https://sites.google.com/view/charles-lesire/research",
+          "https://www.onera.fr/en/dtis/research-units"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "identifiers": [
+          {
+            "label": "ORCID",
+            "url": "https://orcid.org/0000-0001-8651-5344"
+          },
+          {
+            "label": "HAL bibliography",
+            "url": "https://cv.hal.science/charles-lesire"
+          }
+        ],
+        "authorAliases": [
+          "Charles Lesire-Cabaniols"
+        ],
+        "department": "Department of Information Processing and Systems (DTIS)"
       }
     ],
     "milestones": [
@@ -17260,6 +17995,28 @@
         ],
         "verificationStatus": "verified",
         "verifiedAt": "2026-12-13",
+        "identifiers": {}
+      },
+      {
+        "id": "onera-toulouse",
+        "title": "ONERA",
+        "country": "France",
+        "city": "Toulouse",
+        "coordinates": {
+          "latitude": 43.57,
+          "longitude": 1.47,
+          "precision": "city",
+          "status": "approximate",
+          "source": "https://onera.fr/sites/default/files/ONERA-TOULOUSE%20DEF-VA-web%20juin2024.pdf",
+          "basis": "City-level orientation for the documented Toulouse research unit; not ONERA headquarters or an individual workplace."
+        },
+        "url": "https://www.onera.fr/",
+        "sources": [
+          "https://www.onera.fr/en/dtis/research-units",
+          "https://onera.fr/sites/default/files/ONERA-TOULOUSE%20DEF-VA-web%20juin2024.pdf"
+        ],
+        "verificationStatus": "verified",
+        "verifiedAt": "2026-12-18",
         "identifiers": {}
       }
     ],
@@ -25999,6 +26756,192 @@
             ]
           }
         ]
+      },
+      {
+        "id": "aff-lesire-skill-reconfiguration-2021",
+        "publicationId": "lesire-skill-reconfiguration-2021",
+        "status": "verified",
+        "basis": "publication-time",
+        "source": "https://rose-workshops.github.io/files/rose2021/papers/rose2021_9.pdf",
+        "verifiedAt": "2026-12-18",
+        "provenance": "The RoSE paper identifies all five authors as ONERA/DTIS, University of Toulouse. The ICRA and OARA publisher deposits explicitly record ONERA/DTIS, University of Toulouse for each author. These are publication-time affiliations, separate from the community directory.",
+        "authors": [
+          {
+            "authorIndex": 0,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 1,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 2,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 3,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 4,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          }
+        ],
+        "metadataMatched": true
+      },
+      {
+        "id": "aff-lesire-goal-decomposition-2022",
+        "publicationId": "lesire-goal-decomposition-2022",
+        "status": "verified",
+        "basis": "publication-time",
+        "source": "https://api.crossref.org/works/10.1109/iros47612.2022.9981488",
+        "verifiedAt": "2026-12-18",
+        "provenance": "The RoSE paper identifies all five authors as ONERA/DTIS, University of Toulouse. The ICRA and OARA publisher deposits explicitly record ONERA/DTIS, University of Toulouse for each author. These are publication-time affiliations, separate from the community directory.",
+        "authors": [
+          {
+            "authorIndex": 0,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 1,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 2,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 3,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          }
+        ],
+        "metadataMatched": true
+      },
+      {
+        "id": "aff-lesire-predictive-verification-2023",
+        "publicationId": "lesire-predictive-verification-2023",
+        "status": "verified",
+        "basis": "publication-time",
+        "source": "https://api.crossref.org/works/10.1109/icra48891.2023.10160434",
+        "verifiedAt": "2026-12-18",
+        "provenance": "The RoSE paper identifies all five authors as ONERA/DTIS, University of Toulouse. The ICRA and OARA publisher deposits explicitly record ONERA/DTIS, University of Toulouse for each author. These are publication-time affiliations, separate from the community directory.",
+        "authors": [
+          {
+            "authorIndex": 0,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 1,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 2,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 3,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          },
+          {
+            "authorIndex": 4,
+            "institutionIds": [
+              "onera-toulouse"
+            ]
+          }
+        ],
+        "metadataMatched": true
+      },
+      {
+        "id": "aff-lesire-skills-2020",
+        "publicationId": "lesire-skills-2020",
+        "status": "unknown",
+        "basis": "publication-time",
+        "source": "https://api.crossref.org/works/10.1109/iros45743.2020.9340698",
+        "verifiedAt": "2026-12-18",
+        "metadataMatched": true,
+        "authors": [],
+        "provenance": "Bibliographic identity and ordered authors verified against the publisher deposit. Publication-time author affiliations have not been independently established; no current affiliation is substituted."
+      },
+      {
+        "id": "aff-lesire-dependable-architectures-2023",
+        "publicationId": "lesire-dependable-architectures-2023",
+        "status": "unknown",
+        "basis": "publication-time",
+        "source": "https://api.crossref.org/works/10.1016/j.robot.2022.104318",
+        "verifiedAt": "2026-12-18",
+        "metadataMatched": true,
+        "authors": [],
+        "provenance": "Bibliographic identity and ordered authors verified against the publisher deposit. Publication-time author affiliations have not been independently established; no current affiliation is substituted."
+      },
+      {
+        "id": "aff-lesire-skill-composition-2025",
+        "publicationId": "lesire-skill-composition-2025",
+        "status": "unknown",
+        "basis": "publication-time",
+        "source": "https://api.crossref.org/works/10.1016/j.robot.2025.105041",
+        "verifiedAt": "2026-12-18",
+        "metadataMatched": true,
+        "authors": [],
+        "provenance": "Bibliographic identity and ordered authors verified against the publisher deposit. Publication-time author affiliations have not been independently established; no current affiliation is substituted."
+      },
+      {
+        "id": "aff-lesire-realtime-architectures-2019",
+        "publicationId": "lesire-realtime-architectures-2019",
+        "status": "unknown",
+        "basis": "publication-time",
+        "source": "https://api.crossref.org/works/10.1007/s10846-018-0967-5",
+        "verifiedAt": "2026-12-18",
+        "metadataMatched": true,
+        "authors": [],
+        "provenance": "Bibliographic identity and ordered authors verified against the publisher deposit. Publication-time author affiliations have not been independently established; no current affiliation is substituted."
+      },
+      {
+        "id": "aff-lesire-multi-robot-repair-2020",
+        "publicationId": "lesire-multi-robot-repair-2020",
+        "status": "unknown",
+        "basis": "publication-time",
+        "source": "https://api.crossref.org/works/10.1007/s10514-019-09869-w",
+        "verifiedAt": "2026-12-18",
+        "metadataMatched": true,
+        "authors": [],
+        "provenance": "Bibliographic identity and ordered authors verified against the publisher deposit. Publication-time author affiliations have not been independently established; no current affiliation is substituted."
+      },
+      {
+        "id": "aff-lesire-skinet-2022",
+        "publicationId": "lesire-skinet-2022",
+        "status": "unknown",
+        "basis": "publication-time",
+        "source": "https://api.crossref.org/works/10.4204/eptcs.371.9",
+        "verifiedAt": "2026-12-18",
+        "metadataMatched": true,
+        "authors": [],
+        "provenance": "Bibliographic identity and ordered authors verified against the publisher deposit. Publication-time author affiliations have not been independently established; no current affiliation is substituted."
       }
     ],
     "frontiers": [

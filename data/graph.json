@@ -950,6 +950,60 @@
       "title": "DROID: A Large-Scale In-The-Wild Robot Manipulation Dataset"
     },
     {
+      "id": "publications:lesire-skills-2020",
+      "entityId": "lesire-skills-2020",
+      "type": "publications",
+      "title": "Formalization of Robot Skills with Descriptive and Operational Models"
+    },
+    {
+      "id": "publications:lesire-skill-reconfiguration-2021",
+      "entityId": "lesire-skill-reconfiguration-2021",
+      "type": "publications",
+      "title": "Skill-Based Architecture Development for Online Mission Reconfiguration and Failure Management"
+    },
+    {
+      "id": "publications:lesire-dependable-architectures-2023",
+      "entityId": "lesire-dependable-architectures-2023",
+      "type": "publications",
+      "title": "Skill-based design of dependable robotic architectures"
+    },
+    {
+      "id": "publications:lesire-skill-composition-2025",
+      "entityId": "lesire-skill-composition-2025",
+      "type": "publications",
+      "title": "A formal framework for the specification and verification of robotic skills composition for autonomous behaviors"
+    },
+    {
+      "id": "publications:lesire-goal-decomposition-2022",
+      "entityId": "lesire-goal-decomposition-2022",
+      "type": "publications",
+      "title": "A Hierarchical Deliberative Architecture Framework based on Goal Decomposition"
+    },
+    {
+      "id": "publications:lesire-realtime-architectures-2019",
+      "entityId": "lesire-realtime-architectures-2019",
+      "type": "publications",
+      "title": "A Design and Analysis Methodology for Component-Based Real-Time Architectures of Autonomous Systems"
+    },
+    {
+      "id": "publications:lesire-multi-robot-repair-2020",
+      "entityId": "lesire-multi-robot-repair-2020",
+      "type": "publications",
+      "title": "Hybrid planning and distributed iterative repair for multi-robot missions with communication losses"
+    },
+    {
+      "id": "publications:lesire-predictive-verification-2023",
+      "entityId": "lesire-predictive-verification-2023",
+      "type": "publications",
+      "title": "Predictive Runtime Verification of Skill-based Robotic Systems using Petri Nets"
+    },
+    {
+      "id": "publications:lesire-skinet-2022",
+      "entityId": "lesire-skinet-2022",
+      "type": "publications",
+      "title": "SkiNet, A Petri Net Generation Tool for the Verification of Skillset-based Autonomous Systems"
+    },
+    {
       "id": "resources:mission-patterns",
       "entityId": "mission-patterns",
       "type": "resources",
@@ -1178,6 +1232,24 @@
       "title": "RobMoSys — composition structures and technical documentation"
     },
     {
+      "id": "resources:oara",
+      "entityId": "oara",
+      "type": "resources",
+      "title": "OARA — ONERA’s Architecture for Robot Autonomy"
+    },
+    {
+      "id": "resources:mauve",
+      "entityId": "mauve",
+      "type": "resources",
+      "title": "MAUVE Toolchain"
+    },
+    {
+      "id": "resources:skinet",
+      "entityId": "skinet",
+      "type": "resources",
+      "title": "SkiNet"
+    },
+    {
       "id": "groups:robostar-york",
       "entityId": "robostar-york",
       "type": "groups",
@@ -1358,6 +1430,12 @@
       "title": "Software Design and Analysis (SoDA) Lab"
     },
     {
+      "id": "groups:onera-seas",
+      "entityId": "onera-seas",
+      "type": "groups",
+      "title": "ONERA — Safe, Embedded and Autonomous Systems (SEAS)"
+    },
+    {
       "id": "projects:co4robots",
       "entityId": "co4robots",
       "type": "projects",
@@ -1428,6 +1506,18 @@
       "entityId": "rosin",
       "type": "projects",
       "title": "ROSIN"
+    },
+    {
+      "id": "projects:onera-robot-skills-programme",
+      "entityId": "onera-robot-skills-programme",
+      "type": "projects",
+      "title": "ONERA Robot Skills research initiative"
+    },
+    {
+      "id": "projects:onera-oara",
+      "entityId": "onera-oara",
+      "type": "projects",
+      "title": "OARA autonomy architecture initiative"
     },
     {
       "id": "events:rose-2018",
@@ -2294,6 +2384,18 @@
       "title": "Eunsuk Kang"
     },
     {
+      "id": "researchers:ilias-gerostathopoulos",
+      "entityId": "ilias-gerostathopoulos",
+      "type": "researchers",
+      "title": "Ilias Gerostathopoulos"
+    },
+    {
+      "id": "researchers:charles-lesire",
+      "entityId": "charles-lesire",
+      "type": "researchers",
+      "title": "Charles Lesire"
+    },
+    {
       "id": "milestones:player",
       "entityId": "player",
       "type": "milestones",
@@ -3114,6 +3216,12 @@
       "entityId": "uc-berkeley",
       "type": "institutions",
       "title": "University of California, Berkeley"
+    },
+    {
+      "id": "institutions:onera-toulouse",
+      "entityId": "onera-toulouse",
+      "type": "institutions",
+      "title": "ONERA"
     },
     {
       "id": "contributors:patrizio-pelliccione",
@@ -4877,6 +4985,231 @@
       "type": "researcher"
     },
     {
+      "source": "publications:lesire-skills-2020",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skills-2020",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skills-2020",
+      "target": "topics:variability",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skills-2020",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-skills-2020",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
+      "source": "publications:lesire-skill-reconfiguration-2021",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skill-reconfiguration-2021",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skill-reconfiguration-2021",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skill-reconfiguration-2021",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-skill-reconfiguration-2021",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
+      "source": "publications:lesire-dependable-architectures-2023",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-dependable-architectures-2023",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-dependable-architectures-2023",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-dependable-architectures-2023",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-dependable-architectures-2023",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
+      "source": "publications:lesire-skill-composition-2025",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skill-composition-2025",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skill-composition-2025",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skill-composition-2025",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-skill-composition-2025",
+      "target": "resources:skinet",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-skill-composition-2025",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
+      "source": "publications:lesire-goal-decomposition-2022",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-goal-decomposition-2022",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-goal-decomposition-2022",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-goal-decomposition-2022",
+      "target": "resources:oara",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-goal-decomposition-2022",
+      "target": "projects:onera-oara",
+      "type": "project"
+    },
+    {
+      "source": "publications:lesire-realtime-architectures-2019",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-realtime-architectures-2019",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-realtime-architectures-2019",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-realtime-architectures-2019",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-realtime-architectures-2019",
+      "target": "resources:mauve",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-multi-robot-repair-2020",
+      "target": "topics:multi-robot",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-multi-robot-repair-2020",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-multi-robot-repair-2020",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-predictive-verification-2023",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-predictive-verification-2023",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-predictive-verification-2023",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-predictive-verification-2023",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-predictive-verification-2023",
+      "target": "resources:skinet",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-predictive-verification-2023",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
+      "source": "publications:lesire-skinet-2022",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skinet-2022",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "publications:lesire-skinet-2022",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-skinet-2022",
+      "target": "resources:skinet",
+      "type": "resource"
+    },
+    {
+      "source": "publications:lesire-skinet-2022",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
       "source": "resources:mission-patterns",
       "target": "topics:mission-engineering",
       "type": "classified-in"
@@ -5307,6 +5640,41 @@
       "type": "classified-in"
     },
     {
+      "source": "resources:onera-robot-skills",
+      "target": "publications:lesire-skills-2020",
+      "type": "publication"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "publications:lesire-skill-reconfiguration-2021",
+      "type": "publication"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "publications:lesire-dependable-architectures-2023",
+      "type": "publication"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "publications:lesire-skill-composition-2025",
+      "type": "publication"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "publications:lesire-predictive-verification-2023",
+      "type": "publication"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "publications:lesire-skinet-2022",
+      "type": "publication"
+    },
+    {
+      "source": "resources:onera-robot-skills",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
       "source": "resources:robomax-exemplars",
       "target": "topics:mission-engineering",
       "type": "classified-in"
@@ -5552,6 +5920,91 @@
       "type": "education"
     },
     {
+      "source": "resources:oara",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:oara",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:oara",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:oara",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:oara",
+      "target": "publications:lesire-goal-decomposition-2022",
+      "type": "publication"
+    },
+    {
+      "source": "resources:oara",
+      "target": "projects:onera-oara",
+      "type": "project"
+    },
+    {
+      "source": "resources:mauve",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mauve",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mauve",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mauve",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:mauve",
+      "target": "publications:lesire-realtime-architectures-2019",
+      "type": "publication"
+    },
+    {
+      "source": "resources:skinet",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:skinet",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:skinet",
+      "target": "publications:lesire-skinet-2022",
+      "type": "publication"
+    },
+    {
+      "source": "resources:skinet",
+      "target": "publications:lesire-predictive-verification-2023",
+      "type": "publication"
+    },
+    {
+      "source": "resources:skinet",
+      "target": "publications:lesire-skill-composition-2025",
+      "type": "publication"
+    },
+    {
+      "source": "resources:skinet",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
       "source": "groups:robostar-york",
       "target": "topics:modelling",
       "type": "classified-in"
@@ -5660,6 +6113,16 @@
       "source": "groups:vu-s2",
       "target": "topics:middleware",
       "type": "classified-in"
+    },
+    {
+      "source": "groups:vu-s2",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:vu-s2",
+      "target": "institutions:inst-64e9e901250a",
+      "type": "current-affiliation"
     },
     {
       "source": "groups:ucsd-erl",
@@ -6362,6 +6825,126 @@
       "type": "current-affiliation"
     },
     {
+      "source": "groups:onera-seas",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "topics:multi-robot",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "publications:lesire-skills-2020",
+      "type": "publication"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "publications:lesire-skill-reconfiguration-2021",
+      "type": "publication"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "publications:lesire-dependable-architectures-2023",
+      "type": "publication"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "publications:lesire-skill-composition-2025",
+      "type": "publication"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "publications:lesire-goal-decomposition-2022",
+      "type": "publication"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "publications:lesire-realtime-architectures-2019",
+      "type": "publication"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "publications:lesire-multi-robot-repair-2020",
+      "type": "publication"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "publications:lesire-predictive-verification-2023",
+      "type": "publication"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "publications:lesire-skinet-2022",
+      "type": "publication"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "resources:oara",
+      "type": "resource"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "resources:mauve",
+      "type": "resource"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "resources:skinet",
+      "type": "resource"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "projects:onera-oara",
+      "type": "project"
+    },
+    {
+      "source": "groups:onera-seas",
+      "target": "institutions:onera-toulouse",
+      "type": "current-affiliation"
+    },
+    {
       "source": "projects:co4robots",
       "target": "topics:multi-robot",
       "type": "classified-in"
@@ -6605,6 +7188,126 @@
       "source": "projects:rosin",
       "target": "topics:foundations",
       "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "publications:lesire-skills-2020",
+      "type": "publication"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "publications:lesire-skill-reconfiguration-2021",
+      "type": "publication"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "publications:lesire-dependable-architectures-2023",
+      "type": "publication"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "publications:lesire-skill-composition-2025",
+      "type": "publication"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "publications:lesire-predictive-verification-2023",
+      "type": "publication"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "publications:lesire-skinet-2022",
+      "type": "publication"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "resources:skinet",
+      "type": "resource"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "groups:onera-seas",
+      "type": "group"
+    },
+    {
+      "source": "projects:onera-robot-skills-programme",
+      "target": "researchers:charles-lesire",
+      "type": "researcher"
+    },
+    {
+      "source": "projects:onera-oara",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-oara",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-oara",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-oara",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:onera-oara",
+      "target": "publications:lesire-goal-decomposition-2022",
+      "type": "publication"
+    },
+    {
+      "source": "projects:onera-oara",
+      "target": "resources:oara",
+      "type": "resource"
+    },
+    {
+      "source": "projects:onera-oara",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "projects:onera-oara",
+      "target": "groups:onera-seas",
+      "type": "group"
+    },
+    {
+      "source": "projects:onera-oara",
+      "target": "researchers:charles-lesire",
+      "type": "researcher"
     },
     {
       "source": "events:rose-2018",
@@ -7853,12 +8556,22 @@
     },
     {
       "source": "communities:rose",
+      "target": "publications:lesire-skill-reconfiguration-2021",
+      "type": "publication"
+    },
+    {
+      "source": "communities:rose",
       "target": "groups:gssi-se",
       "type": "group"
     },
     {
       "source": "communities:rose",
       "target": "groups:vu-s2",
+      "type": "group"
+    },
+    {
+      "source": "communities:rose",
+      "target": "groups:onera-seas",
       "type": "group"
     },
     {
@@ -10818,6 +11531,16 @@
     },
     {
       "source": "researchers:ivano-malavolta",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:ivano-malavolta",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:ivano-malavolta",
       "target": "publications:pp65",
       "type": "publication"
     },
@@ -10880,6 +11603,11 @@
       "source": "researchers:ivano-malavolta",
       "target": "groups:vu-s2",
       "type": "group"
+    },
+    {
+      "source": "researchers:ivano-malavolta",
+      "target": "institutions:inst-64e9e901250a",
+      "type": "current-affiliation"
     },
     {
       "source": "researchers:thorsten-berger",
@@ -12669,6 +13397,156 @@
     {
       "source": "researchers:eunsuk-kang",
       "target": "institutions:inst-4d06b4079093",
+      "type": "current-affiliation"
+    },
+    {
+      "source": "researchers:ilias-gerostathopoulos",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:ilias-gerostathopoulos",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:ilias-gerostathopoulos",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:ilias-gerostathopoulos",
+      "target": "groups:vu-s2",
+      "type": "group"
+    },
+    {
+      "source": "researchers:ilias-gerostathopoulos",
+      "target": "institutions:inst-64e9e901250a",
+      "type": "current-affiliation"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "topics:mission-engineering",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "topics:multi-robot",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-skills-2020",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-skill-reconfiguration-2021",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-dependable-architectures-2023",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-skill-composition-2025",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-goal-decomposition-2022",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-realtime-architectures-2019",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-multi-robot-repair-2020",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-predictive-verification-2023",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-skinet-2022",
+      "type": "publication"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "resources:onera-robot-skills",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "resources:oara",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "resources:mauve",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "resources:skinet",
+      "type": "resource"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "groups:onera-seas",
+      "type": "group"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "projects:onera-robot-skills-programme",
+      "type": "project"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "projects:onera-oara",
+      "type": "project"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "institutions:onera-toulouse",
       "type": "current-affiliation"
     },
     {
@@ -15066,6 +15944,78 @@
       "target": "publications:droid-dataset-paper",
       "type": "authored",
       "authorIndex": 82,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-skills-2020",
+      "type": "authored",
+      "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-skill-reconfiguration-2021",
+      "type": "authored",
+      "authorIndex": 3,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-dependable-architectures-2023",
+      "type": "authored",
+      "authorIndex": 4,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-skill-composition-2025",
+      "type": "authored",
+      "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-goal-decomposition-2022",
+      "type": "authored",
+      "authorIndex": 0,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-realtime-architectures-2019",
+      "type": "authored",
+      "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-multi-robot-repair-2020",
+      "type": "authored",
+      "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-predictive-verification-2023",
+      "type": "authored",
+      "authorIndex": 1,
+      "basis": "exact-normalized-name",
+      "status": "inferred"
+    },
+    {
+      "source": "researchers:charles-lesire",
+      "target": "publications:lesire-skinet-2022",
+      "type": "authored",
+      "authorIndex": 1,
       "basis": "exact-normalized-name",
       "status": "inferred"
     },
@@ -19138,6 +20088,36 @@
       "sourceUrls": [
         "https://arxiv.org/html/1903.09589v1"
       ]
+    },
+    {
+      "source": "publications:lesire-skill-reconfiguration-2021",
+      "target": "institutions:onera-toulouse",
+      "type": "publication-time-affiliation",
+      "status": "verified",
+      "sourceUrl": "https://rose-workshops.github.io/files/rose2021/papers/rose2021_9.pdf",
+      "sourceUrls": [
+        "https://rose-workshops.github.io/files/rose2021/papers/rose2021_9.pdf"
+      ]
+    },
+    {
+      "source": "publications:lesire-goal-decomposition-2022",
+      "target": "institutions:onera-toulouse",
+      "type": "publication-time-affiliation",
+      "status": "verified",
+      "sourceUrl": "https://api.crossref.org/works/10.1109/iros47612.2022.9981488",
+      "sourceUrls": [
+        "https://api.crossref.org/works/10.1109/iros47612.2022.9981488"
+      ]
+    },
+    {
+      "source": "publications:lesire-predictive-verification-2023",
+      "target": "institutions:onera-toulouse",
+      "type": "publication-time-affiliation",
+      "status": "verified",
+      "sourceUrl": "https://api.crossref.org/works/10.1109/icra48891.2023.10160434",
+      "sourceUrls": [
+        "https://api.crossref.org/works/10.1109/icra48891.2023.10160434"
+      ]
     }
   ],
   "reverse": {
@@ -19912,6 +20892,26 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:lesire-skill-reconfiguration-2021",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-skill-composition-2025",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-goal-decomposition-2022",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-multi-robot-repair-2020",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:mission-patterns",
         "target": "topics:mission-engineering",
         "type": "classified-in"
@@ -19992,6 +20992,11 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:oara",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:cornell-verifiable",
         "target": "topics:mission-engineering",
         "type": "classified-in"
@@ -20012,6 +21017,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:onera-seas",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:co4robots",
         "target": "topics:mission-engineering",
         "type": "classified-in"
@@ -20028,6 +21038,16 @@
       },
       {
         "source": "projects:robmosys",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "projects:onera-oara",
         "target": "topics:mission-engineering",
         "type": "classified-in"
       },
@@ -20172,6 +21192,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:ivano-malavolta",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
         "source": "researchers:thorsten-berger",
         "target": "topics:mission-engineering",
         "type": "classified-in"
@@ -20213,6 +21238,11 @@
       },
       {
         "source": "researchers:barbara-re",
+        "target": "topics:mission-engineering",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:charles-lesire",
         "target": "topics:mission-engineering",
         "type": "classified-in"
       },
@@ -20354,6 +21384,31 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:lesire-skills-2020",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-skill-reconfiguration-2021",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-dependable-architectures-2023",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-goal-decomposition-2022",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-realtime-architectures-2019",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:roboarch",
         "target": "topics:architecture",
         "type": "classified-in"
@@ -20400,6 +21455,16 @@
       },
       {
         "source": "resources:robmosys-knowledge",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:oara",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mauve",
         "target": "topics:architecture",
         "type": "classified-in"
       },
@@ -20454,6 +21519,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:onera-seas",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:convince",
         "target": "topics:architecture",
         "type": "classified-in"
@@ -20465,6 +21535,16 @@
       },
       {
         "source": "projects:robmosys",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "projects:onera-oara",
         "target": "topics:architecture",
         "type": "classified-in"
       },
@@ -20759,6 +21839,16 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:ilias-gerostathopoulos",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:player",
         "target": "topics:architecture",
         "type": "classified-in"
@@ -20951,6 +22041,36 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:lesire-skills-2020",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-dependable-architectures-2023",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-skill-composition-2025",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-realtime-architectures-2019",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-predictive-verification-2023",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-skinet-2022",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:mission-patterns",
         "target": "topics:modelling",
         "type": "classified-in"
@@ -21046,6 +22166,16 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:mauve",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:skinet",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:robostar-york",
         "target": "topics:modelling",
         "type": "classified-in"
@@ -21091,6 +22221,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:onera-seas",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:coresense",
         "target": "topics:modelling",
         "type": "classified-in"
@@ -21102,6 +22237,11 @@
       },
       {
         "source": "projects:robostar-programme",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
         "target": "topics:modelling",
         "type": "classified-in"
       },
@@ -21267,6 +22407,11 @@
       },
       {
         "source": "researchers:eunsuk-kang",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:charles-lesire",
         "target": "topics:modelling",
         "type": "classified-in"
       },
@@ -21445,6 +22590,11 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:lesire-skills-2020",
+        "target": "topics:variability",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:openvla",
         "target": "topics:variability",
         "type": "classified-in"
@@ -21562,6 +22712,11 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:lesire-realtime-architectures-2019",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:ros-rvft",
         "target": "topics:middleware",
         "type": "classified-in"
@@ -21607,6 +22762,16 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:oara",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mauve",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:vu-s2",
         "target": "topics:middleware",
         "type": "classified-in"
@@ -21642,6 +22807,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:onera-seas",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:eurobin",
         "target": "topics:middleware",
         "type": "classified-in"
@@ -21653,6 +22823,11 @@
       },
       {
         "source": "projects:rosin",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "projects:onera-oara",
         "target": "topics:middleware",
         "type": "classified-in"
       },
@@ -21763,6 +22938,16 @@
       },
       {
         "source": "researchers:christopher-timperley",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:ilias-gerostathopoulos",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:charles-lesire",
         "target": "topics:middleware",
         "type": "classified-in"
       },
@@ -22109,6 +23294,21 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:lesire-skill-reconfiguration-2021",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-goal-decomposition-2022",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-multi-robot-repair-2020",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:behaviortree-cpp",
         "target": "topics:autonomy",
         "type": "classified-in"
@@ -22124,12 +23324,22 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:oara",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:able",
         "target": "topics:autonomy",
         "type": "classified-in"
       },
       {
         "source": "groups:mit-interactive",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "groups:vu-s2",
         "target": "topics:autonomy",
         "type": "classified-in"
       },
@@ -22199,6 +23409,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:onera-seas",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:halo",
         "target": "topics:autonomy",
         "type": "classified-in"
@@ -22210,6 +23425,11 @@
       },
       {
         "source": "projects:robosapiens",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "projects:onera-oara",
         "target": "topics:autonomy",
         "type": "classified-in"
       },
@@ -22295,6 +23515,11 @@
       },
       {
         "source": "landmarks:learning-demonstration",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:ivano-malavolta",
         "target": "topics:autonomy",
         "type": "classified-in"
       },
@@ -22409,6 +23634,16 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:ilias-gerostathopoulos",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:adaptive-agenda-history",
         "target": "topics:autonomy",
         "type": "classified-in"
@@ -22491,6 +23726,11 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:lesire-multi-robot-repair-2020",
+        "target": "topics:multi-robot",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:promise",
         "target": "topics:multi-robot",
         "type": "classified-in"
@@ -22527,6 +23767,11 @@
       },
       {
         "source": "groups:penn-scalar",
+        "target": "topics:multi-robot",
+        "type": "classified-in"
+      },
+      {
+        "source": "groups:onera-seas",
         "target": "topics:multi-robot",
         "type": "classified-in"
       },
@@ -22612,6 +23857,11 @@
       },
       {
         "source": "researchers:barbara-re",
+        "target": "topics:multi-robot",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:charles-lesire",
         "target": "topics:multi-robot",
         "type": "classified-in"
       }
@@ -22813,6 +24063,26 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:lesire-skill-composition-2025",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-realtime-architectures-2019",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-predictive-verification-2023",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-skinet-2022",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:robostar",
         "target": "topics:verification-testing",
         "type": "classified-in"
@@ -22849,6 +24119,16 @@
       },
       {
         "source": "resources:onera-robot-skills",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:mauve",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:skinet",
         "target": "topics:verification-testing",
         "type": "classified-in"
       },
@@ -22918,6 +24198,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:onera-seas",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:assured-autonomy",
         "target": "topics:verification-testing",
         "type": "classified-in"
@@ -22939,6 +24224,11 @@
       },
       {
         "source": "projects:rosin",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
         "target": "topics:verification-testing",
         "type": "classified-in"
       },
@@ -23238,6 +24528,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:charles-lesire",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:formal-planning",
         "target": "topics:verification-testing",
         "type": "classified-in"
@@ -23465,6 +24760,16 @@
         "type": "classified-in"
       },
       {
+        "source": "publications:lesire-dependable-architectures-2023",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
+        "source": "publications:lesire-predictive-verification-2023",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
         "source": "resources:quartet",
         "target": "topics:assurance",
         "type": "classified-in"
@@ -23550,6 +24855,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:onera-seas",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:halo",
         "target": "topics:assurance",
         "type": "classified-in"
@@ -23571,6 +24881,11 @@
       },
       {
         "source": "projects:robostar-programme",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
         "target": "topics:assurance",
         "type": "classified-in"
       },
@@ -23761,6 +25076,11 @@
       },
       {
         "source": "researchers:eunsuk-kang",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:charles-lesire",
         "target": "topics:assurance",
         "type": "classified-in"
       },
@@ -29076,6 +30396,281 @@
         "status": "inferred"
       }
     ],
+    "publications:lesire-skills-2020": [
+      {
+        "source": "resources:onera-robot-skills",
+        "target": "publications:lesire-skills-2020",
+        "type": "publication"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "publications:lesire-skills-2020",
+        "type": "publication"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "publications:lesire-skills-2020",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-skills-2020",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-skills-2020",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:lesire-skill-reconfiguration-2021": [
+      {
+        "source": "resources:onera-robot-skills",
+        "target": "publications:lesire-skill-reconfiguration-2021",
+        "type": "publication"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "publications:lesire-skill-reconfiguration-2021",
+        "type": "publication"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "publications:lesire-skill-reconfiguration-2021",
+        "type": "publication"
+      },
+      {
+        "source": "communities:rose",
+        "target": "publications:lesire-skill-reconfiguration-2021",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-skill-reconfiguration-2021",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-skill-reconfiguration-2021",
+        "type": "authored",
+        "authorIndex": 3,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:lesire-dependable-architectures-2023": [
+      {
+        "source": "resources:onera-robot-skills",
+        "target": "publications:lesire-dependable-architectures-2023",
+        "type": "publication"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "publications:lesire-dependable-architectures-2023",
+        "type": "publication"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "publications:lesire-dependable-architectures-2023",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-dependable-architectures-2023",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-dependable-architectures-2023",
+        "type": "authored",
+        "authorIndex": 4,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:lesire-skill-composition-2025": [
+      {
+        "source": "resources:onera-robot-skills",
+        "target": "publications:lesire-skill-composition-2025",
+        "type": "publication"
+      },
+      {
+        "source": "resources:skinet",
+        "target": "publications:lesire-skill-composition-2025",
+        "type": "publication"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "publications:lesire-skill-composition-2025",
+        "type": "publication"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "publications:lesire-skill-composition-2025",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-skill-composition-2025",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-skill-composition-2025",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:lesire-goal-decomposition-2022": [
+      {
+        "source": "resources:oara",
+        "target": "publications:lesire-goal-decomposition-2022",
+        "type": "publication"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "publications:lesire-goal-decomposition-2022",
+        "type": "publication"
+      },
+      {
+        "source": "projects:onera-oara",
+        "target": "publications:lesire-goal-decomposition-2022",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-goal-decomposition-2022",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-goal-decomposition-2022",
+        "type": "authored",
+        "authorIndex": 0,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:lesire-realtime-architectures-2019": [
+      {
+        "source": "resources:mauve",
+        "target": "publications:lesire-realtime-architectures-2019",
+        "type": "publication"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "publications:lesire-realtime-architectures-2019",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-realtime-architectures-2019",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-realtime-architectures-2019",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:lesire-multi-robot-repair-2020": [
+      {
+        "source": "groups:onera-seas",
+        "target": "publications:lesire-multi-robot-repair-2020",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-multi-robot-repair-2020",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-multi-robot-repair-2020",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:lesire-predictive-verification-2023": [
+      {
+        "source": "resources:onera-robot-skills",
+        "target": "publications:lesire-predictive-verification-2023",
+        "type": "publication"
+      },
+      {
+        "source": "resources:skinet",
+        "target": "publications:lesire-predictive-verification-2023",
+        "type": "publication"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "publications:lesire-predictive-verification-2023",
+        "type": "publication"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "publications:lesire-predictive-verification-2023",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-predictive-verification-2023",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-predictive-verification-2023",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
+    "publications:lesire-skinet-2022": [
+      {
+        "source": "resources:onera-robot-skills",
+        "target": "publications:lesire-skinet-2022",
+        "type": "publication"
+      },
+      {
+        "source": "resources:skinet",
+        "target": "publications:lesire-skinet-2022",
+        "type": "publication"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "publications:lesire-skinet-2022",
+        "type": "publication"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "publications:lesire-skinet-2022",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-skinet-2022",
+        "type": "publication"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "publications:lesire-skinet-2022",
+        "type": "authored",
+        "authorIndex": 1,
+        "basis": "exact-normalized-name",
+        "status": "inferred"
+      }
+    ],
     "resources:mission-patterns": [
       {
         "source": "resources:mission-requirements-corpus",
@@ -29568,7 +31163,58 @@
     ],
     "resources:pyrobot": [],
     "resources:viam": [],
-    "resources:onera-robot-skills": [],
+    "resources:onera-robot-skills": [
+      {
+        "source": "publications:lesire-skills-2020",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      },
+      {
+        "source": "publications:lesire-skill-reconfiguration-2021",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      },
+      {
+        "source": "publications:lesire-dependable-architectures-2023",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      },
+      {
+        "source": "publications:lesire-skill-composition-2025",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      },
+      {
+        "source": "publications:lesire-predictive-verification-2023",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      },
+      {
+        "source": "publications:lesire-skinet-2022",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      },
+      {
+        "source": "projects:onera-oara",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "resources:onera-robot-skills",
+        "type": "resource"
+      }
+    ],
     "resources:robomax-exemplars": [
       {
         "source": "resources:mission-formalisms-replication",
@@ -29694,6 +31340,77 @@
       {
         "source": "education:robmosys-academy",
         "target": "resources:robmosys-knowledge",
+        "type": "resource"
+      }
+    ],
+    "resources:oara": [
+      {
+        "source": "publications:lesire-goal-decomposition-2022",
+        "target": "resources:oara",
+        "type": "resource"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "resources:oara",
+        "type": "resource"
+      },
+      {
+        "source": "projects:onera-oara",
+        "target": "resources:oara",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "resources:oara",
+        "type": "resource"
+      }
+    ],
+    "resources:mauve": [
+      {
+        "source": "publications:lesire-realtime-architectures-2019",
+        "target": "resources:mauve",
+        "type": "resource"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "resources:mauve",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "resources:mauve",
+        "type": "resource"
+      }
+    ],
+    "resources:skinet": [
+      {
+        "source": "publications:lesire-skill-composition-2025",
+        "target": "resources:skinet",
+        "type": "resource"
+      },
+      {
+        "source": "publications:lesire-predictive-verification-2023",
+        "target": "resources:skinet",
+        "type": "resource"
+      },
+      {
+        "source": "publications:lesire-skinet-2022",
+        "target": "resources:skinet",
+        "type": "resource"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "resources:skinet",
+        "type": "resource"
+      },
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "resources:skinet",
+        "type": "resource"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "resources:skinet",
         "type": "resource"
       }
     ],
@@ -29878,6 +31595,11 @@
       },
       {
         "source": "researchers:ivano-malavolta",
+        "target": "groups:vu-s2",
+        "type": "group"
+      },
+      {
+        "source": "researchers:ilias-gerostathopoulos",
         "target": "groups:vu-s2",
         "type": "group"
       }
@@ -30403,6 +32125,28 @@
         "type": "group"
       }
     ],
+    "groups:onera-seas": [
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "groups:onera-seas",
+        "type": "group"
+      },
+      {
+        "source": "projects:onera-oara",
+        "target": "groups:onera-seas",
+        "type": "group"
+      },
+      {
+        "source": "communities:rose",
+        "target": "groups:onera-seas",
+        "type": "group"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "groups:onera-seas",
+        "type": "group"
+      }
+    ],
     "projects:co4robots": [
       {
         "source": "perspectives:P01",
@@ -30633,6 +32377,80 @@
       {
         "source": "landmarks:ecosystem-evidence",
         "target": "projects:rosin",
+        "type": "project"
+      }
+    ],
+    "projects:onera-robot-skills-programme": [
+      {
+        "source": "publications:lesire-skills-2020",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      },
+      {
+        "source": "publications:lesire-skill-reconfiguration-2021",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      },
+      {
+        "source": "publications:lesire-dependable-architectures-2023",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      },
+      {
+        "source": "publications:lesire-skill-composition-2025",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      },
+      {
+        "source": "publications:lesire-predictive-verification-2023",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      },
+      {
+        "source": "publications:lesire-skinet-2022",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      },
+      {
+        "source": "resources:onera-robot-skills",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      },
+      {
+        "source": "resources:skinet",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "projects:onera-robot-skills-programme",
+        "type": "project"
+      }
+    ],
+    "projects:onera-oara": [
+      {
+        "source": "publications:lesire-goal-decomposition-2022",
+        "target": "projects:onera-oara",
+        "type": "project"
+      },
+      {
+        "source": "resources:oara",
+        "target": "projects:onera-oara",
+        "type": "project"
+      },
+      {
+        "source": "groups:onera-seas",
+        "target": "projects:onera-oara",
+        "type": "project"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "projects:onera-oara",
         "type": "project"
       }
     ],
@@ -31561,6 +33379,19 @@
     "researchers:bradley-schmerl": [],
     "researchers:christopher-timperley": [],
     "researchers:eunsuk-kang": [],
+    "researchers:ilias-gerostathopoulos": [],
+    "researchers:charles-lesire": [
+      {
+        "source": "projects:onera-robot-skills-programme",
+        "target": "researchers:charles-lesire",
+        "type": "researcher"
+      },
+      {
+        "source": "projects:onera-oara",
+        "target": "researchers:charles-lesire",
+        "type": "researcher"
+      }
+    ],
     "milestones:player": [],
     "milestones:orocos": [],
     "milestones:rt-middleware": [],
@@ -35558,6 +37389,21 @@
     "institutions:inst-ec5767e460e0": [],
     "institutions:inst-64e9e901250a": [
       {
+        "source": "groups:vu-s2",
+        "target": "institutions:inst-64e9e901250a",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "researchers:ivano-malavolta",
+        "target": "institutions:inst-64e9e901250a",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "researchers:ilias-gerostathopoulos",
+        "target": "institutions:inst-64e9e901250a",
+        "type": "current-affiliation"
+      },
+      {
         "source": "publications:pp217",
         "target": "institutions:inst-64e9e901250a",
         "type": "publication-time-affiliation",
@@ -36006,6 +37852,48 @@
         "sourceUrl": "https://arxiv.org/html/1903.09589v1",
         "sourceUrls": [
           "https://arxiv.org/html/1903.09589v1"
+        ]
+      }
+    ],
+    "institutions:onera-toulouse": [
+      {
+        "source": "groups:onera-seas",
+        "target": "institutions:onera-toulouse",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "researchers:charles-lesire",
+        "target": "institutions:onera-toulouse",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "publications:lesire-skill-reconfiguration-2021",
+        "target": "institutions:onera-toulouse",
+        "type": "publication-time-affiliation",
+        "status": "verified",
+        "sourceUrl": "https://rose-workshops.github.io/files/rose2021/papers/rose2021_9.pdf",
+        "sourceUrls": [
+          "https://rose-workshops.github.io/files/rose2021/papers/rose2021_9.pdf"
+        ]
+      },
+      {
+        "source": "publications:lesire-goal-decomposition-2022",
+        "target": "institutions:onera-toulouse",
+        "type": "publication-time-affiliation",
+        "status": "verified",
+        "sourceUrl": "https://api.crossref.org/works/10.1109/iros47612.2022.9981488",
+        "sourceUrls": [
+          "https://api.crossref.org/works/10.1109/iros47612.2022.9981488"
+        ]
+      },
+      {
+        "source": "publications:lesire-predictive-verification-2023",
+        "target": "institutions:onera-toulouse",
+        "type": "publication-time-affiliation",
+        "status": "verified",
+        "sourceUrl": "https://api.crossref.org/works/10.1109/icra48891.2023.10160434",
+        "sourceUrls": [
+          "https://api.crossref.org/works/10.1109/icra48891.2023.10160434"
         ]
       }
     ],
