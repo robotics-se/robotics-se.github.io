@@ -11116,6 +11116,31 @@
     },
     {
       "source": "researchers:patrizio-pelliccione",
+      "target": "topics:foundations",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:patrizio-pelliccione",
+      "target": "topics:democratisation",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:patrizio-pelliccione",
+      "target": "topics:variability",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:patrizio-pelliccione",
+      "target": "topics:multi-robot",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:patrizio-pelliccione",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:patrizio-pelliccione",
       "target": "publications:p001",
       "type": "publication"
     },
@@ -20373,6 +20398,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:patrizio-pelliccione",
+        "target": "topics:foundations",
+        "type": "classified-in"
+      },
+      {
         "source": "researchers:ivano-malavolta",
         "target": "topics:foundations",
         "type": "classified-in"
@@ -22665,6 +22695,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:patrizio-pelliccione",
+        "target": "topics:variability",
+        "type": "classified-in"
+      },
+      {
         "source": "researchers:thorsten-berger",
         "target": "topics:variability",
         "type": "classified-in"
@@ -23519,6 +23554,11 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:patrizio-pelliccione",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
         "source": "researchers:ivano-malavolta",
         "target": "topics:autonomy",
         "type": "classified-in"
@@ -23822,6 +23862,11 @@
       },
       {
         "source": "landmarks:architecture-adaptation",
+        "target": "topics:multi-robot",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:patrizio-pelliccione",
         "target": "topics:multi-robot",
         "type": "classified-in"
       },
@@ -25233,6 +25278,11 @@
       },
       {
         "source": "landmarks:learning-demonstration",
+        "target": "topics:democratisation",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:patrizio-pelliccione",
         "target": "topics:democratisation",
         "type": "classified-in"
       },

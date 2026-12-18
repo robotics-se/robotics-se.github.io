@@ -13122,7 +13122,12 @@
         "topics": [
           "mission-engineering",
           "architecture",
-          "assurance"
+          "assurance",
+          "foundations",
+          "democratisation",
+          "variability",
+          "multi-robot",
+          "autonomy"
         ],
         "groupIds": [
           "gssi-se"
