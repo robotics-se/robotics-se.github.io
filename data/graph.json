@@ -1160,6 +1160,24 @@
       "title": "MutRoSe — mission specification and decomposition artefacts"
     },
     {
+      "id": "resources:smartmdsd",
+      "entityId": "smartmdsd",
+      "type": "resources",
+      "title": "Eclipse SmartMDSD"
+    },
+    {
+      "id": "resources:papyrus4robotics",
+      "entityId": "papyrus4robotics",
+      "type": "resources",
+      "title": "Eclipse Papyrus4Robotics"
+    },
+    {
+      "id": "resources:robmosys-knowledge",
+      "entityId": "robmosys-knowledge",
+      "type": "resources",
+      "title": "RobMoSys — composition structures and technical documentation"
+    },
+    {
       "id": "groups:robostar-york",
       "entityId": "robostar-york",
       "type": "groups",
@@ -1332,6 +1350,12 @@
       "entityId": "berkeley-autolab",
       "type": "groups",
       "title": "AUTOLAB · UC Berkeley"
+    },
+    {
+      "id": "groups:cmu-soda",
+      "entityId": "cmu-soda",
+      "type": "groups",
+      "title": "Software Design and Analysis (SoDA) Lab"
     },
     {
       "id": "projects:co4robots",
@@ -1650,6 +1674,12 @@
       "entityId": "ken-goldberg-icra-2026",
       "type": "education",
       "title": "A Tale of Two Cultures: Can Agentic Coding Close the Gap?"
+    },
+    {
+      "id": "education:robmosys-academy",
+      "entityId": "robmosys-academy",
+      "type": "education",
+      "title": "RobMoSys Academy"
     },
     {
       "id": "perspectives:P01",
@@ -2244,6 +2274,24 @@
       "entityId": "augusto-sampaio",
       "type": "researchers",
       "title": "Augusto Sampaio"
+    },
+    {
+      "id": "researchers:bradley-schmerl",
+      "entityId": "bradley-schmerl",
+      "type": "researchers",
+      "title": "Bradley Schmerl"
+    },
+    {
+      "id": "researchers:christopher-timperley",
+      "entityId": "christopher-timperley",
+      "type": "researchers",
+      "title": "Christopher Timperley"
+    },
+    {
+      "id": "researchers:eunsuk-kang",
+      "entityId": "eunsuk-kang",
+      "type": "researchers",
+      "title": "Eunsuk Kang"
     },
     {
       "id": "milestones:player",
@@ -4999,6 +5047,11 @@
       "type": "classified-in"
     },
     {
+      "source": "resources:behaviortree-cpp",
+      "target": "projects:robmosys",
+      "type": "project"
+    },
+    {
       "source": "resources:webots",
       "target": "topics:modelling",
       "type": "classified-in"
@@ -5387,6 +5440,116 @@
       "source": "resources:mutrose-artifacts",
       "target": "resources:robomax-exemplars",
       "type": "resource"
+    },
+    {
+      "source": "resources:smartmdsd",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:smartmdsd",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:smartmdsd",
+      "target": "topics:variability",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:smartmdsd",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:smartmdsd",
+      "target": "resources:robmosys-knowledge",
+      "type": "resource"
+    },
+    {
+      "source": "resources:smartmdsd",
+      "target": "projects:robmosys",
+      "type": "project"
+    },
+    {
+      "source": "resources:smartmdsd",
+      "target": "education:robmosys-academy",
+      "type": "education"
+    },
+    {
+      "source": "resources:papyrus4robotics",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:papyrus4robotics",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:papyrus4robotics",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:papyrus4robotics",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:papyrus4robotics",
+      "target": "resources:robmosys-knowledge",
+      "type": "resource"
+    },
+    {
+      "source": "resources:papyrus4robotics",
+      "target": "projects:robmosys",
+      "type": "project"
+    },
+    {
+      "source": "resources:papyrus4robotics",
+      "target": "education:robmosys-academy",
+      "type": "education"
+    },
+    {
+      "source": "resources:robmosys-knowledge",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:robmosys-knowledge",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:robmosys-knowledge",
+      "target": "topics:variability",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:robmosys-knowledge",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "resources:robmosys-knowledge",
+      "target": "resources:smartmdsd",
+      "type": "resource"
+    },
+    {
+      "source": "resources:robmosys-knowledge",
+      "target": "resources:papyrus4robotics",
+      "type": "resource"
+    },
+    {
+      "source": "resources:robmosys-knowledge",
+      "target": "projects:robmosys",
+      "type": "project"
+    },
+    {
+      "source": "resources:robmosys-knowledge",
+      "target": "education:robmosys-academy",
+      "type": "education"
     },
     {
       "source": "groups:robostar-york",
@@ -6169,6 +6332,36 @@
       "type": "education"
     },
     {
+      "source": "groups:cmu-soda",
+      "target": "topics:requirements",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:cmu-soda",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:cmu-soda",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:cmu-soda",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:cmu-soda",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "groups:cmu-soda",
+      "target": "institutions:inst-4d06b4079093",
+      "type": "current-affiliation"
+    },
+    {
       "source": "projects:co4robots",
       "target": "topics:multi-robot",
       "type": "classified-in"
@@ -6302,6 +6495,36 @@
       "source": "projects:robmosys",
       "target": "topics:mission-engineering",
       "type": "classified-in"
+    },
+    {
+      "source": "projects:robmosys",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "projects:robmosys",
+      "target": "resources:smartmdsd",
+      "type": "resource"
+    },
+    {
+      "source": "projects:robmosys",
+      "target": "resources:papyrus4robotics",
+      "type": "resource"
+    },
+    {
+      "source": "projects:robmosys",
+      "target": "resources:robmosys-knowledge",
+      "type": "resource"
+    },
+    {
+      "source": "projects:robmosys",
+      "target": "resources:behaviortree-cpp",
+      "type": "resource"
+    },
+    {
+      "source": "projects:robmosys",
+      "target": "education:robmosys-academy",
+      "type": "education"
     },
     {
       "source": "projects:robosapiens",
@@ -6787,6 +7010,46 @@
       "source": "education:ken-goldberg-icra-2026",
       "target": "institutions:uc-berkeley",
       "type": "current-affiliation"
+    },
+    {
+      "source": "education:robmosys-academy",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "education:robmosys-academy",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "education:robmosys-academy",
+      "target": "topics:variability",
+      "type": "classified-in"
+    },
+    {
+      "source": "education:robmosys-academy",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "education:robmosys-academy",
+      "target": "resources:robmosys-knowledge",
+      "type": "resource"
+    },
+    {
+      "source": "education:robmosys-academy",
+      "target": "resources:smartmdsd",
+      "type": "resource"
+    },
+    {
+      "source": "education:robmosys-academy",
+      "target": "resources:papyrus4robotics",
+      "type": "resource"
+    },
+    {
+      "source": "education:robmosys-academy",
+      "target": "projects:robmosys",
+      "type": "project"
     },
     {
       "source": "perspectives:P01",
@@ -12321,6 +12584,91 @@
     {
       "source": "researchers:augusto-sampaio",
       "target": "institutions:inst-03f4bc8f7dc4",
+      "type": "current-affiliation"
+    },
+    {
+      "source": "researchers:bradley-schmerl",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:bradley-schmerl",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:bradley-schmerl",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:bradley-schmerl",
+      "target": "groups:able",
+      "type": "group"
+    },
+    {
+      "source": "researchers:bradley-schmerl",
+      "target": "institutions:inst-4d06b4079093",
+      "type": "current-affiliation"
+    },
+    {
+      "source": "researchers:christopher-timperley",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:christopher-timperley",
+      "target": "topics:middleware",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:christopher-timperley",
+      "target": "topics:architecture",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:christopher-timperley",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:christopher-timperley",
+      "target": "institutions:inst-4d06b4079093",
+      "type": "current-affiliation"
+    },
+    {
+      "source": "researchers:eunsuk-kang",
+      "target": "topics:requirements",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:eunsuk-kang",
+      "target": "topics:modelling",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:eunsuk-kang",
+      "target": "topics:verification-testing",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:eunsuk-kang",
+      "target": "topics:assurance",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:eunsuk-kang",
+      "target": "topics:autonomy",
+      "type": "classified-in"
+    },
+    {
+      "source": "researchers:eunsuk-kang",
+      "target": "groups:cmu-soda",
+      "type": "group"
+    },
+    {
+      "source": "researchers:eunsuk-kang",
+      "target": "institutions:inst-4d06b4079093",
       "type": "current-affiliation"
     },
     {
@@ -19182,6 +19530,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:cmu-soda",
+        "target": "topics:requirements",
+        "type": "classified-in"
+      },
+      {
         "source": "communities:sigsoft-robotics",
         "target": "topics:requirements",
         "type": "classified-in"
@@ -19268,6 +19621,11 @@
       },
       {
         "source": "researchers:kenji-tei",
+        "target": "topics:requirements",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:eunsuk-kang",
         "target": "topics:requirements",
         "type": "classified-in"
       }
@@ -20031,6 +20389,21 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:smartmdsd",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:papyrus4robotics",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:robmosys-knowledge",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:able",
         "target": "topics:architecture",
         "type": "classified-in"
@@ -20137,6 +20510,11 @@
       },
       {
         "source": "education:ken-goldberg-icra-2026",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "education:robmosys-academy",
         "target": "topics:architecture",
         "type": "classified-in"
       },
@@ -20367,6 +20745,16 @@
       },
       {
         "source": "researchers:ken-goldberg",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:bradley-schmerl",
+        "target": "topics:architecture",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:christopher-timperley",
         "target": "topics:architecture",
         "type": "classified-in"
       },
@@ -20643,6 +21031,21 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:smartmdsd",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:papyrus4robotics",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:robmosys-knowledge",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:robostar-york",
         "target": "topics:modelling",
         "type": "classified-in"
@@ -20679,6 +21082,11 @@
       },
       {
         "source": "groups:pros-camerino",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "groups:cmu-soda",
         "target": "topics:modelling",
         "type": "classified-in"
       },
@@ -20729,6 +21137,11 @@
       },
       {
         "source": "education:webots-learning",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "education:robmosys-academy",
         "target": "topics:modelling",
         "type": "classified-in"
       },
@@ -20849,6 +21262,11 @@
       },
       {
         "source": "researchers:augusto-sampaio",
+        "target": "topics:modelling",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:eunsuk-kang",
         "target": "topics:modelling",
         "type": "classified-in"
       },
@@ -21032,6 +21450,16 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:smartmdsd",
+        "target": "topics:variability",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:robmosys-knowledge",
+        "target": "topics:variability",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:gssi-se",
         "target": "topics:variability",
         "type": "classified-in"
@@ -21053,6 +21481,11 @@
       },
       {
         "source": "projects:robmosys",
+        "target": "topics:variability",
+        "type": "classified-in"
+      },
+      {
+        "source": "education:robmosys-academy",
         "target": "topics:variability",
         "type": "classified-in"
       },
@@ -21159,6 +21592,21 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:smartmdsd",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:papyrus4robotics",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "resources:robmosys-knowledge",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:vu-s2",
         "target": "topics:middleware",
         "type": "classified-in"
@@ -21199,6 +21647,11 @@
         "type": "classified-in"
       },
       {
+        "source": "projects:robmosys",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:rosin",
         "target": "topics:middleware",
         "type": "classified-in"
@@ -21210,6 +21663,11 @@
       },
       {
         "source": "education:robolab-bari",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "education:robmosys-academy",
         "target": "topics:middleware",
         "type": "classified-in"
       },
@@ -21295,6 +21753,16 @@
       },
       {
         "source": "researchers:ken-goldberg",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:bradley-schmerl",
+        "target": "topics:middleware",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:christopher-timperley",
         "target": "topics:middleware",
         "type": "classified-in"
       },
@@ -21726,6 +22194,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:cmu-soda",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:halo",
         "target": "topics:autonomy",
         "type": "classified-in"
@@ -21917,6 +22390,21 @@
       },
       {
         "source": "researchers:peter-gorm-larsen",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:bradley-schmerl",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:christopher-timperley",
+        "target": "topics:autonomy",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:eunsuk-kang",
         "target": "topics:autonomy",
         "type": "classified-in"
       },
@@ -22425,6 +22913,11 @@
         "type": "classified-in"
       },
       {
+        "source": "groups:cmu-soda",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
         "source": "projects:assured-autonomy",
         "target": "topics:verification-testing",
         "type": "classified-in"
@@ -22735,6 +23228,16 @@
         "type": "classified-in"
       },
       {
+        "source": "researchers:christopher-timperley",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:eunsuk-kang",
+        "target": "topics:verification-testing",
+        "type": "classified-in"
+      },
+      {
         "source": "milestones:formal-planning",
         "target": "topics:verification-testing",
         "type": "classified-in"
@@ -22987,6 +23490,11 @@
         "type": "classified-in"
       },
       {
+        "source": "resources:papyrus4robotics",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
         "source": "groups:robostar-york",
         "target": "topics:assurance",
         "type": "classified-in"
@@ -23033,6 +23541,11 @@
       },
       {
         "source": "groups:sosy-univaq",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
+        "source": "groups:cmu-soda",
         "target": "topics:assurance",
         "type": "classified-in"
       },
@@ -23243,6 +23756,11 @@
       },
       {
         "source": "researchers:augusto-sampaio",
+        "target": "topics:assurance",
+        "type": "classified-in"
+      },
+      {
+        "source": "researchers:eunsuk-kang",
         "target": "topics:assurance",
         "type": "classified-in"
       },
@@ -28875,6 +29393,11 @@
     "resources:roboworld": [],
     "resources:behaviortree-cpp": [
       {
+        "source": "projects:robmosys",
+        "target": "resources:behaviortree-cpp",
+        "type": "resource"
+      },
+      {
         "source": "landmarks:behaviour-trees",
         "target": "resources:behaviortree-cpp",
         "type": "resource"
@@ -29118,6 +29641,62 @@
         "type": "resource"
       }
     ],
+    "resources:smartmdsd": [
+      {
+        "source": "resources:robmosys-knowledge",
+        "target": "resources:smartmdsd",
+        "type": "resource"
+      },
+      {
+        "source": "projects:robmosys",
+        "target": "resources:smartmdsd",
+        "type": "resource"
+      },
+      {
+        "source": "education:robmosys-academy",
+        "target": "resources:smartmdsd",
+        "type": "resource"
+      }
+    ],
+    "resources:papyrus4robotics": [
+      {
+        "source": "resources:robmosys-knowledge",
+        "target": "resources:papyrus4robotics",
+        "type": "resource"
+      },
+      {
+        "source": "projects:robmosys",
+        "target": "resources:papyrus4robotics",
+        "type": "resource"
+      },
+      {
+        "source": "education:robmosys-academy",
+        "target": "resources:papyrus4robotics",
+        "type": "resource"
+      }
+    ],
+    "resources:robmosys-knowledge": [
+      {
+        "source": "resources:smartmdsd",
+        "target": "resources:robmosys-knowledge",
+        "type": "resource"
+      },
+      {
+        "source": "resources:papyrus4robotics",
+        "target": "resources:robmosys-knowledge",
+        "type": "resource"
+      },
+      {
+        "source": "projects:robmosys",
+        "target": "resources:robmosys-knowledge",
+        "type": "resource"
+      },
+      {
+        "source": "education:robmosys-academy",
+        "target": "resources:robmosys-knowledge",
+        "type": "resource"
+      }
+    ],
     "groups:robostar-york": [
       {
         "source": "perspectives:P02",
@@ -29218,6 +29797,11 @@
       },
       {
         "source": "researchers:david-garlan",
+        "target": "groups:able",
+        "type": "group"
+      },
+      {
+        "source": "researchers:bradley-schmerl",
         "target": "groups:able",
         "type": "group"
       }
@@ -29812,6 +30396,13 @@
         "type": "group"
       }
     ],
+    "groups:cmu-soda": [
+      {
+        "source": "researchers:eunsuk-kang",
+        "target": "groups:cmu-soda",
+        "type": "group"
+      }
+    ],
     "projects:co4robots": [
       {
         "source": "perspectives:P01",
@@ -29963,6 +30554,31 @@
     ],
     "projects:eurobin": [],
     "projects:robmosys": [
+      {
+        "source": "resources:behaviortree-cpp",
+        "target": "projects:robmosys",
+        "type": "project"
+      },
+      {
+        "source": "resources:smartmdsd",
+        "target": "projects:robmosys",
+        "type": "project"
+      },
+      {
+        "source": "resources:papyrus4robotics",
+        "target": "projects:robmosys",
+        "type": "project"
+      },
+      {
+        "source": "resources:robmosys-knowledge",
+        "target": "projects:robmosys",
+        "type": "project"
+      },
+      {
+        "source": "education:robmosys-academy",
+        "target": "projects:robmosys",
+        "type": "project"
+      },
       {
         "source": "landmarks:component-engineering",
         "target": "projects:robmosys",
@@ -30430,6 +31046,28 @@
       {
         "source": "researchers:ken-goldberg",
         "target": "education:ken-goldberg-icra-2026",
+        "type": "education"
+      }
+    ],
+    "education:robmosys-academy": [
+      {
+        "source": "resources:smartmdsd",
+        "target": "education:robmosys-academy",
+        "type": "education"
+      },
+      {
+        "source": "resources:papyrus4robotics",
+        "target": "education:robmosys-academy",
+        "type": "education"
+      },
+      {
+        "source": "resources:robmosys-knowledge",
+        "target": "education:robmosys-academy",
+        "type": "education"
+      },
+      {
+        "source": "projects:robmosys",
+        "target": "education:robmosys-academy",
         "type": "education"
       }
     ],
@@ -30920,6 +31558,9 @@
     "researchers:peter-gorm-larsen": [],
     "researchers:kerstin-eder": [],
     "researchers:augusto-sampaio": [],
+    "researchers:bradley-schmerl": [],
+    "researchers:christopher-timperley": [],
+    "researchers:eunsuk-kang": [],
     "milestones:player": [],
     "milestones:orocos": [],
     "milestones:rt-middleware": [],
@@ -34755,6 +35396,26 @@
       }
     ],
     "institutions:inst-4d06b4079093": [
+      {
+        "source": "groups:cmu-soda",
+        "target": "institutions:inst-4d06b4079093",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "researchers:bradley-schmerl",
+        "target": "institutions:inst-4d06b4079093",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "researchers:christopher-timperley",
+        "target": "institutions:inst-4d06b4079093",
+        "type": "current-affiliation"
+      },
+      {
+        "source": "researchers:eunsuk-kang",
+        "target": "institutions:inst-4d06b4079093",
+        "type": "current-affiliation"
+      },
       {
         "source": "publications:nsf-rse-agenda",
         "target": "institutions:inst-4d06b4079093",

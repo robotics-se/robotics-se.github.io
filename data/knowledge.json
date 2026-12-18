@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "version": "2026.11.26",
-  "updatedAt": "2026-12-16",
+  "updatedAt": "2026-12-18",
   "scope": "Curated RSE library, not a census or ranking of the international field.",
   "licence": "See dataset documentation: no blanket licence for scientific content or third-party material.",
   "collections": {
@@ -5696,9 +5696,10 @@
         ],
         "url": "https://www.behaviortree.dev/",
         "sources": [
-          "https://www.behaviortree.dev/"
+          "https://www.behaviortree.dev/",
+          "https://robmosys.eu/wiki/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-18",
         "editorialStatus": "published",
         "type": "Framework",
         "credit": "BehaviorTree.CPP contributors",
@@ -5710,7 +5711,11 @@
         "featured": false,
         "categories": [
           "engineering"
-        ]
+        ],
+        "projectIds": [
+          "robmosys"
+        ],
+        "provenance": "The RobMoSys connection records the framework’s listing in the project’s technical tooling guide. Follow the framework’s own source for authorship and current development."
       },
       {
         "id": "webots",
@@ -6598,6 +6603,142 @@
         "repository": "https://github.com/lesunb/MutRoSe-Artifacts",
         "documentation": "https://github.com/lesunb/MutRoSe-Artifacts",
         "featured": false
+      },
+      {
+        "publicationIds": [],
+        "projectIds": [
+          "robmosys"
+        ],
+        "educationIds": [
+          "robmosys-academy"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "featured": false,
+        "maintenance": "Archived Eclipse project, as documented by the Eclipse Foundation",
+        "licence": "Eclipse Public License 2.0; consult component notices for additional terms",
+        "repository": "",
+        "id": "smartmdsd",
+        "slug": "smartmdsd",
+        "title": "Eclipse SmartMDSD",
+        "type": "Toolchain",
+        "summary": "An Eclipse-based development environment for defining robotics domain models, developing software components and composing systems. Its role-oriented workflow conforms to the RobMoSys approach.",
+        "topics": [
+          "modelling",
+          "architecture",
+          "variability",
+          "middleware"
+        ],
+        "url": "https://projects.eclipse.org/projects/modeling.smartmdsd",
+        "credit": "Eclipse SmartMDSD contributors; originating work at the Service Robotics Research Center, Ulm University of Applied Sciences",
+        "categories": [
+          "engineering",
+          "languages"
+        ],
+        "sources": [
+          "https://projects.eclipse.org/projects/modeling.smartmdsd",
+          "https://www.eclipse.org/research/projects/robmosys/"
+        ],
+        "documentation": "https://projects.eclipse.org/projects/modeling.smartmdsd",
+        "resourceIds": [
+          "robmosys-knowledge"
+        ],
+        "limitations": "The Eclipse project is explicitly archived. Documentation and historical release information remain available; installation, execution and any continuation outside Eclipse have not been verified."
+      },
+      {
+        "publicationIds": [],
+        "projectIds": [
+          "robmosys"
+        ],
+        "educationIds": [
+          "robmosys-academy"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "featured": false,
+        "maintenance": "Not assessed",
+        "licence": "Consult the original sources and individual files for reuse conditions",
+        "repository": "",
+        "id": "papyrus4robotics",
+        "slug": "papyrus4robotics",
+        "title": "Eclipse Papyrus4Robotics",
+        "type": "Toolchain",
+        "summary": "A Papyrus-based modelling environment for composing robotic applications through role-specific views, component models and platform integration. It implements RobMoSys modelling structures and supports safety-oriented analysis.",
+        "topics": [
+          "modelling",
+          "architecture",
+          "middleware",
+          "assurance"
+        ],
+        "url": "https://eclipse.dev/papyrus/components/robotics/",
+        "credit": "Eclipse Papyrus for Robotics contributors; CEA LIST",
+        "categories": [
+          "engineering",
+          "languages",
+          "verification"
+        ],
+        "sources": [
+          "https://eclipse.dev/papyrus/components/robotics/",
+          "https://www.eclipse.org/research/projects/robmosys/"
+        ],
+        "documentation": "https://eclipse.dev/papyrus/components/robotics/",
+        "resourceIds": [
+          "robmosys-knowledge"
+        ],
+        "limitations": "The official component page and release links are available. Current development activity, installation and the execution of generated systems were not verified."
+      },
+      {
+        "publicationIds": [],
+        "projectIds": [
+          "robmosys"
+        ],
+        "educationIds": [
+          "robmosys-academy"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "featured": false,
+        "maintenance": "Not assessed",
+        "licence": "Consult the original sources and individual files for reuse conditions",
+        "repository": "",
+        "id": "robmosys-knowledge",
+        "slug": "robmosys-knowledge",
+        "title": "RobMoSys — composition structures and technical documentation",
+        "type": "Technical documentation",
+        "summary": "A body of knowledge for composition-oriented robotics engineering, covering roles, modelling structures, component interfaces and system-level properties. The wiki also provides domain models, reusable-building-block directories and pilot examples.",
+        "topics": [
+          "modelling",
+          "architecture",
+          "variability",
+          "middleware"
+        ],
+        "url": "https://robmosys.eu/wiki/",
+        "credit": "RobMoSys consortium and wiki contributors",
+        "categories": [
+          "guidelines",
+          "patterns"
+        ],
+        "sources": [
+          "https://robmosys.eu/wiki/",
+          "https://www.eclipse.org/research/projects/robmosys/"
+        ],
+        "documentation": "https://robmosys.eu/wiki/",
+        "resourceIds": [
+          "smartmdsd",
+          "papyrus4robotics"
+        ],
+        "contents": [
+          "Composition structures, engineering roles, separation of concerns and architectural patterns.",
+          "A model directory and examples of domain structures for navigation, manipulation and other robotic capabilities.",
+          "Pilot descriptions illustrating integration in logistics, assembly, assistance and education."
+        ],
+        "materials": [
+          {
+            "label": "Technical wiki, structures, model directory and pilot guides",
+            "url": "https://robmosys.eu/wiki/"
+          }
+        ],
+        "limitations": "Technical documentation and example descriptions are accessible. Availability, licensing, installation and executability of each linked component or pilot were not individually established."
       }
     ],
     "groups": [
@@ -6644,9 +6785,10 @@
         ],
         "url": "https://www.cs.cmu.edu/~able/",
         "sources": [
-          "https://www.cs.cmu.edu/~able/"
+          "https://www.cs.cmu.edu/~able/",
+          "https://www.cs.cmu.edu/~schmerl/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-18",
         "editorialStatus": "published",
         "institution": "Carnegie Mellon University",
         "country": "United States",
@@ -7342,6 +7484,42 @@
           "ken-goldberg-icra-2026"
         ],
         "participation": "Directory listing only; no affiliation with this portal is implied."
+      },
+      {
+        "id": "cmu-soda",
+        "slug": "cmu-soda",
+        "title": "Software Design and Analysis (SoDA) Lab",
+        "summary": "SoDA investigates how rigorous modelling and analysis can support safe, secure and reliable software systems. Its research connects requirements and formal specification with system design, verification and robustness against environmental change. Robotics-relevant activities include decomposing temporal-logic specifications for trajectory planning and analysing the behaviour of autonomous and cyber-physical systems. The lab also develops tools for compositional verification and system safety analysis, providing methods for examining assumptions before and during operation.",
+        "topics": [
+          "requirements",
+          "modelling",
+          "verification-testing",
+          "assurance",
+          "autonomy"
+        ],
+        "url": "https://cmu-soda.github.io/",
+        "sources": [
+          "https://cmu-soda.github.io/",
+          "https://cmu-soda.github.io/projects/project_1.html",
+          "https://cmu-soda.github.io/projects/project_fasr.html"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "institution": "Carnegie Mellon University",
+        "institutionIds": [
+          "inst-4d06b4079093"
+        ],
+        "country": "United States",
+        "contactUrl": "https://cmu-soda.github.io/",
+        "publicationIds": [],
+        "representativeWorks": [
+          {
+            "title": "Decomposing STL for Safe Planning",
+            "url": "https://cmu-soda.github.io/projects/project_1.html",
+            "note": "Lab project on specification decomposition for trajectory planning."
+          }
+        ],
+        "participation": "Directory listing only; no affiliation with this portal is implied."
       }
     ],
     "projects": [
@@ -7552,28 +7730,42 @@
         "id": "robmosys",
         "slug": "robmosys",
         "title": "RobMoSys",
-        "summary": "RobMoSys develops a composition-oriented approach to robotics software through model-driven methods and tools. It explicitly addresses interfaces between roles such as component suppliers, domain experts and system integrators, separating engineering concerns while supporting their integration. Its methodology and open tooling are relevant to reusable component models, predictable composition and the organisation of robotics software ecosystems.",
+        "summary": "RobMoSys develops a composition-oriented approach to robotics software through model-driven methods and tools. It explicitly addresses interfaces between roles such as component suppliers, domain experts and system integrators, separating engineering concerns while supporting their integration. Its methodology and open tooling are relevant to reusable component models, predictable composition and the organisation of robotics software ecosystems. The approach makes system-level properties explicit when components are composed.",
         "topics": [
           "architecture",
           "modelling",
           "variability",
-          "mission-engineering"
+          "mission-engineering",
+          "middleware"
         ],
         "url": "https://cordis.europa.eu/project/id/732410",
         "sources": [
-          "https://cordis.europa.eu/project/id/732410"
+          "https://cordis.europa.eu/project/id/732410",
+          "https://robmosys.eu/wiki/",
+          "https://www.eclipse.org/research/projects/robmosys/"
         ],
-        "verifiedAt": "2026-11-25",
+        "verifiedAt": "2026-12-18",
         "editorialStatus": "published",
         "kind": "European research project",
         "region": "European collaboration",
         "focus": "Composable models, component interfaces and model-driven integration.",
-        "status": "Research initiative",
-        "dates": "",
-        "funder": "",
-        "coordinator": "",
+        "status": "Completed",
+        "dates": "1 January 2017 – 31 December 2020",
+        "funder": "European Union Horizon 2020",
+        "coordinator": "Commissariat à l’énergie atomique et aux énergies alternatives (CEA)",
         "participants": [],
-        "provenance": "Identity and scope checked against the linked original project, institutional, funding-register or programme page. Descriptions distinguish research objectives from universally validated outcomes."
+        "provenance": "Funding programme, grant number, project dates and completed status verified against CORDIS. Technical relationships checked against the RobMoSys wiki and Eclipse Foundation project pages.",
+        "fullName": "Composable Models and Software for Robotics Systems",
+        "grantAgreementId": "732410",
+        "resourceIds": [
+          "smartmdsd",
+          "papyrus4robotics",
+          "robmosys-knowledge",
+          "behaviortree-cpp"
+        ],
+        "educationIds": [
+          "robmosys-academy"
+        ]
       },
       {
         "id": "robosapiens",
@@ -8630,6 +8822,37 @@
         ],
         "programmeUrl": "https://2026.ieee-icra.org/attend/plenary-sessions/",
         "fallbackUrl": "https://ieeetv.ieee.org/event/icra-2026"
+      },
+      {
+        "id": "robmosys-academy",
+        "slug": "robmosys-academy",
+        "title": "RobMoSys Academy",
+        "summary": "Six introductory training videos cover model-driven robotics engineering, system architecture, modelling principles, engineering views and architectural/communication patterns. The Academy also links methodology documentation and pilot examples.",
+        "topics": [
+          "modelling",
+          "architecture",
+          "variability",
+          "middleware"
+        ],
+        "url": "https://robmosys.eu/academy_/",
+        "sources": [
+          "https://robmosys.eu/academy_/",
+          "https://www.eclipse.org/research/projects/robmosys/"
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "level": "Introductory",
+        "type": "Tutorials & training",
+        "licence": "Consult the original source; materials are linked, not rehosted.",
+        "educationCategory": "tutorials",
+        "projectIds": [
+          "robmosys"
+        ],
+        "resourceIds": [
+          "robmosys-knowledge",
+          "smartmdsd",
+          "papyrus4robotics"
+        ]
       }
     ],
     "perspectives": [
@@ -14045,6 +14268,155 @@
           "inst-03f4bc8f7dc4"
         ],
         "groupRole": "Brazil branch leader"
+      },
+      {
+        "id": "bradley-schmerl",
+        "slug": "bradley-schmerl",
+        "title": "Bradley Schmerl",
+        "role": "Principal Systems Scientist",
+        "institution": "Carnegie Mellon University",
+        "institutionIds": [
+          "inst-4d06b4079093"
+        ],
+        "school": "School of Computer Science",
+        "country": "United States",
+        "region": "North America",
+        "groupLabel": "ABLE Research Group",
+        "url": "https://www.cs.cmu.edu/~schmerl/",
+        "summary": "Uses software architecture and runtime models to reason about composition and change in software-intensive systems. His robotics work connects architecture-based adaptation with evidence about how ROS systems are structured.",
+        "topics": [
+          "architecture",
+          "autonomy",
+          "middleware"
+        ],
+        "groupIds": [
+          "able"
+        ],
+        "publicationIds": [],
+        "resourceIds": [],
+        "projectIds": [],
+        "sources": [
+          "https://www.cs.cmu.edu/~schmerl/",
+          "https://www.cs.cmu.edu/~able/",
+          "https://research.vu.nl/en/publications/how-do-you-architect-your-robots-state-of-the-practice-and-guidel/"
+        ],
+        "identifiers": [
+          {
+            "label": "ORCID",
+            "url": "https://orcid.org/0000-0001-7828-622X"
+          }
+        ],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "representativeWorks": [
+          {
+            "title": "How do you Architect your Robots? State of the Practice and Guidelines for ROS-Based Systems",
+            "url": "https://doi.org/10.1145/3377813.3381358",
+            "note": "ICSE-SEIP 2020 · coauthored study of ROS architectures and evidence-based guidelines; linked at its original source."
+          }
+        ],
+        "authorAliases": [
+          "Bradley R. Schmerl"
+        ]
+      },
+      {
+        "id": "christopher-timperley",
+        "slug": "christopher-timperley",
+        "title": "Christopher Timperley",
+        "role": "Senior Systems Scientist",
+        "institution": "Carnegie Mellon University",
+        "institutionIds": [
+          "inst-4d06b4079093"
+        ],
+        "school": "School of Computer Science",
+        "country": "United States",
+        "region": "North America",
+        "groupLabel": "Robotics Institute / National Robotics Engineering Center",
+        "url": "https://chris.timperley.info/",
+        "summary": "Develops testing, debugging and program-analysis techniques that help engineers find and understand faults in robotic software. His work connects automated fault detection and repair with the practical difficulties of assuring autonomous systems.",
+        "topics": [
+          "verification-testing",
+          "middleware",
+          "architecture",
+          "autonomy"
+        ],
+        "groupIds": [],
+        "publicationIds": [],
+        "resourceIds": [],
+        "projectIds": [],
+        "sources": [
+          "https://chris.timperley.info/",
+          "https://www.cylab.cmu.edu/research/robotics-security-and-privacy-initiative/index.html",
+          "https://se-phd.isri.cmu.edu/People/faculty%20and%20staff/faculty-bios/timperley-christopher.html",
+          "https://squareslab.github.io/team/"
+        ],
+        "identifiers": [],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "representativeWorks": [
+          {
+            "title": "ROSInfer: Statically Inferring Behavioral Component Models for ROS-based Robotics Systems",
+            "url": "https://chris.timperley.info/papers/rosinfer.pdf",
+            "note": "ICSE 2024 · author-hosted paper on static inference of ROS component behaviour."
+          }
+        ],
+        "authorAliases": [
+          "Christopher S. Timperley",
+          "Christopher Steven Timperley",
+          "Chris Timperley"
+        ],
+        "researchConnections": [
+          {
+            "title": "squaresLab research connection",
+            "url": "https://squareslab.github.io/team/",
+            "note": "Institutional biographies describe his robotics software research with squaresLab. Its team page records his former postdoctoral affiliation; his current institutional context is the Robotics Institute and NREC."
+          }
+        ]
+      },
+      {
+        "id": "eunsuk-kang",
+        "slug": "eunsuk-kang",
+        "title": "Eunsuk Kang",
+        "role": "Associate Professor",
+        "institution": "Carnegie Mellon University",
+        "institutionIds": [
+          "inst-4d06b4079093"
+        ],
+        "school": "School of Computer Science",
+        "country": "United States",
+        "region": "North America",
+        "groupLabel": "Software Design and Analysis (SoDA) Lab",
+        "url": "https://eskang.github.io/",
+        "summary": "Connects formal models and software design with requirements, verification and assurance. His work on autonomous and cyber-physical systems examines how specifications, environmental deviations and learned components affect safety and robustness.",
+        "topics": [
+          "requirements",
+          "modelling",
+          "verification-testing",
+          "assurance",
+          "autonomy"
+        ],
+        "groupIds": [
+          "cmu-soda"
+        ],
+        "publicationIds": [],
+        "resourceIds": [],
+        "projectIds": [],
+        "sources": [
+          "https://eskang.github.io/",
+          "https://cmu-soda.github.io/",
+          "https://cmu-soda.github.io/projects/project_1.html",
+          "https://s3d.cmu.edu/news/2026/0202-kang-award.html"
+        ],
+        "identifiers": [],
+        "verifiedAt": "2026-12-18",
+        "editorialStatus": "published",
+        "representativeWorks": [
+          {
+            "title": "Safe Planning Through Incremental Decomposition of Signal Temporal Logic Specifications",
+            "url": "https://eskang.github.io/assets/papers/nfm24b.pdf",
+            "note": "NFM 2024 · author-hosted paper on specification decomposition for safe trajectory planning."
+          }
+        ]
       }
     ],
     "milestones": [
